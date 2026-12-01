@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data: raw cache is never committed, clean data is
+data/raw/
+
+# Secrets
+.env
+
+# macOS
+.DS_Store

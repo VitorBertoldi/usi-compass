@@ -1,0 +1,37 @@
+# The three databases, for local development only (no authentication).
+# Start: docker compose up -d      Stop: docker compose down      Wipe data: docker compose down -v
+
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    ports:
+      - "7474:7474" # browser UI: http://localhost:7474
+      - "7687:7687" # bolt protocol, used by the Python driver
+    environment:
+      NEO4J_AUTH: none
+      NEO4J_server_memory_heap_max__size: 1G
+    volumes:
+      - neo4j-data:/data
+
+  mongo:
+    image: mongo:7.0
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.15.3
+    ports:
+      - "9200:9200"
+    environment:
+      discovery.type: single-node
+      xpack.security.enabled: "false"
+      ES_JAVA_OPTS: -Xms1g -Xmx1g
+    volumes:
+      - es-data:/usr/share/elasticsearch/data
+
+volumes:
+  neo4j-data:
+  mongo-data:
+  es-data:
