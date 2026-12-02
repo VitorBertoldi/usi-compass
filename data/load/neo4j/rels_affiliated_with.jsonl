@@ -1137,7 +1137,7 @@
 {"researcher_id": "oa:A5064985976", "institution_id": "inst:I120156002", "article_ids": ["pub:36359"], "article_count": 1}
 {"researcher_id": "oa:A5064985976", "institution_id": "inst:I98358874", "article_ids": ["pub:67885", "pub:67886"], "article_count": 2}
 {"researcher_id": "oa:A5065003610", "institution_id": "inst:I138689650", "article_ids": ["pub:23899", "pub:23906"], "article_count": 2}
-{"researcher_id": "oa:A5065085203", "institution_id": "inst:I35440088", "article_ids": ["pub:20042", "pub:20042"], "article_count": 2}
+{"researcher_id": "oa:A5065085203", "institution_id": "inst:I35440088", "article_ids": ["pub:20042"], "article_count": 1}
 {"researcher_id": "oa:A5065088610", "institution_id": "inst:I47367911", "article_ids": ["pub:70722"], "article_count": 1}
 {"researcher_id": "oa:A5065119190", "institution_id": "inst:I36258959", "article_ids": ["pub:70720", "pub:70780"], "article_count": 2}
 {"researcher_id": "oa:A5065138463", "institution_id": "inst:I95674353", "article_ids": ["pub:16180", "pub:16201", "pub:16236"], "article_count": 3}
@@ -1699,7 +1699,7 @@
 {"researcher_id": "oa:A5102900031", "institution_id": "inst:I205783295", "article_ids": ["pub:18174"], "article_count": 1}
 {"researcher_id": "oa:A5102911802", "institution_id": "inst:I2746051580", "article_ids": ["pub:67804"], "article_count": 1}
 {"researcher_id": "oa:A5102911802", "institution_id": "inst:I80043", "article_ids": ["pub:67804"], "article_count": 1}
-{"researcher_id": "oa:A5102934899", "institution_id": "inst:I4210087849", "article_ids": ["pub:24088", "pub:24088", "pub:24090", "pub:24090"], "article_count": 4}
+{"researcher_id": "oa:A5102934899", "institution_id": "inst:I4210087849", "article_ids": ["pub:24088", "pub:24090"], "article_count": 2}
 {"researcher_id": "oa:A5103039274", "institution_id": "inst:I47367911", "article_ids": ["pub:70724"], "article_count": 1}
 {"researcher_id": "oa:A5103039274", "institution_id": "inst:I51601045", "article_ids": ["pub:70724"], "article_count": 1}
 {"researcher_id": "oa:A5103063431", "institution_id": "inst:I4210116419", "article_ids": ["pub:22953"], "article_count": 1}

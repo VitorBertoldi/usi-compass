@@ -41,6 +41,8 @@ class PartnerData:
         self.institutions: dict[str, PartnerInstitution] = {}
         self.openalex_authors: dict[str, OpenAlexAuthor] = {}
         self._usi_votes: dict[str, list[bool]] = {}
+        self._authorship_by_key: dict[tuple[str, str], Authorship] = {}
+        self.duplicate_authors = 0
         self.usi_authors_total = 0
         self.usi_authors_matched = 0
         self.rolled_up = 0
@@ -86,19 +88,28 @@ class PartnerData:
         researcher_id = person_id or (f"oa:{openalex_author_id}" if openalex_author_id else None)
         name = author.get("display_name") or ""
 
-        self.authorships.append(
-            Authorship(
-                pub_id=publication.id,
-                position=position,
-                name=name,
-                researcher_id=researcher_id,
-                person_id=person_id,
-                openalex_author_id=openalex_author_id,
-                orcid=author.get("orcid"),
-                is_usi=is_usi,
-                partner_ids=partner_ids,
-            )
+        previous = self._authorship_by_key.get((publication.id, researcher_id)) if researcher_id else None
+        if previous is not None:
+            # OpenAlex sometimes lists one person twice on an article: keep one authorship (first position).
+            previous.is_usi = previous.is_usi or is_usi
+            previous.partner_ids = [] if previous.is_usi else list(dict.fromkeys(previous.partner_ids + partner_ids))
+            self.duplicate_authors += 1
+            return
+
+        authorship = Authorship(
+            pub_id=publication.id,
+            position=position,
+            name=name,
+            researcher_id=researcher_id,
+            person_id=person_id,
+            openalex_author_id=openalex_author_id,
+            orcid=author.get("orcid"),
+            is_usi=is_usi,
+            partner_ids=partner_ids,
         )
+        self.authorships.append(authorship)
+        if researcher_id:
+            self._authorship_by_key[(publication.id, researcher_id)] = authorship
         if person_id is None and researcher_id:
             self._add_openalex_author(researcher_id, name, author.get("orcid"), is_usi, partner_ids)
 

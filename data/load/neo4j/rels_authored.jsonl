@@ -2125,7 +2125,6 @@
 {"researcher_id": "oa:A5058537769", "article_id": "pub:20042", "position": 1, "is_usi": false, "partner_ids": ["inst:I35440088"]}
 {"researcher_id": "oa:A5075458275", "article_id": "pub:20042", "position": 2, "is_usi": false, "partner_ids": ["inst:I35440088"]}
 {"researcher_id": "oa:A5065085203", "article_id": "pub:20042", "position": 3, "is_usi": false, "partner_ids": ["inst:I35440088"]}
-{"researcher_id": "oa:A5065085203", "article_id": "pub:20042", "position": 4, "is_usi": false, "partner_ids": ["inst:I35440088"]}
 {"researcher_id": "oa:A5055475378", "article_id": "pub:20042", "position": 5, "is_usi": false, "partner_ids": ["inst:I35440088"]}
 {"researcher_id": "oa:A5082504528", "article_id": "pub:20042", "position": 6, "is_usi": false, "partner_ids": ["inst:I35440088"]}
 {"researcher_id": "person:9a52a2fdb8d3d26ec16fb1569b590909", "article_id": "pub:20042", "position": 7, "is_usi": true, "partner_ids": []}
@@ -2933,7 +2932,6 @@
 {"researcher_id": "oa:A5075641992", "article_id": "pub:24088", "position": 1, "is_usi": false, "partner_ids": ["inst:I4210087849"]}
 {"researcher_id": "oa:A5102934899", "article_id": "pub:24088", "position": 2, "is_usi": false, "partner_ids": ["inst:I4210087849"]}
 {"researcher_id": "oa:A5087822533", "article_id": "pub:24088", "position": 3, "is_usi": false, "partner_ids": ["inst:I140717209"]}
-{"researcher_id": "oa:A5102934899", "article_id": "pub:24088", "position": 4, "is_usi": false, "partner_ids": ["inst:I4210087849"]}
 {"researcher_id": "oa:A5019344472", "article_id": "pub:24088", "position": 5, "is_usi": false, "partner_ids": ["inst:I4210087849"]}
 {"researcher_id": "person:98874b4df1bd8f44a84b25982aa0a4db", "article_id": "pub:24088", "position": 6, "is_usi": true, "partner_ids": []}
 {"researcher_id": "oa:A5043612775", "article_id": "pub:24089", "position": 1, "is_usi": false, "partner_ids": ["inst:I8961855"]}
@@ -2949,7 +2947,6 @@
 {"researcher_id": "oa:A5009045468", "article_id": "pub:24089", "position": 11, "is_usi": false, "partner_ids": ["inst:I169046204"]}
 {"researcher_id": "oa:A5075641992", "article_id": "pub:24090", "position": 1, "is_usi": false, "partner_ids": ["inst:I1286959531", "inst:I4210087849", "inst:I4405280871", "inst:I45711476"]}
 {"researcher_id": "oa:A5102934899", "article_id": "pub:24090", "position": 2, "is_usi": false, "partner_ids": ["inst:I4210087849"]}
-{"researcher_id": "oa:A5102934899", "article_id": "pub:24090", "position": 3, "is_usi": false, "partner_ids": ["inst:I4210087849"]}
 {"researcher_id": "oa:A5062983206", "article_id": "pub:24090", "position": 4, "is_usi": false, "partner_ids": ["inst:I1286959531", "inst:I29078338", "inst:I4405280871", "inst:I45711476"]}
 {"researcher_id": "oa:A5087822533", "article_id": "pub:24090", "position": 5, "is_usi": false, "partner_ids": ["inst:I140717209"]}
 {"researcher_id": "oa:A5068302580", "article_id": "pub:24090", "position": 6, "is_usi": false, "partner_ids": ["inst:I1286959531", "inst:I4405280871", "inst:I45711476"]}
@@ -4712,7 +4709,7 @@
 {"researcher_id": "oa:A5001553512", "article_id": "pub:70780", "position": 99, "is_usi": false, "partner_ids": ["inst:I4210111736"]}
 {"researcher_id": "oa:A5036073948", "article_id": "pub:70780", "position": 100, "is_usi": false, "partner_ids": ["inst:I63966007"]}
 {"researcher_id": "oa:A5075668743", "article_id": "pub:70780", "position": 101, "is_usi": false, "partner_ids": ["inst:I5124864"]}
-{"researcher_id": "oa:A5002290299", "article_id": "pub:70780", "position": 102, "is_usi": false, "partner_ids": []}
+{"researcher_id": "oa:A5002290299", "article_id": "pub:70780", "position": 102, "is_usi": false, "partner_ids": ["inst:I66752286"]}
 {"researcher_id": "oa:A5067492244", "article_id": "pub:70780", "position": 103, "is_usi": false, "partner_ids": ["inst:I66862912"]}
 {"researcher_id": "oa:A5060150376", "article_id": "pub:70780", "position": 104, "is_usi": false, "partner_ids": ["inst:I190249584"]}
 {"researcher_id": "oa:A5001909211", "article_id": "pub:70780", "position": 105, "is_usi": false, "partner_ids": ["inst:I21370196"]}
@@ -4769,7 +4766,6 @@
 {"researcher_id": "oa:A5046720687", "article_id": "pub:70780", "position": 156, "is_usi": false, "partner_ids": ["inst:I110120368"]}
 {"researcher_id": "oa:A5016208592", "article_id": "pub:70780", "position": 157, "is_usi": false, "partner_ids": ["inst:I96673099"]}
 {"researcher_id": "oa:A5068719066", "article_id": "pub:70780", "position": 158, "is_usi": false, "partner_ids": ["inst:I96673099"]}
-{"researcher_id": "oa:A5002290299", "article_id": "pub:70780", "position": 159, "is_usi": false, "partner_ids": ["inst:I66752286"]}
 {"researcher_id": "oa:A5067944023", "article_id": "pub:70780", "position": 160, "is_usi": false, "partner_ids": ["inst:I4210155236"]}
 {"researcher_id": "oa:A5052759526", "article_id": "pub:70780", "position": 161, "is_usi": false, "partner_ids": ["inst:I5124864"]}
 {"researcher_id": "oa:A5071869705", "article_id": "pub:70780", "position": 162, "is_usi": false, "partner_ids": ["inst:I96673099"]}

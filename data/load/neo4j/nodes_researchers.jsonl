@@ -300,7 +300,7 @@
 {"id": "oa:A5002127148", "full_name": "Jonas Peters", "is_usi": false, "has_usi_profile": false, "role": null, "country": "DK", "orcid": "https://orcid.org/0000-0002-1487-7511"}
 {"id": "oa:A5002197803", "full_name": "Stefano Russo", "is_usi": false, "has_usi_profile": false, "role": null, "country": "IT", "orcid": "https://orcid.org/0000-0002-8747-3446"}
 {"id": "oa:A5002205400", "full_name": "Amy Lynn Murphy", "is_usi": true, "has_usi_profile": false, "role": null, "country": "CH", "orcid": "https://orcid.org/0000-0002-0733-2978"}
-{"id": "oa:A5002290299", "full_name": "M. Nocente", "is_usi": false, "has_usi_profile": false, "role": null, "country": "IT", "orcid": "https://orcid.org/0000-0003-0170-5275"}
+{"id": "oa:A5002290299", "full_name": "M. Nocente", "is_usi": false, "has_usi_profile": false, "role": null, "country": null, "orcid": "https://orcid.org/0000-0003-0170-5275"}
 {"id": "oa:A5002350519", "full_name": "Anna Szlávi", "is_usi": false, "has_usi_profile": false, "role": null, "country": "NO", "orcid": "https://orcid.org/0000-0002-4041-6217"}
 {"id": "oa:A5002362942", "full_name": "Pietro Benedusi", "is_usi": true, "has_usi_profile": false, "role": null, "country": "CH", "orcid": "https://orcid.org/0000-0001-7799-5999"}
 {"id": "oa:A5002414722", "full_name": "Shimizu Kazuki", "is_usi": false, "has_usi_profile": false, "role": null, "country": "JP", "orcid": null}
