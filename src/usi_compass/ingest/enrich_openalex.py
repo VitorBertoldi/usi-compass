@@ -121,6 +121,7 @@ def _to_enrichment(pub_id: str, work: Work, matched_by: str) -> PublicationEnric
         matched_by=matched_by,
         abstract=_abstract_from_inverted_index(work.get("abstract_inverted_index")),
         cited_by_count=work.get("cited_by_count") or 0,
+        author_count=len(work.get("authorships") or []),
         keywords=[keyword["display_name"] for keyword in work.get("keywords") or []],
         topics=[
             PublicationTopic(topic_id=_topic_id(topic["id"]), score=topic.get("score") or 0.0)

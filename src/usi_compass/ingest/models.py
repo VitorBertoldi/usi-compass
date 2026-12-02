@@ -120,6 +120,7 @@ class PublicationEnrichment(Record):
     matched_by: Literal["doi", "title"]
     abstract: str | None
     cited_by_count: int
+    author_count: int  # > 50 means a large consortium paper; exclude it from partner rankings
     keywords: list[str]
     topics: list[PublicationTopic]
     referenced_openalex_ids: list[str]
@@ -167,8 +168,9 @@ class Authorship(Record):
 class OpenAlexAuthor(Record):
     """An author without a USI profile, identified by their OpenAlex author ID (`oa:A…`).
 
-    `is_usi` marks USI people without a profile (PhD students, former members);
-    the others are co-authors from outside USI, with the partner institutions they appeared with.
+    `is_usi` marks USI people without a profile (PhD students, former members): USI on most of their
+    articles with us. Someone can sign one article with USI and another with a different affiliation,
+    so for per-article counts always use `Authorship.is_usi`, not this field.
     """
 
     id: str

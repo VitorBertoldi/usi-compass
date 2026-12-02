@@ -71,6 +71,7 @@ def _merge(group: list[Publication]) -> Publication:
 
 
 def normalize_title(title: str) -> str:
+    title = re.sub(r"['’`]", "", title)  # "PMAA'14" and "PMAA’14" must compare equal
     ascii_title = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", " ", ascii_title.lower()).strip()
 

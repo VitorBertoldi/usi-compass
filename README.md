@@ -13,13 +13,13 @@ The record shapes are defined in `src/usi_compass/ingest/models.py`.
 | --- | --- | --- |
 | `departments.jsonl` | 8 (Faculty of Informatics + 7 institutes) | search.usi.ch |
 | `people.jsonl` | 262 USI researchers: 227 from the Informatics listing + 35 USI profiles linked from our articles (`faculty_role` = "Not listed in the Faculty of Informatics") | search.usi.ch |
-| `publications.jsonl` | 1,281 articles (79 duplicate portal entries merged; their IDs are kept in `merged_ids`) | search.usi.ch |
-| `publication_enrichment.jsonl` | 1,020 articles matched in OpenAlex (690 by DOI, 330 by exact title): abstract (785), keywords, topics, citation count | OpenAlex |
+| `publications.jsonl` | 1,279 articles (81 duplicate portal entries merged; their IDs are kept in `merged_ids`) | search.usi.ch |
+| `publication_enrichment.jsonl` | 1,020 articles matched in OpenAlex (690 by DOI, 330 by exact title): abstract (785), keywords, topics, citation count, author count | OpenAlex |
 | `topics.jsonl` | 445 topics | OpenAlex |
 | `citations.jsonl` | 1,277 citations between our articles | OpenAlex |
 | `authorships.jsonl` | 4,823 authors of the matched articles, in order. `researcher_id` = `person:…` (USI profile) or `oa:…` (OpenAlex author) | OpenAlex |
 | `partner_institutions.jsonl` | 500 institutions outside USI (51 countries), co-authoring 684 articles | OpenAlex |
-| `openalex_authors.jsonl` | 1,906 authors without a USI profile; `is_usi` marks USI people (PhD students, former members), the rest are outside co-authors | OpenAlex |
+| `openalex_authors.jsonl` | 1,906 authors without a USI profile; `is_usi` marks USI people (PhD students, former members: USI on most of their articles with us), the rest are outside co-authors | OpenAlex |
 | `projects.jsonl` | 514 projects (not used in the current proposal) | search.usi.ch |
 | `project_funding.jsonl` | 201 SNSF grants (not used in the current proposal) | SNSF open data |
 
@@ -39,14 +39,21 @@ Join an enrichment row or an authorship to its article with `pub_id`, and a fund
 ### Shared rules for queries (everyone counts the same way)
 
 1. **Coverage:** authorships and partners exist only for the 1,020 articles matched in OpenAlex.
-   The other 261 are *unknown*, not "no external collaboration": use the 1,020 as denominator and say so.
+   The other 259 are *unknown*, not "no external collaboration": use the 1,020 as denominator and say so.
 2. **Departments:** an article belongs to an institute through its USI authors' institute roles.
    778 of the 1,020 matched articles can be linked to an institute (many PhD students have no institute role).
    Mention this coverage in department results (M3, M5, M7, N4).
-3. **Joins:** every `person_id` exists in `people.jsonl`; `researcher_id` is `null` for 43 authors
-   without an OpenAlex author ID. Use left joins anyway.
-4. **Known limits:** 10 USI profile authors (unusual name spellings) were not recognised in OpenAlex
-   and appear as non-USI; a few partners may still be split across names. Both are under 1%.
+3. **USI or not, per article:** for any count, use `authorships.is_usi`. People can sign one article with USI
+   and another with a different affiliation (e.g. Cristina Silvano), so `openalex_authors.is_usi`
+   (USI on most of their articles) disagrees with the per-article value in 96 authorships.
+4. **Consortium papers:** 3 articles have more than 50 authors (up to 239, a fusion-reactor paper).
+   They barely change article counts but inflate counts of *people* per institution
+   (UK Atomic Energy Authority jumps from 41 to 128). Exclude `author_count > 50` in N6, M6 and S5.
+5. **Joins:** every `person_id` exists in `people.jsonl`. `researcher_id` is `null` for 110 authors
+   without an OpenAlex author ID (43 USI, 67 external). Use left joins.
+6. **Known limits** (each under 1%): 10 USI profile authors with unusual name spellings were not recognised
+   and appear as non-USI; 13 matched articles have no recognised USI author; 8 articles have no year;
+   a few partners may still be split across names.
 
 ## Setup
 

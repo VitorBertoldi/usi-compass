@@ -24,7 +24,7 @@
 {"id":"oa:A5001098698","name":"David E. Mckenzie","orcid":"https://orcid.org/0000-0002-9921-7757","is_usi":false,"partner_ids":["inst:I1294504835"]}
 {"id":"oa:A5001140583","name":"Pau Carrillo-Barberà","orcid":"https://orcid.org/0000-0002-6214-6238","is_usi":true,"partner_ids":[]}
 {"id":"oa:A5001375267","name":"Buğra Gedik","orcid":"https://orcid.org/0000-0002-0622-1141","is_usi":false,"partner_ids":["inst:I168864056"]}
-{"id":"oa:A5001490419","name":"Mark Potse","orcid":"https://orcid.org/0000-0003-4166-2687","is_usi":true,"partner_ids":["inst:I34352273","inst:I1326498283","inst:I15057530","inst:I4210086115","inst:I4210166017","inst:I4405261008","inst:I3018323443"]}
+{"id":"oa:A5001490419","name":"Mark Potse","orcid":"https://orcid.org/0000-0003-4166-2687","is_usi":false,"partner_ids":["inst:I34352273","inst:I1326498283","inst:I15057530","inst:I4210086115","inst:I4210166017","inst:I4405261008","inst:I3018323443"]}
 {"id":"oa:A5001540092","name":"Kazuyuki Tanimura","orcid":null,"is_usi":false,"partner_ids":["inst:I204250578"]}
 {"id":"oa:A5001553512","name":"J. Horáček","orcid":"https://orcid.org/0000-0002-4276-3124","is_usi":false,"partner_ids":["inst:I4210111736"]}
 {"id":"oa:A5001580382","name":"Michael Tautschnig","orcid":"https://orcid.org/0000-0002-7947-983X","is_usi":false,"partner_ids":["inst:I40120149"]}
@@ -185,7 +185,7 @@
 {"id":"oa:A5010228289","name":"Markku-Juhani Olavi Saarinen","orcid":"https://orcid.org/0000-0002-2555-235X","is_usi":false,"partner_ids":["inst:I126231945"]}
 {"id":"oa:A5010256194","name":"L. Xiang","orcid":"https://orcid.org/0000-0001-8175-6640","is_usi":false,"partner_ids":["inst:I47367911"]}
 {"id":"oa:A5010262755","name":"Laila El‐Hamamsy","orcid":"https://orcid.org/0000-0002-6046-4822","is_usi":false,"partner_ids":["inst:I5124864"]}
-{"id":"oa:A5010264716","name":"Fabio Fabbri","orcid":null,"is_usi":true,"partner_ids":["inst:I93860229"]}
+{"id":"oa:A5010264716","name":"Fabio Fabbri","orcid":null,"is_usi":false,"partner_ids":["inst:I93860229"]}
 {"id":"oa:A5010314802","name":"Harunaga Hiwatari","orcid":null,"is_usi":false,"partner_ids":["inst:I4210143797"]}
 {"id":"oa:A5010377968","name":"Jonas Thies","orcid":"https://orcid.org/0000-0001-9231-9999","is_usi":false,"partner_ids":["inst:I2898391981"]}
 {"id":"oa:A5010407390","name":"Alexandros Markopoulos","orcid":"https://orcid.org/0000-0003-4979-5206","is_usi":false,"partner_ids":[]}
@@ -234,7 +234,7 @@
 {"id":"oa:A5012706227","name":"Katarina Balac","orcid":null,"is_usi":true,"partner_ids":[]}
 {"id":"oa:A5012921592","name":"Jack Leland","orcid":"https://orcid.org/0000-0001-9262-3587","is_usi":false,"partner_ids":["inst:I146655781","inst:I47367911"]}
 {"id":"oa:A5013011998","name":"Jovana Jovic","orcid":null,"is_usi":true,"partner_ids":[]}
-{"id":"oa:A5013019058","name":"Miguel Palomino‐Segura","orcid":"https://orcid.org/0000-0003-1614-1222","is_usi":true,"partner_ids":["inst:I2809107791","inst:I80606768"]}
+{"id":"oa:A5013019058","name":"Miguel Palomino‐Segura","orcid":"https://orcid.org/0000-0003-1614-1222","is_usi":false,"partner_ids":["inst:I2809107791","inst:I80606768"]}
 {"id":"oa:A5013021987","name":"Christoph Wersal","orcid":"https://orcid.org/0000-0002-3681-3463","is_usi":false,"partner_ids":["inst:I5124864"]}
 {"id":"oa:A5013058587","name":"Valerio Catalano","orcid":null,"is_usi":false,"partner_ids":[]}
 {"id":"oa:A5013204476","name":"S. Coda","orcid":"https://orcid.org/0000-0002-8010-4971","is_usi":false,"partner_ids":["inst:I4210155236"]}
@@ -437,7 +437,7 @@
 {"id":"oa:A5025236752","name":"L. Frassinetti","orcid":"https://orcid.org/0000-0002-9546-4494","is_usi":false,"partner_ids":["inst:I86987016"]}
 {"id":"oa:A5025339371","name":"L. P. Chitta","orcid":"https://orcid.org/0000-0002-9270-6785","is_usi":false,"partner_ids":["inst:I4210116419"]}
 {"id":"oa:A5025462181","name":"J. Leenaarts","orcid":"https://orcid.org/0000-0003-4936-4211","is_usi":false,"partner_ids":["inst:I161593684","inst:I4210135511"]}
-{"id":"oa:A5025674223","name":"Daniele Bonetta","orcid":"https://orcid.org/0000-0001-7633-4224","is_usi":true,"partner_ids":["inst:I1342911587"]}
+{"id":"oa:A5025674223","name":"Daniele Bonetta","orcid":"https://orcid.org/0000-0001-7633-4224","is_usi":false,"partner_ids":["inst:I1342911587"]}
 {"id":"oa:A5025785735","name":"Łukasz Chmielewski","orcid":"https://orcid.org/0000-0001-8978-5235","is_usi":false,"partner_ids":[]}
 {"id":"oa:A5025898522","name":"David M. Harrington","orcid":"https://orcid.org/0000-0002-3215-7155","is_usi":false,"partner_ids":["inst:I4210088762"]}
 {"id":"oa:A5026077421","name":"Ricardo Padilha","orcid":null,"is_usi":true,"partner_ids":[]}
@@ -456,7 +456,7 @@
 {"id":"oa:A5026624992","name":"Michael MacInnis","orcid":null,"is_usi":false,"partner_ids":["inst:I67031392"]}
 {"id":"oa:A5026634979","name":"T. Lunt","orcid":"https://orcid.org/0000-0002-7386-1456","is_usi":false,"partner_ids":["inst:I4210139716"]}
 {"id":"oa:A5026725266","name":"D. Choi","orcid":"https://orcid.org/0000-0002-3168-7226","is_usi":false,"partner_ids":["inst:I5124864"]}
-{"id":"oa:A5026729858","name":"Alberto Galbusera","orcid":"https://orcid.org/0000-0001-7213-0013","is_usi":true,"partner_ids":["inst:I93860229"]}
+{"id":"oa:A5026729858","name":"Alberto Galbusera","orcid":"https://orcid.org/0000-0001-7213-0013","is_usi":false,"partner_ids":["inst:I93860229"]}
 {"id":"oa:A5026735986","name":"Laurent Mounier","orcid":"https://orcid.org/0000-0001-9925-098X","is_usi":false,"partner_ids":["inst:I1294671590"]}
 {"id":"oa:A5026753368","name":"Juha Pärssinen","orcid":"https://orcid.org/0000-0003-3766-1593","is_usi":false,"partner_ids":["inst:I87653560"]}
 {"id":"oa:A5026778895","name":"Damien Pollet","orcid":"https://orcid.org/0000-0003-1850-2212","is_usi":false,"partner_ids":["inst:I2279609970"]}
@@ -552,7 +552,7 @@
 {"id":"oa:A5031290426","name":"Sté́phane Ducasse","orcid":"https://orcid.org/0000-0001-6070-6599","is_usi":false,"partner_ids":["inst:I1294671590","inst:I1326498283","inst:I2279609970","inst:I7454413"]}
 {"id":"oa:A5031325378","name":"P. K. Browning","orcid":"https://orcid.org/0000-0002-7089-5562","is_usi":false,"partner_ids":["inst:I28407311"]}
 {"id":"oa:A5031391729","name":"F. Matos","orcid":"https://orcid.org/0000-0002-3110-6639","is_usi":false,"partner_ids":["inst:I4210139716"]}
-{"id":"oa:A5031461662","name":"Cristina Silvano","orcid":"https://orcid.org/0000-0003-1668-0883","is_usi":true,"partner_ids":["inst:I189158943","inst:I93860229"]}
+{"id":"oa:A5031461662","name":"Cristina Silvano","orcid":"https://orcid.org/0000-0003-1668-0883","is_usi":false,"partner_ids":["inst:I189158943","inst:I93860229"]}
 {"id":"oa:A5031532116","name":"Alicia Hinostroza","orcid":null,"is_usi":false,"partner_ids":["inst:I93860229"]}
 {"id":"oa:A5031695847","name":"Giuseppe Serazzi","orcid":"https://orcid.org/0000-0002-1789-0615","is_usi":false,"partner_ids":["inst:I93860229"]}
 {"id":"oa:A5031712876","name":"Romain Robbes","orcid":"https://orcid.org/0000-0003-4569-6868","is_usi":true,"partner_ids":[]}
@@ -567,7 +567,7 @@
 {"id":"oa:A5032205387","name":"Thomas Pock","orcid":"https://orcid.org/0000-0001-6120-1058","is_usi":false,"partner_ids":["inst:I4092182","inst:I4210117258"]}
 {"id":"oa:A5032251414","name":"Bin Lin","orcid":"https://orcid.org/0000-0001-6307-8460","is_usi":true,"partner_ids":["inst:I145872427"]}
 {"id":"oa:A5032254287","name":"Fatemeh Chegini","orcid":"https://orcid.org/0000-0002-1536-4494","is_usi":true,"partner_ids":[]}
-{"id":"oa:A5032321081","name":"Cédric Hocquet","orcid":null,"is_usi":true,"partner_ids":["inst:I95674353","inst:I99464096"]}
+{"id":"oa:A5032321081","name":"Cédric Hocquet","orcid":null,"is_usi":false,"partner_ids":["inst:I95674353","inst:I99464096"]}
 {"id":"oa:A5032429587","name":"Chris Wu","orcid":null,"is_usi":false,"partner_ids":["inst:I131827901"]}
 {"id":"oa:A5032440557","name":"Paolo Melonr","orcid":null,"is_usi":false,"partner_ids":["inst:I172446870"]}
 {"id":"oa:A5032441791","name":"Boris Martinac","orcid":"https://orcid.org/0000-0001-8422-7082","is_usi":false,"partner_ids":["inst:I19514445"]}
@@ -643,9 +643,9 @@
 {"id":"oa:A5036050992","name":"Georg T. Becker","orcid":"https://orcid.org/0000-0002-1200-1508","is_usi":false,"partner_ids":["inst:I24603500"]}
 {"id":"oa:A5036071891","name":"Federico Nudo","orcid":"https://orcid.org/0000-0003-4418-3817","is_usi":false,"partner_ids":["inst:I45204951"]}
 {"id":"oa:A5036073948","name":"Z. Huang","orcid":"https://orcid.org/0000-0002-0175-2648","is_usi":false,"partner_ids":["inst:I63966007"]}
-{"id":"oa:A5036120394","name":"Leonardo Mariani","orcid":"https://orcid.org/0000-0001-9527-7042","is_usi":true,"partner_ids":["inst:I66752286"]}
+{"id":"oa:A5036120394","name":"Leonardo Mariani","orcid":"https://orcid.org/0000-0001-9527-7042","is_usi":false,"partner_ids":["inst:I66752286"]}
 {"id":"oa:A5036144178","name":"Tom Edsall","orcid":null,"is_usi":false,"partner_ids":["inst:I135428043"]}
-{"id":"oa:A5036254733","name":"Filippo Maria Bianchi","orcid":"https://orcid.org/0000-0002-7145-3846","is_usi":true,"partner_ids":["inst:I78037679"]}
+{"id":"oa:A5036254733","name":"Filippo Maria Bianchi","orcid":"https://orcid.org/0000-0002-7145-3846","is_usi":false,"partner_ids":["inst:I78037679"]}
 {"id":"oa:A5036263773","name":"Salvator Galea","orcid":null,"is_usi":false,"partner_ids":["inst:I241749"]}
 {"id":"oa:A5036358604","name":"E. Poli","orcid":"https://orcid.org/0000-0001-7552-4800","is_usi":false,"partner_ids":["inst:I4210139716","inst:I5124864"]}
 {"id":"oa:A5036380703","name":"Marco Paolieri","orcid":"https://orcid.org/0000-0001-5110-203X","is_usi":true,"partner_ids":[]}
@@ -671,7 +671,7 @@
 {"id":"oa:A5037220835","name":"Wolfgang Kastenmüller","orcid":"https://orcid.org/0000-0002-3835-1485","is_usi":false,"partner_ids":["inst:I25974101"]}
 {"id":"oa:A5037413685","name":"Maxime Kirgo","orcid":"https://orcid.org/0000-0001-9154-3032","is_usi":false,"partner_ids":["inst:I4210145102","inst:I4210139461","inst:I4210143116"]}
 {"id":"oa:A5037415187","name":"Hardi Peter","orcid":"https://orcid.org/0000-0001-9921-0937","is_usi":false,"partner_ids":["inst:I4210116419"]}
-{"id":"oa:A5037647727","name":"Eliã Batista","orcid":"https://orcid.org/0000-0001-9374-9288","is_usi":true,"partner_ids":["inst:I45643870"]}
+{"id":"oa:A5037647727","name":"Eliã Batista","orcid":"https://orcid.org/0000-0001-9374-9288","is_usi":false,"partner_ids":["inst:I45643870"]}
 {"id":"oa:A5037680267","name":"Scott Schaefer","orcid":"https://orcid.org/0000-0002-0988-1452","is_usi":false,"partner_ids":[]}
 {"id":"oa:A5037757117","name":"A. E. J. Hyvrinen","orcid":null,"is_usi":true,"partner_ids":[]}
 {"id":"oa:A5037814757","name":"Ya Shi Zhang","orcid":"https://orcid.org/0000-0003-3928-7021","is_usi":false,"partner_ids":["inst:I57206974"]}
@@ -719,7 +719,7 @@
 {"id":"oa:A5040052580","name":"Robert Kleinberg","orcid":"https://orcid.org/0000-0002-8306-3407","is_usi":false,"partner_ids":["inst:I205783295"]}
 {"id":"oa:A5040107971","name":"Antonino Sabetta","orcid":"https://orcid.org/0000-0003-3506-8374","is_usi":false,"partner_ids":[]}
 {"id":"oa:A5040274699","name":"Chiara Carminati","orcid":"https://orcid.org/0000-0002-1155-5752","is_usi":false,"partner_ids":["inst:I2802229908"]}
-{"id":"oa:A5040304386","name":"Konstantin Fackeldey","orcid":"https://orcid.org/0000-0002-4373-3672","is_usi":true,"partner_ids":["inst:I135140700"]}
+{"id":"oa:A5040304386","name":"Konstantin Fackeldey","orcid":"https://orcid.org/0000-0002-4373-3672","is_usi":false,"partner_ids":["inst:I135140700"]}
 {"id":"oa:A5040306534","name":"M. Griener","orcid":"https://orcid.org/0000-0003-2953-536X","is_usi":false,"partner_ids":["inst:I4210139716"]}
 {"id":"oa:A5040317240","name":"S. Varoutis","orcid":"https://orcid.org/0000-0002-7346-9569","is_usi":false,"partner_ids":["inst:I102335020","inst:I96673099"]}
 {"id":"oa:A5040323736","name":"Marcus J. Grote","orcid":"https://orcid.org/0000-0001-8129-0799","is_usi":false,"partner_ids":["inst:I1850255"]}
@@ -735,7 +735,7 @@
 {"id":"oa:A5040701753","name":"Cesare Fantuzzi","orcid":"https://orcid.org/0000-0002-8885-7951","is_usi":false,"partner_ids":["inst:I122346577"]}
 {"id":"oa:A5040709395","name":"Tianyue Chen","orcid":"https://orcid.org/0000-0003-0173-6274","is_usi":false,"partner_ids":["inst:I28407311","inst:I63966007"]}
 {"id":"oa:A5040723446","name":"Filipe Batoni Abdalla","orcid":"https://orcid.org/0000-0003-2063-4345","is_usi":false,"partner_ids":["inst:I17974374","inst:I203238179","inst:I45129253","inst:I80849659"]}
-{"id":"oa:A5040737267","name":"Jean Sidon","orcid":null,"is_usi":true,"partner_ids":[]}
+{"id":"oa:A5040737267","name":"Jean Sidon","orcid":null,"is_usi":false,"partner_ids":[]}
 {"id":"oa:A5040741120","name":"Ciara Rafferty","orcid":"https://orcid.org/0000-0002-3670-366X","is_usi":false,"partner_ids":["inst:I126231945"]}
 {"id":"oa:A5040750454","name":"Wei Huang","orcid":"https://orcid.org/0000-0001-9805-985X","is_usi":true,"partner_ids":[]}
 {"id":"oa:A5040890291","name":"Humberto Torreblanca","orcid":"https://orcid.org/0000-0002-1322-1545","is_usi":false,"partner_ids":["inst:I5124864"]}
@@ -818,7 +818,7 @@
 {"id":"oa:A5044968692","name":"Benoît Tain","orcid":"https://orcid.org/0000-0001-8865-4225","is_usi":false,"partner_ids":["inst:I2738703131","inst:I4210085861"]}
 {"id":"oa:A5044980082","name":"O. Sauter","orcid":"https://orcid.org/0000-0002-0099-6675","is_usi":false,"partner_ids":["inst:I5124864"]}
 {"id":"oa:A5044982326","name":"P. David","orcid":"https://orcid.org/0000-0003-4837-8507","is_usi":false,"partner_ids":["inst:I4210139716"]}
-{"id":"oa:A5045008777","name":"Lásaro Jonas Camargos","orcid":"https://orcid.org/0000-0002-4162-6160","is_usi":true,"partner_ids":["inst:I181391015"]}
+{"id":"oa:A5045008777","name":"Lásaro Jonas Camargos","orcid":"https://orcid.org/0000-0002-4162-6160","is_usi":false,"partner_ids":["inst:I181391015"]}
 {"id":"oa:A5045097606","name":"Yasutaka Kamei","orcid":"https://orcid.org/0000-0002-7058-1045","is_usi":false,"partner_ids":["inst:I135598925"]}
 {"id":"oa:A5045127387","name":"Martin Rinard","orcid":"https://orcid.org/0000-0001-8095-8523","is_usi":false,"partner_ids":[]}
 {"id":"oa:A5045191054","name":"Miho Janvier","orcid":"https://orcid.org/0000-0002-6203-5239","is_usi":false,"partner_ids":["inst:I1294671590","inst:I277688954","inst:I4210103272"]}
@@ -1088,9 +1088,9 @@
 {"id":"oa:A5060150376","name":"C. Ionita-Schrittweiser","orcid":null,"is_usi":false,"partner_ids":["inst:I190249584"]}
 {"id":"oa:A5060225735","name":"Juha Sorva","orcid":"https://orcid.org/0009-0003-1727-1317","is_usi":false,"partner_ids":["inst:I9927081"]}
 {"id":"oa:A5060265162","name":"Andrea Gallidabino","orcid":"https://orcid.org/0000-0003-4191-7766","is_usi":true,"partner_ids":[]}
-{"id":"oa:A5060384578","name":"Yudi Zheng","orcid":null,"is_usi":true,"partner_ids":["inst:I1342911587"]}
+{"id":"oa:A5060384578","name":"Yudi Zheng","orcid":null,"is_usi":false,"partner_ids":["inst:I1342911587"]}
 {"id":"oa:A5060386422","name":"Jack J. Lovell","orcid":"https://orcid.org/0000-0001-9565-3466","is_usi":false,"partner_ids":["inst:I1289243028"]}
-{"id":"oa:A5060494552","name":"Luca Pascarella","orcid":"https://orcid.org/0000-0001-8289-7736","is_usi":true,"partner_ids":["inst:I35440088"]}
+{"id":"oa:A5060494552","name":"Luca Pascarella","orcid":"https://orcid.org/0000-0001-8289-7736","is_usi":false,"partner_ids":["inst:I35440088"]}
 {"id":"oa:A5060547663","name":"Fengcai Wen","orcid":null,"is_usi":true,"partner_ids":[]}
 {"id":"oa:A5060583589","name":"L. Teriaca","orcid":"https://orcid.org/0000-0001-7298-2320","is_usi":false,"partner_ids":["inst:I4210116419"]}
 {"id":"oa:A5060592081","name":"Giulia Irene Ghilardi","orcid":null,"is_usi":false,"partner_ids":["inst:I19630809"]}
@@ -1318,9 +1318,9 @@
 {"id":"oa:A5072305376","name":"Rakesh Chenchu","orcid":null,"is_usi":false,"partner_ids":["inst:I205783295"]}
 {"id":"oa:A5072360071","name":"Camila P. Novaes","orcid":"https://orcid.org/0000-0002-5845-3649","is_usi":false,"partner_ids":["inst:I80849659"]}
 {"id":"oa:A5072368950","name":"Maks Ovsjanikov","orcid":"https://orcid.org/0000-0002-5867-4046","is_usi":false,"partner_ids":["inst:I97018004","inst:I4210145102","inst:I4210139461"]}
-{"id":"oa:A5072400487","name":"Christian Pilato","orcid":"https://orcid.org/0000-0001-9315-1788","is_usi":true,"partner_ids":["inst:I78577930","inst:I93860229"]}
+{"id":"oa:A5072400487","name":"Christian Pilato","orcid":"https://orcid.org/0000-0001-9315-1788","is_usi":false,"partner_ids":["inst:I78577930","inst:I93860229"]}
 {"id":"oa:A5072423303","name":"Yusuf Leblebici","orcid":null,"is_usi":false,"partner_ids":["inst:I5124864"]}
-{"id":"oa:A5072469042","name":"Lisa Gaedke-Merzhäuser","orcid":"https://orcid.org/0000-0002-7586-2727","is_usi":true,"partner_ids":["inst:I71920554"]}
+{"id":"oa:A5072469042","name":"Lisa Gaedke-Merzhäuser","orcid":"https://orcid.org/0000-0002-7586-2727","is_usi":false,"partner_ids":["inst:I71920554"]}
 {"id":"oa:A5072605212","name":"Leonardo S. Alt","orcid":"https://orcid.org/0000-0001-5976-5153","is_usi":true,"partner_ids":["inst:I4405269892"]}
 {"id":"oa:A5072680843","name":"Roberto Pietrantuono","orcid":"https://orcid.org/0000-0003-2449-1724","is_usi":false,"partner_ids":["inst:I71267560"]}
 {"id":"oa:A5072847906","name":"Elena Faggiano","orcid":"https://orcid.org/0000-0001-5027-3910","is_usi":false,"partner_ids":["inst:I93860229"]}
@@ -1335,7 +1335,7 @@
 {"id":"oa:A5073257171","name":"Edgar Pek","orcid":null,"is_usi":false,"partner_ids":["inst:I157725225"]}
 {"id":"oa:A5073274401","name":"Lonnie Princehouse","orcid":null,"is_usi":false,"partner_ids":["inst:I205783295"]}
 {"id":"oa:A5073285759","name":"Giovanni Piumatti","orcid":"https://orcid.org/0000-0003-4241-1812","is_usi":false,"partner_ids":[]}
-{"id":"oa:A5073295952","name":"Ernest Alsina Ballester","orcid":"https://orcid.org/0000-0001-9095-9685","is_usi":true,"partner_ids":["inst:I158438070"]}
+{"id":"oa:A5073295952","name":"Ernest Alsina Ballester","orcid":"https://orcid.org/0000-0001-9095-9685","is_usi":false,"partner_ids":["inst:I158438070"]}
 {"id":"oa:A5073331405","name":"Stefano Campanella","orcid":"https://orcid.org/0009-0002-9705-7187","is_usi":true,"partner_ids":[]}
 {"id":"oa:A5073393258","name":"Andreas Veeser","orcid":"https://orcid.org/0000-0002-2152-2911","is_usi":false,"partner_ids":["inst:I189158943"]}
 {"id":"oa:A5073459786","name":"R Karimov","orcid":"https://orcid.org/0009-0003-5047-2516","is_usi":false,"partner_ids":["inst:I5124864"]}
@@ -1358,10 +1358,10 @@
 {"id":"oa:A5074405525","name":"Cedric Kar-Wai Tsui","orcid":"https://orcid.org/0000-0002-7346-8312","is_usi":false,"partner_ids":["inst:I36258959","inst:I5124864"]}
 {"id":"oa:A5074427522","name":"Nur Zulaikha Mohd Afandi","orcid":"https://orcid.org/0000-0002-1470-7969","is_usi":false,"partner_ids":["inst:I51569856"]}
 {"id":"oa:A5074440322","name":"Nicolò Perino","orcid":null,"is_usi":true,"partner_ids":[]}
-{"id":"oa:A5074547557","name":"Lubomír Bulej","orcid":"https://orcid.org/0000-0002-4573-6084","is_usi":true,"partner_ids":["inst:I21250087"]}
+{"id":"oa:A5074547557","name":"Lubomír Bulej","orcid":"https://orcid.org/0000-0002-4573-6084","is_usi":false,"partner_ids":["inst:I21250087"]}
 {"id":"oa:A5074736210","name":"Janet van Niekerk","orcid":"https://orcid.org/0000-0002-4334-2057","is_usi":false,"partner_ids":["inst:I71920554"]}
 {"id":"oa:A5074911979","name":"Alessandro Moro","orcid":"https://orcid.org/0009-0007-8141-2486","is_usi":false,"partner_ids":["inst:I4210155236"]}
-{"id":"oa:A5074980148","name":"Patrick Sanan","orcid":"https://orcid.org/0000-0003-3968-8482","is_usi":true,"partner_ids":["inst:I35440088"]}
+{"id":"oa:A5074980148","name":"Patrick Sanan","orcid":"https://orcid.org/0000-0003-3968-8482","is_usi":false,"partner_ids":["inst:I35440088"]}
 {"id":"oa:A5075050234","name":"Georgi Nedeltchev Gaydadjiev","orcid":"https://orcid.org/0000-0002-3678-7007","is_usi":false,"partner_ids":["inst:I4210143063","inst:I98358874"]}
 {"id":"oa:A5075054918","name":"Pedro Tomás","orcid":"https://orcid.org/0000-0001-8083-4432","is_usi":false,"partner_ids":["inst:I141596103"]}
 {"id":"oa:A5075079896","name":"Thomas Eisenbarth","orcid":"https://orcid.org/0000-0003-1116-6973","is_usi":false,"partner_ids":["inst:I904495901","inst:I107077323","inst:I63772739"]}
@@ -1403,7 +1403,7 @@
 {"id":"oa:A5076651122","name":"Dirk Pleiter","orcid":"https://orcid.org/0000-0001-7296-7817","is_usi":false,"partner_ids":["inst:I86987016"]}
 {"id":"oa:A5076815174","name":"Kyoji Shibutani","orcid":null,"is_usi":false,"partner_ids":["inst:I4210143797"]}
 {"id":"oa:A5076974790","name":"Jérôme Guzzi","orcid":"https://orcid.org/0000-0002-1263-4110","is_usi":true,"partner_ids":[]}
-{"id":"oa:A5077005193","name":"Gianluca Palermo","orcid":"https://orcid.org/0000-0001-7955-8012","is_usi":true,"partner_ids":["inst:I93860229"]}
+{"id":"oa:A5077005193","name":"Gianluca Palermo","orcid":"https://orcid.org/0000-0001-7955-8012","is_usi":false,"partner_ids":["inst:I93860229"]}
 {"id":"oa:A5077061819","name":"Zulia Kurnia Dewi Nurlisman","orcid":null,"is_usi":false,"partner_ids":["inst:I4405280660"]}
 {"id":"oa:A5077145830","name":"Laura Scaramuzzo","orcid":"https://orcid.org/0000-0001-6570-121X","is_usi":false,"partner_ids":["inst:I4210113215"]}
 {"id":"oa:A5077180647","name":"Pietro Braione","orcid":"https://orcid.org/0000-0001-9307-6781","is_usi":false,"partner_ids":["inst:I66752286"]}
@@ -1430,7 +1430,7 @@
 {"id":"oa:A5078067853","name":"Mira Mezini","orcid":"https://orcid.org/0000-0001-6563-7537","is_usi":false,"partner_ids":["inst:I31512782"]}
 {"id":"oa:A5078308527","name":"Pietro Verzelli","orcid":"https://orcid.org/0000-0003-4470-7182","is_usi":true,"partner_ids":[]}
 {"id":"oa:A5078436726","name":"Thomas Würthinger","orcid":"https://orcid.org/0009-0007-0441-5173","is_usi":false,"partner_ids":["inst:I1342911587"]}
-{"id":"oa:A5078445362","name":"Lorenzo Livi","orcid":"https://orcid.org/0000-0001-6384-4743","is_usi":true,"partner_ids":["inst:I23923803","inst:I46247651"]}
+{"id":"oa:A5078445362","name":"Lorenzo Livi","orcid":"https://orcid.org/0000-0001-6384-4743","is_usi":false,"partner_ids":["inst:I23923803","inst:I46247651"]}
 {"id":"oa:A5078587812","name":"Nishant Sinha","orcid":null,"is_usi":false,"partner_ids":["inst:I74973139"]}
 {"id":"oa:A5078662981","name":"Andrea Villaverde","orcid":"https://orcid.org/0000-0001-6672-2872","is_usi":false,"partner_ids":["inst:I182083151"]}
 {"id":"oa:A5078677176","name":"Teuta Mehmeti","orcid":"https://orcid.org/0009-0004-0272-0607","is_usi":false,"partner_ids":["inst:I57825437"]}
@@ -1534,7 +1534,7 @@
 {"id":"oa:A5084294378","name":"Steffen Juilf Smolka","orcid":"https://orcid.org/0000-0001-8625-5490","is_usi":false,"partner_ids":["inst:I205783295"]}
 {"id":"oa:A5084297425","name":"Federico Errica","orcid":"https://orcid.org/0000-0001-5181-2904","is_usi":false,"partner_ids":["inst:I4210164122"]}
 {"id":"oa:A5084346432","name":"Erico Vanini","orcid":null,"is_usi":false,"partner_ids":["inst:I135428043"]}
-{"id":"oa:A5084379948","name":"Aleksandar Erdeljan","orcid":"https://orcid.org/0000-0002-8970-6928","is_usi":true,"partner_ids":["inst:I170726198"]}
+{"id":"oa:A5084379948","name":"Aleksandar Erdeljan","orcid":"https://orcid.org/0000-0002-8970-6928","is_usi":false,"partner_ids":["inst:I170726198"]}
 {"id":"oa:A5084395830","name":"Saul Garavaglia","orcid":"https://orcid.org/0000-0002-8433-1901","is_usi":false,"partner_ids":["inst:I4210155236"]}
 {"id":"oa:A5084639710","name":"Vincenzo Riccio","orcid":"https://orcid.org/0000-0002-6229-8231","is_usi":false,"partner_ids":["inst:I129043915"]}
 {"id":"oa:A5084683187","name":"J. Moralès","orcid":"https://orcid.org/0000-0002-3140-0504","is_usi":false,"partner_ids":["inst:I2738703131"]}
@@ -1600,7 +1600,7 @@
 {"id":"oa:A5087822533","name":"K. Sasikumar Raja","orcid":"https://orcid.org/0000-0002-1192-1804","is_usi":false,"partner_ids":["inst:I140717209"]}
 {"id":"oa:A5087916728","name":"A. Snicker","orcid":"https://orcid.org/0000-0001-9604-9666","is_usi":false,"partner_ids":["inst:I87653560"]}
 {"id":"oa:A5087966566","name":"Bart De Pontieu","orcid":"https://orcid.org/0000-0002-8370-952X","is_usi":false,"partner_ids":["inst:I1287521167","inst:I184942183"]}
-{"id":"oa:A5088102530","name":"Illia Horenko","orcid":"https://orcid.org/0000-0002-4964-8014","is_usi":true,"partner_ids":["inst:I153267046"]}
+{"id":"oa:A5088102530","name":"Illia Horenko","orcid":"https://orcid.org/0000-0002-4964-8014","is_usi":false,"partner_ids":["inst:I153267046"]}
 {"id":"oa:A5088135366","name":"Gerhard Weikum","orcid":"https://orcid.org/0000-0003-4959-6098","is_usi":false,"partner_ids":[]}
 {"id":"oa:A5088172720","name":"W. Dekeyser","orcid":"https://orcid.org/0000-0003-1954-3729","is_usi":false,"partner_ids":["inst:I99464096"]}
 {"id":"oa:A5088286405","name":"Greg Colyer","orcid":null,"is_usi":false,"partner_ids":["inst:I23923803","inst:I40120149"]}
@@ -1622,7 +1622,7 @@
 {"id":"oa:A5088798709","name":"Bailin Deng","orcid":"https://orcid.org/0000-0002-0158-7670","is_usi":false,"partner_ids":["inst:I5124864"]}
 {"id":"oa:A5088820233","name":"B. Linehan","orcid":"https://orcid.org/0000-0001-9133-1662","is_usi":false,"partner_ids":["inst:I63966007"]}
 {"id":"oa:A5088885806","name":"Eduardo J. de Mericia","orcid":"https://orcid.org/0000-0002-4672-5467","is_usi":false,"partner_ids":["inst:I80849659"]}
-{"id":"oa:A5088959189","name":"Nicolò Navarin","orcid":"https://orcid.org/0000-0002-4108-1754","is_usi":true,"partner_ids":["inst:I138689650"]}
+{"id":"oa:A5088959189","name":"Nicolò Navarin","orcid":"https://orcid.org/0000-0002-4108-1754","is_usi":false,"partner_ids":["inst:I138689650"]}
 {"id":"oa:A5089086372","name":"Alessandro Puiatti","orcid":"https://orcid.org/0000-0002-9745-1515","is_usi":true,"partner_ids":[]}
 {"id":"oa:A5089125756","name":"Johann Großschädl","orcid":"https://orcid.org/0009-0006-3210-3102","is_usi":false,"partner_ids":["inst:I36234482"]}
 {"id":"oa:A5089227483","name":"Mauro Luigi Drago","orcid":null,"is_usi":false,"partner_ids":["inst:I93860229"]}
@@ -1634,7 +1634,7 @@
 {"id":"oa:A5089584032","name":"James Howe","orcid":"https://orcid.org/0000-0002-6498-3099","is_usi":false,"partner_ids":["inst:I126231945"]}
 {"id":"oa:A5089606753","name":"Boris Cherry","orcid":"https://orcid.org/0009-0000-0347-5632","is_usi":false,"partner_ids":["inst:I149768937"]}
 {"id":"oa:A5089664450","name":"Étienne Rivière","orcid":"https://orcid.org/0000-0002-4133-394X","is_usi":false,"partner_ids":["inst:I57825437"]}
-{"id":"oa:A5089721220","name":"Marco Macchetti","orcid":null,"is_usi":true,"partner_ids":["inst:I93860229","inst:I4210149612","inst:I4210146414"]}
+{"id":"oa:A5089721220","name":"Marco Macchetti","orcid":null,"is_usi":false,"partner_ids":["inst:I93860229","inst:I4210149612","inst:I4210146414"]}
 {"id":"oa:A5089843148","name":"Alberto Piatti","orcid":"https://orcid.org/0000-0002-5196-4630","is_usi":true,"partner_ids":[]}
 {"id":"oa:A5089845970","name":"Martin Emil Jakobsen","orcid":"https://orcid.org/0000-0002-6844-0198","is_usi":false,"partner_ids":["inst:I124055696","inst:I4210145385"]}
 {"id":"oa:A5090015947","name":"Marco Kaufmann","orcid":"https://orcid.org/0000-0002-4810-7734","is_usi":false,"partner_ids":["inst:I202697423"]}
@@ -1709,12 +1709,12 @@
 {"id":"oa:A5101402532","name":"Zipeng Ye","orcid":"https://orcid.org/0000-0002-4322-7550","is_usi":false,"partner_ids":["inst:I99065089"]}
 {"id":"oa:A5101474633","name":"Alexander Gerber","orcid":"https://orcid.org/0009-0002-4966-4302","is_usi":false,"partner_ids":["inst:I114090438"]}
 {"id":"oa:A5101499242","name":"Giovanni Rosa","orcid":"https://orcid.org/0000-0002-5241-1608","is_usi":false,"partner_ids":["inst:I129627893"]}
-{"id":"oa:A5101516329","name":"Steffen Albrecht","orcid":"https://orcid.org/0000-0002-9765-4136","is_usi":true,"partner_ids":["inst:I197323543","inst:I4210094062"]}
+{"id":"oa:A5101516329","name":"Steffen Albrecht","orcid":"https://orcid.org/0000-0002-9765-4136","is_usi":false,"partner_ids":["inst:I197323543","inst:I4210094062"]}
 {"id":"oa:A5101519422","name":"Madhu Sudan","orcid":"https://orcid.org/0000-0003-3718-6489","is_usi":false,"partner_ids":[]}
 {"id":"oa:A5101542747","name":"Jörg Schröder","orcid":"https://orcid.org/0000-0001-7960-9553","is_usi":false,"partner_ids":["inst:I62318514"]}
 {"id":"oa:A5101545991","name":"Sean W. Conroy","orcid":"https://orcid.org/0000-0002-7033-7843","is_usi":false,"partner_ids":["inst:I123387679"]}
 {"id":"oa:A5101546784","name":"Fabio Martinelli","orcid":"https://orcid.org/0000-0002-6721-9395","is_usi":false,"partner_ids":["inst:I4210155236"]}
-{"id":"oa:A5101585341","name":"Alexander L. Wolf","orcid":"https://orcid.org/0000-0002-4901-1646","is_usi":true,"partner_ids":["inst:I47508984"]}
+{"id":"oa:A5101585341","name":"Alexander L. Wolf","orcid":"https://orcid.org/0000-0002-4901-1646","is_usi":false,"partner_ids":["inst:I47508984"]}
 {"id":"oa:A5101593687","name":"Zheng Gong","orcid":"https://orcid.org/0000-0002-1794-816X","is_usi":false,"partner_ids":["inst:I187400657"]}
 {"id":"oa:A5101626422","name":"Changhoon Kim","orcid":"https://orcid.org/0009-0007-9892-3223","is_usi":false,"partner_ids":[]}
 {"id":"oa:A5101695003","name":"Bohan Yang","orcid":"https://orcid.org/0000-0002-5204-1707","is_usi":false,"partner_ids":["inst:I4210114974","inst:I99464096"]}
@@ -1757,7 +1757,7 @@
 {"id":"oa:A5103921552","name":"Sathish Chandra","orcid":null,"is_usi":true,"partner_ids":[]}
 {"id":"oa:A5103949997","name":"Barbara Eva Hammer","orcid":null,"is_usi":false,"partner_ids":["inst:I20121455"]}
 {"id":"oa:A5104027576","name":"Guido Ciraolo","orcid":"https://orcid.org/0009-0009-1539-8537","is_usi":false,"partner_ids":["inst:I2738703131"]}
-{"id":"oa:A5104048766","name":"Rodrigo Schmidt","orcid":null,"is_usi":true,"partner_ids":["inst:I5124864"]}
+{"id":"oa:A5104048766","name":"Rodrigo Schmidt","orcid":null,"is_usi":false,"partner_ids":["inst:I5124864"]}
 {"id":"oa:A5104048953","name":"Michal Young","orcid":"https://orcid.org/0009-0007-9223-2093","is_usi":false,"partner_ids":["inst:I181233156"]}
 {"id":"oa:A5104173203","name":"Matteo Beghi","orcid":null,"is_usi":false,"partner_ids":["inst:I93860229"]}
 {"id":"oa:A5104299171","name":"Maria Nikoline Rasmussen","orcid":null,"is_usi":false,"partner_ids":["inst:I177969490"]}
@@ -1809,7 +1809,7 @@
 {"id":"oa:A5109832294","name":"Bratislav Milić","orcid":null,"is_usi":false,"partner_ids":["inst:I39343248"]}
 {"id":"oa:A5109853057","name":"Aleksander Kostadinov","orcid":null,"is_usi":true,"partner_ids":[]}
 {"id":"oa:A5109870616","name":"T. Golfinopoulos","orcid":"https://orcid.org/0000-0002-0898-5217","is_usi":false,"partner_ids":["inst:I63966007"]}
-{"id":"oa:A5109877399","name":"Mariagiovanna Sami","orcid":null,"is_usi":true,"partner_ids":["inst:I93860229"]}
+{"id":"oa:A5109877399","name":"Mariagiovanna Sami","orcid":null,"is_usi":false,"partner_ids":["inst:I93860229"]}
 {"id":"oa:A5109949206","name":"M. Cecconello","orcid":"https://orcid.org/0000-0002-2571-1920","is_usi":false,"partner_ids":["inst:I123387679"]}
 {"id":"oa:A5109999873","name":"Elizabeth O’Sullivan","orcid":null,"is_usi":false,"partner_ids":["inst:I126231945"]}
 {"id":"oa:A5110024902","name":"Madan Sathe","orcid":null,"is_usi":false,"partner_ids":["inst:I1850255","inst:I4210112894"]}

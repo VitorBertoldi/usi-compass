@@ -40,6 +40,7 @@ class PartnerData:
         self.authorships: list[Authorship] = []
         self.institutions: dict[str, PartnerInstitution] = {}
         self.openalex_authors: dict[str, OpenAlexAuthor] = {}
+        self._usi_votes: dict[str, list[bool]] = {}
         self.usi_authors_total = 0
         self.usi_authors_matched = 0
         self.rolled_up = 0
@@ -120,13 +121,13 @@ class PartnerData:
     def _add_openalex_author(
         self, researcher_id: str, name: str, orcid: str | None, is_usi: bool, partner_ids: list[str]
     ) -> None:
+        votes = self._usi_votes.setdefault(researcher_id, [])
+        votes.append(is_usi)
         existing = self.openalex_authors.get(researcher_id)
         if existing is None:
-            self.openalex_authors[researcher_id] = OpenAlexAuthor(
-                id=researcher_id, name=name, orcid=orcid, is_usi=is_usi, partner_ids=list(partner_ids)
-            )
-            return
-        existing.is_usi = existing.is_usi or is_usi  # USI on any article → a USI person
+            existing = OpenAlexAuthor(id=researcher_id, name=name, orcid=orcid, is_usi=is_usi, partner_ids=[])
+            self.openalex_authors[researcher_id] = existing
+        existing.is_usi = sum(votes) > len(votes) / 2  # USI on most of their articles with us
         existing.partner_ids.extend(pid for pid in partner_ids if pid not in existing.partner_ids)
 
 
