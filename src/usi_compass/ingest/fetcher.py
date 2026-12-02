@@ -35,9 +35,9 @@ class CachedFetcher:
         self._min_interval_seconds = min_interval_seconds
         self._max_retries = max_retries
         self._last_request_at = 0.0
+        self._secret_params = secret_params or {}
         self._client = httpx.Client(
             headers={"User-Agent": USER_AGENT},
-            params=secret_params,
             follow_redirects=True,
             timeout=30.0,
         )
@@ -66,7 +66,8 @@ class CachedFetcher:
         for attempt in range(1, self._max_retries + 1):
             self._wait_for_rate_limit()
             try:
-                response = self._client.get(url)
+                # Merge into the URL's own query; client-level params would replace it.
+                response = self._client.get(httpx.URL(url).copy_merge_params(self._secret_params))
                 self.network_requests += 1
                 if response.status_code == 404:
                     return _NOT_FOUND_MARKER

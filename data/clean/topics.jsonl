@@ -4,6 +4,7 @@
 {"id":"topic:T10029","name":"Climate variability and models","subfield":"Global and Planetary Change","field":"Environmental Science"}
 {"id":"topic:T10036","name":"Advanced Neural Network Applications","subfield":"Computer Vision and Pattern Recognition","field":"Computer Science"}
 {"id":"topic:T10039","name":"Stellar, planetary, and galactic studies","subfield":"Astronomy and Astrophysics","field":"Physics and Astronomy"}
+{"id":"topic:T10040","name":"Adaptive Control of Nonlinear Systems","subfield":"Control and Systems Engineering","field":"Engineering"}
 {"id":"topic:T10041","name":"COVID-19 Clinical Research Studies","subfield":"Infectious Diseases","field":"Medicine"}
 {"id":"topic:T10044","name":"Protein Structure and Dynamics","subfield":"Molecular Biology","field":"Biochemistry, Genetics and Molecular Biology"}
 {"id":"topic:T10047","name":"Financial Markets and Investment Strategies","subfield":"Finance","field":"Economics, Econometrics and Finance"}
@@ -32,13 +33,16 @@
 {"id":"topic:T10148","name":"Advanced MIMO Systems Optimization","subfield":"Electrical and Electronic Engineering","field":"Engineering"}
 {"id":"topic:T10159","name":"Ionosphere and magnetosphere dynamics","subfield":"Space and Planetary Science","field":"Earth and Planetary Sciences"}
 {"id":"topic:T10161","name":"Rock Mechanics and Modeling","subfield":"Mechanics of Materials","field":"Engineering"}
+{"id":"topic:T10162","name":"Online and Blended Learning","subfield":"Education","field":"Social Sciences"}
 {"id":"topic:T10172","name":"Cardiac Valve Diseases and Treatments","subfield":"Cardiology and Cardiovascular Medicine","field":"Medicine"}
 {"id":"topic:T10173","name":"Computational Fluid Dynamics and Aerodynamics","subfield":"Computational Mechanics","field":"Engineering"}
 {"id":"topic:T10181","name":"Natural Language Processing Techniques","subfield":"Artificial Intelligence","field":"Computer Science"}
 {"id":"topic:T10201","name":"Speech Recognition and Synthesis","subfield":"Artificial Intelligence","field":"Computer Science"}
 {"id":"topic:T10203","name":"Recommender Systems and Techniques","subfield":"Information Systems","field":"Computer Science"}
 {"id":"topic:T10211","name":"Computational Drug Discovery Methods","subfield":"Drug Discovery","field":"Pharmacology, Toxicology and Pharmaceutics"}
+{"id":"topic:T10215","name":"Semantic Web and Ontologies","subfield":"Artificial Intelligence","field":"Computer Science"}
 {"id":"topic:T10217","name":"Cardiac electrophysiology and arrhythmias","subfield":"Cardiology and Cardiovascular Medicine","field":"Medicine"}
+{"id":"topic:T10220","name":"Machine Fault Diagnosis Techniques","subfield":"Control and Systems Engineering","field":"Engineering"}
 {"id":"topic:T10223","name":"Microgrid Control and Optimization","subfield":"Control and Systems Engineering","field":"Engineering"}
 {"id":"topic:T10224","name":"Quantum Chromodynamics and Particle Interactions","subfield":"Nuclear and High Energy Physics","field":"Physics and Astronomy"}
 {"id":"topic:T10229","name":"Geometric Analysis and Curvature Flows","subfield":"Applied Mathematics","field":"Mathematics"}
@@ -73,10 +77,12 @@
 {"id":"topic:T10356","name":"Orthodontics and Dentofacial Orthopedics","subfield":"Orthodontics","field":"Dentistry"}
 {"id":"topic:T10360","name":"Fluid Dynamics and Turbulent Flows","subfield":"Computational Mechanics","field":"Engineering"}
 {"id":"topic:T10363","name":"Low-power high-performance VLSI design","subfield":"Electrical and Electronic Engineering","field":"Engineering"}
+{"id":"topic:T10366","name":"Discourse Analysis in Language Studies","subfield":"Linguistics and Language","field":"Social Sciences"}
 {"id":"topic:T10372","name":"Cardiac Imaging and Diagnostics","subfield":"Radiology, Nuclear Medicine and Imaging","field":"Medicine"}
 {"id":"topic:T10374","name":"Advanced Graph Theory Research","subfield":"Computational Theory and Mathematics","field":"Computer Science"}
 {"id":"topic:T10379","name":"Cellular Mechanics and Interactions","subfield":"Cell Biology","field":"Biochemistry, Genetics and Molecular Biology"}
 {"id":"topic:T10382","name":"Quantum and electron transport phenomena","subfield":"Condensed Matter Physics","field":"Physics and Astronomy"}
+{"id":"topic:T10383","name":"Language, Discourse, Communication Strategies","subfield":"Language and Linguistics","field":"Arts and Humanities"}
 {"id":"topic:T10396","name":"Fatigue and fracture mechanics","subfield":"Mechanics of Materials","field":"Engineering"}
 {"id":"topic:T10399","name":"Hydrocarbon exploration and reservoir analysis","subfield":"Geology","field":"Earth and Planetary Sciences"}
 {"id":"topic:T10400","name":"Network Security and Intrusion Detection","subfield":"Computer Networks and Communications","field":"Computer Science"}
@@ -152,6 +158,7 @@
 {"id":"topic:T10745","name":"Heart Rate Variability and Autonomic Control","subfield":"Cardiology and Cardiovascular Medicine","field":"Medicine"}
 {"id":"topic:T10764","name":"Privacy-Preserving Technologies in Data","subfield":"Artificial Intelligence","field":"Computer Science"}
 {"id":"topic:T10767","name":"Advanced Photonic Communication Systems","subfield":"Electrical and Electronic Engineering","field":"Engineering"}
+{"id":"topic:T10768","name":"Electric Vehicles and Infrastructure","subfield":"Electrical and Electronic Engineering","field":"Engineering"}
 {"id":"topic:T10772","name":"Distributed systems and fault tolerance","subfield":"Computer Networks and Communications","field":"Computer Science"}
 {"id":"topic:T10775","name":"Generative Adversarial Networks and Image Synthesis","subfield":"Computer Vision and Pattern Recognition","field":"Computer Science"}
 {"id":"topic:T10780","name":"Reliability and Maintenance Optimization","subfield":"Safety, Risk, Reliability and Quality","field":"Engineering"}
@@ -175,8 +182,10 @@
 {"id":"topic:T10856","name":"Intellectual Property and Patents","subfield":"Management of Technology and Innovation","field":"Business, Management and Accounting"}
 {"id":"topic:T10860","name":"Speech and Audio Processing","subfield":"Signal Processing","field":"Computer Science"}
 {"id":"topic:T10868","name":"Soft Robotics and Applications","subfield":"Biomedical Engineering","field":"Engineering"}
+{"id":"topic:T10876","name":"Fault Detection and Control Systems","subfield":"Control and Systems Engineering","field":"Engineering"}
 {"id":"topic:T10883","name":"Ethics and Social Impacts of AI","subfield":"Artificial Intelligence","field":"Computer Science"}
 {"id":"topic:T10888","name":"Augmented Reality Applications","subfield":"Computer Vision and Pattern Recognition","field":"Computer Science"}
+{"id":"topic:T10891","name":"Radar Systems and Signal Processing","subfield":"Aerospace Engineering","field":"Engineering"}
 {"id":"topic:T10894","name":"Groundwater flow and contamination studies","subfield":"Environmental Engineering","field":"Environmental Science"}
 {"id":"topic:T10904","name":"Embedded Systems Design Techniques","subfield":"Hardware and Architecture","field":"Computer Science"}
 {"id":"topic:T10914","name":"Tactile and Sensory Interactions","subfield":"Cognitive Neuroscience","field":"Neuroscience"}
@@ -192,6 +201,8 @@
 {"id":"topic:T10951","name":"Cryptographic Implementations and Security","subfield":"Hardware and Architecture","field":"Computer Science"}
 {"id":"topic:T10953","name":"E-Government and Public Services","subfield":"Political Science and International Relations","field":"Social Sciences"}
 {"id":"topic:T10963","name":"Advanced Optimization Algorithms Research","subfield":"Numerical Analysis","field":"Mathematics"}
+{"id":"topic:T10964","name":"Wireless Communication Security Techniques","subfield":"Electrical and Electronic Engineering","field":"Engineering"}
+{"id":"topic:T10972","name":"Power Systems Fault Detection","subfield":"Control and Systems Engineering","field":"Engineering"}
 {"id":"topic:T10983","name":"Aortic aneurysm repair treatments","subfield":"Surgery","field":"Medicine"}
 {"id":"topic:T10996","name":"Computational Geometry and Mesh Generation","subfield":"Computer Graphics and Computer-Aided Design","field":"Computer Science"}
 {"id":"topic:T11003","name":"Disability Rights and Representation","subfield":"Sociology and Political Science","field":"Social Sciences"}
@@ -234,7 +245,9 @@
 {"id":"topic:T11270","name":"Complex Systems and Time Series Analysis","subfield":"Economics and Econometrics","field":"Economics, Econometrics and Finance"}
 {"id":"topic:T11272","name":"Nanowire Synthesis and Applications","subfield":"Electronic, Optical and Magnetic Materials","field":"Materials Science"}
 {"id":"topic:T11273","name":"Advanced Graph Neural Networks","subfield":"Artificial Intelligence","field":"Computer Science"}
+{"id":"topic:T11276","name":"Solar Radiation and Photovoltaics","subfield":"Renewable Energy, Sustainability and the Environment","field":"Energy"}
 {"id":"topic:T11289","name":"Single-cell and spatial transcriptomics","subfield":"Molecular Biology","field":"Biochemistry, Genetics and Molecular Biology"}
+{"id":"topic:T11299","name":"Problem and Project Based Learning","subfield":"Education","field":"Social Sciences"}
 {"id":"topic:T11303","name":"Bayesian Modeling and Causal Inference","subfield":"Artificial Intelligence","field":"Computer Science"}
 {"id":"topic:T11307","name":"Domain Adaptation and Few-Shot Learning","subfield":"Artificial Intelligence","field":"Computer Science"}
 {"id":"topic:T11323","name":"Gamma-ray bursts and supernovae","subfield":"Astronomy and Astrophysics","field":"Physics and Astronomy"}
@@ -256,6 +269,7 @@
 {"id":"topic:T11450","name":"Model-Driven Software Engineering Techniques","subfield":"Software","field":"Computer Science"}
 {"id":"topic:T11462","name":"Museums and Cultural Heritage","subfield":"Museology","field":"Arts and Humanities"}
 {"id":"topic:T11468","name":"Genetic Mapping and Diversity in Plants and Animals","subfield":"Genetics","field":"Biochemistry, Genetics and Molecular Biology"}
+{"id":"topic:T11478","name":"Caching and Content Delivery","subfield":"Computer Networks and Communications","field":"Computer Science"}
 {"id":"topic:T11484","name":"Adaptive optics and wavefront sensing","subfield":"Atomic and Molecular Physics, and Optics","field":"Physics and Astronomy"}
 {"id":"topic:T11498","name":"Security in Wireless Sensor Networks","subfield":"Computer Networks and Communications","field":"Computer Science"}
 {"id":"topic:T11504","name":"Advanced Authentication Protocols Security","subfield":"Computer Networks and Communications","field":"Computer Science"}
@@ -277,20 +291,24 @@
 {"id":"topic:T11614","name":"Cloud Data Security Solutions","subfield":"Information Systems","field":"Computer Science"}
 {"id":"topic:T11630","name":"Petroleum Processing and Analysis","subfield":"Analytical Chemistry","field":"Chemistry"}
 {"id":"topic:T11644","name":"Spam and Phishing Detection","subfield":"Information Systems","field":"Computer Science"}
+{"id":"topic:T11657","name":"Digital and Traditional Archives Management","subfield":"Conservation","field":"Arts and Humanities"}
 {"id":"topic:T11675","name":"Open Source Software Innovations","subfield":"Computer Science Applications","field":"Computer Science"}
 {"id":"topic:T11689","name":"Adversarial Robustness in Machine Learning","subfield":"Artificial Intelligence","field":"Computer Science"}
 {"id":"topic:T11693","name":"Cryptography and Residue Arithmetic","subfield":"Information Systems","field":"Computer Science"}
 {"id":"topic:T11697","name":"Numerical Methods and Algorithms","subfield":"Computational Theory and Mathematics","field":"Computer Science"}
+{"id":"topic:T11710","name":"Biomedical Text Mining and Ontologies","subfield":"Health Informatics","field":"Medicine"}
 {"id":"topic:T11714","name":"Multimodal Machine Learning Applications","subfield":"Computer Vision and Pattern Recognition","field":"Computer Science"}
 {"id":"topic:T11721","name":"Blood properties and coagulation","subfield":"Hematology","field":"Medicine"}
 {"id":"topic:T11734","name":"Decision Support System Applications","subfield":"Management Information Systems","field":"Business, Management and Accounting"}
 {"id":"topic:T11741","name":"Flexible and Reconfigurable Manufacturing Systems","subfield":"Industrial and Manufacturing Engineering","field":"Engineering"}
 {"id":"topic:T11757","name":"Seismic Waves and Analysis","subfield":"Geophysics","field":"Earth and Planetary Sciences"}
+{"id":"topic:T11779","name":"Higher Education and Employability","subfield":"Education","field":"Social Sciences"}
 {"id":"topic:T11793","name":"Recreation, Leisure, Wilderness Management","subfield":"Tourism, Leisure and Hospitality Management","field":"Business, Management and Accounting"}
 {"id":"topic:T11799","name":"Adhesion, Friction, and Surface Interactions","subfield":"Mechanics of Materials","field":"Engineering"}
 {"id":"topic:T11800","name":"User Authentication and Security Systems","subfield":"Information Systems","field":"Computer Science"}
 {"id":"topic:T11801","name":"Reservoir Engineering and Simulation Methods","subfield":"Fuel Technology","field":"Energy"}
 {"id":"topic:T11804","name":"Quantum many-body systems","subfield":"Condensed Matter Physics","field":"Physics and Astronomy"}
+{"id":"topic:T11810","name":"Complex Systems and Decision Making","subfield":"Management Science and Operations Research","field":"Decision Sciences"}
 {"id":"topic:T11829","name":"Mathematical Biology Tumor Growth","subfield":"Modeling and Simulation","field":"Mathematics"}
 {"id":"topic:T11875","name":"Statistics Education and Methodologies","subfield":"Statistics and Probability","field":"Mathematics"}
 {"id":"topic:T11896","name":"Opportunistic and Delay-Tolerant Networks","subfield":"Computer Networks and Communications","field":"Computer Science"}
@@ -308,6 +326,7 @@
 {"id":"topic:T12017","name":"Recycling and Waste Management Techniques","subfield":"Waste Management and Disposal","field":"Environmental Science"}
 {"id":"topic:T12026","name":"Explainable Artificial Intelligence (XAI)","subfield":"Artificial Intelligence","field":"Computer Science"}
 {"id":"topic:T12031","name":"Speech and dialogue systems","subfield":"Artificial Intelligence","field":"Computer Science"}
+{"id":"topic:T12034","name":"Digital and Cyber Forensics","subfield":"Information Systems","field":"Computer Science"}
 {"id":"topic:T12050","name":"Optical Polarization and Ellipsometry","subfield":"Atomic and Molecular Physics, and Optics","field":"Physics and Astronomy"}
 {"id":"topic:T12056","name":"Markov Chains and Monte Carlo Methods","subfield":"Statistics and Probability","field":"Mathematics"}
 {"id":"topic:T12060","name":"Child Development and Digital Technology","subfield":"Education","field":"Social Sciences"}
@@ -316,6 +335,8 @@
 {"id":"topic:T12072","name":"Machine Learning and Algorithms","subfield":"Artificial Intelligence","field":"Computer Science"}
 {"id":"topic:T12079","name":"IoT Networks and Protocols","subfield":"Electrical and Electronic Engineering","field":"Engineering"}
 {"id":"topic:T12100","name":"Advanced Mathematical Modeling in Engineering","subfield":"Applied Mathematics","field":"Mathematics"}
+{"id":"topic:T12119","name":"Linguistics and Discourse Analysis","subfield":"Linguistics and Language","field":"Social Sciences"}
+{"id":"topic:T12120","name":"Air Quality Monitoring and Forecasting","subfield":"Environmental Engineering","field":"Environmental Science"}
 {"id":"topic:T12122","name":"Physical Unclonable Functions (PUFs) and Hardware Security","subfield":"Hardware and Architecture","field":"Computer Science"}
 {"id":"topic:T12124","name":"Engineering Education and Curriculum Development","subfield":"Education","field":"Social Sciences"}
 {"id":"topic:T12127","name":"Software System Performance and Reliability","subfield":"Computer Networks and Communications","field":"Computer Science"}
@@ -349,10 +370,12 @@
 {"id":"topic:T12479","name":"Web Application Security Vulnerabilities","subfield":"Information Systems","field":"Computer Science"}
 {"id":"topic:T12481","name":"Digital Accessibility for Disabilities","subfield":"Human Factors and Ergonomics","field":"Social Sciences"}
 {"id":"topic:T12488","name":"Mental Health via Writing","subfield":"Social Psychology","field":"Psychology"}
+{"id":"topic:T12504","name":"Mathematics and Applications","subfield":"Geometry and Topology","field":"Mathematics"}
 {"id":"topic:T12515","name":"Gender and Technology in Education","subfield":"Gender Studies","field":"Social Sciences"}
 {"id":"topic:T12535","name":"Machine Learning and Data Classification","subfield":"Artificial Intelligence","field":"Computer Science"}
 {"id":"topic:T12536","name":"Topological and Geometric Data Analysis","subfield":"Computational Theory and Mathematics","field":"Computer Science"}
 {"id":"topic:T12592","name":"Opinion Dynamics and Social Influence","subfield":"Statistical and Nonlinear Physics","field":"Physics and Astronomy"}
+{"id":"topic:T12611","name":"Neural Networks and Reservoir Computing","subfield":"Artificial Intelligence","field":"Computer Science"}
 {"id":"topic:T12615","name":"Climate Change and Geoengineering","subfield":"Global and Planetary Change","field":"Environmental Science"}
 {"id":"topic:T12661","name":"Iterative Methods for Nonlinear Equations","subfield":"Numerical Analysis","field":"Mathematics"}
 {"id":"topic:T12678","name":"Themes in Literature Analysis","subfield":"Literature and Literary Theory","field":"Arts and Humanities"}
@@ -372,12 +395,14 @@
 {"id":"topic:T12941","name":"Embedded Systems and FPGA Design","subfield":"Control and Systems Engineering","field":"Engineering"}
 {"id":"topic:T12948","name":"Inclusion and Disability in Education and Sport","subfield":"Education","field":"Social Sciences"}
 {"id":"topic:T13034","name":"Information Systems Education and Curriculum Development","subfield":"Information Systems","field":"Computer Science"}
+{"id":"topic:T13052","name":"Molecular Communication and Nanonetworks","subfield":"Biomedical Engineering","field":"Engineering"}
 {"id":"topic:T13063","name":"Education and experiences of immigrants and refugees","subfield":"Education","field":"Social Sciences"}
 {"id":"topic:T13071","name":"Digital Storytelling and Education","subfield":"Education","field":"Social Sciences"}
 {"id":"topic:T13081","name":"Digital Education and Society","subfield":"Education","field":"Social Sciences"}
 {"id":"topic:T13083","name":"Advanced Text Analysis Techniques","subfield":"Artificial Intelligence","field":"Computer Science"}
 {"id":"topic:T13141","name":"Statistical Methods and Applications","subfield":"Statistics and Probability","field":"Mathematics"}
 {"id":"topic:T13155","name":"Digital Communication and Language","subfield":"Linguistics and Language","field":"Social Sciences"}
+{"id":"topic:T13274","name":"Expert finding and Q&A systems","subfield":"Information Systems","field":"Computer Science"}
 {"id":"topic:T13283","name":"Mental Health Research Topics","subfield":"Experimental and Cognitive Psychology","field":"Psychology"}
 {"id":"topic:T13286","name":"Modeling and Simulation Systems","subfield":"Modeling and Simulation","field":"Mathematics"}
 {"id":"topic:T13292","name":"Embedded Systems and FPGA Applications","subfield":"Electrical and Electronic Engineering","field":"Engineering"}
@@ -387,6 +412,7 @@
 {"id":"topic:T13364","name":"Digitalization, Law, and Regulation","subfield":"Law","field":"Social Sciences"}
 {"id":"topic:T13380","name":"Sound Studies and Aurality","subfield":"Cultural Studies","field":"Social Sciences"}
 {"id":"topic:T13398","name":"Data Analysis with R","subfield":"Statistics and Probability","field":"Mathematics"}
+{"id":"topic:T13420","name":"Arduino and IoT Applications","subfield":"Electrical and Electronic Engineering","field":"Engineering"}
 {"id":"topic:T13535","name":"Wireless Sensor Networks and IoT","subfield":"Control and Systems Engineering","field":"Engineering"}
 {"id":"topic:T13629","name":"Text Readability and Simplification","subfield":"Linguistics and Language","field":"Social Sciences"}
 {"id":"topic:T13643","name":"Artificial Intelligence in Law","subfield":"Law","field":"Social Sciences"}
@@ -399,6 +425,7 @@
 {"id":"topic:T13874","name":"Information Architecture and Usability","subfield":"Information Systems","field":"Computer Science"}
 {"id":"topic:T13910","name":"Computational and Text Analysis Methods","subfield":"General Social Sciences","field":"Social Sciences"}
 {"id":"topic:T13913","name":"Blockchain Technology in Education and Learning","subfield":"Information Systems","field":"Computer Science"}
+{"id":"topic:T13999","name":"Digital Rights Management and Security","subfield":"Information Systems","field":"Computer Science"}
 {"id":"topic:T14002","name":"Art, Technology, and Culture","subfield":"Visual Arts and Performing Arts","field":"Arts and Humanities"}
 {"id":"topic:T14025","name":"Educational Technology and Assessment","subfield":"Information Systems","field":"Computer Science"}
 {"id":"topic:T14074","name":"Persona Design and Applications","subfield":"Human-Computer Interaction","field":"Computer Science"}
@@ -410,7 +437,9 @@
 {"id":"topic:T14276","name":"Power Systems and Technologies","subfield":"Electrical and Electronic Engineering","field":"Engineering"}
 {"id":"topic:T14280","name":"Big Data Technologies and Applications","subfield":"Information Systems and Management","field":"Decision Sciences"}
 {"id":"topic:T14299","name":"Complex Systems and Dynamics","subfield":"Statistical and Nonlinear Physics","field":"Physics and Astronomy"}
+{"id":"topic:T14330","name":"Library Science and Information Systems","subfield":"Information Systems","field":"Computer Science"}
 {"id":"topic:T14335","name":"Educational Robotics and Engineering","subfield":"Education","field":"Social Sciences"}
 {"id":"topic:T14339","name":"Image Processing and 3D Reconstruction","subfield":"Computer Vision and Pattern Recognition","field":"Computer Science"}
 {"id":"topic:T14414","name":"Artificial Intelligence in Education","subfield":"Education","field":"Social Sciences"}
 {"id":"topic:T14481","name":"Renewable Energy and Sustainability","subfield":"Renewable Energy, Sustainability and the Environment","field":"Energy"}
+{"id":"topic:T14496","name":"Educational Technology and E-Learning","subfield":"Information Systems","field":"Computer Science"}

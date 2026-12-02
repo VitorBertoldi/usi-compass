@@ -129,3 +129,42 @@ class Citation(Record):
 
     citing_pub_id: str
     cited_pub_id: str
+
+
+class PartnerInstitution(Record):
+    """An institution outside USI that our articles are co-authored with (from OpenAlex)."""
+
+    id: str
+    name: str
+    country_code: str | None
+    type: str | None
+    ror: str | None
+    openalex_id: str
+
+
+class Authorship(Record):
+    """One author of one article matched in OpenAlex, in author order.
+
+    `person_id` is set when the author is one of our USI researchers.
+    `is_usi` also covers USI authors without a profile (affiliated with USI or SUPSI in OpenAlex).
+    `partner_ids` are the author's institutions for this article; always empty for USI authors,
+    so a USI professor's second affiliation is never counted as a partner.
+    """
+
+    pub_id: str
+    position: int
+    name: str
+    person_id: str | None
+    openalex_author_id: str | None
+    orcid: str | None
+    is_usi: bool
+    partner_ids: list[str]
+
+
+class ExternalResearcher(Record):
+    """A co-author from outside USI, identified by their OpenAlex author ID."""
+
+    id: str
+    name: str
+    orcid: str | None
+    partner_ids: list[str]
