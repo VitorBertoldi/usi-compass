@@ -1,9 +1,15 @@
-"""Turn OpenAlex authorships into authorships, partner institutions and external researchers.
+"""Turn OpenAlex authorships into authorships, partner institutions and OpenAlex authors.
 
 The hard step is recognising our own researchers in the OpenAlex author list, so that their
 affiliations (e.g. a USI professor also at Politecnico di Milano) are not counted as partners.
 It only compares names within one article: the USI site's "Lanza M." or the profile's full
 "Michele Lanza" against OpenAlex's "Michele Lanza", among the few authors of that article.
+
+Institutions are cleaned with OpenAlex's hierarchy ("lineage", the institution and its parents):
+- anything under USI or IDSIA (e.g. the Institute for Research in Biomedicine), IRSOL and SUPSI
+  is USI's side, never a partner;
+- a sub-unit is rolled up into its parent when exactly one parent is itself a partner in our data
+  (ETH's "Seminar for Applied Mathematics" → ETH Zurich). Joint units with several parents stay as they are.
 """
 
 import re
@@ -12,7 +18,7 @@ from typing import Any
 
 from usi_compass.ingest.models import (
     Authorship,
-    ExternalResearcher,
+    OpenAlexAuthor,
     PartnerInstitution,
     Person,
     Publication,
@@ -20,49 +26,80 @@ from usi_compass.ingest.models import (
 
 Work = dict[str, Any]
 
-# USI and its joint institute IDSIA (USI-SUPSI) are the home side, never partners.
-INTERNAL_INSTITUTION_IDS = {"I57201433", "I2614128279"}
+USI_ID, IDSIA_ID, IRSOL_ID = "I57201433", "I2614128279", "I4210154335"
+INTERNAL_INSTITUTION_IDS = {USI_ID, IDSIA_ID, IRSOL_ID}
 _INTERNAL_NAME = re.compile(r"Southern Switzerland|SUPSI", re.IGNORECASE)
 
 
 class PartnerData:
+    """Collect every article first, then `finish()` resolves institutions and builds the records."""
+
     def __init__(self) -> None:
+        self._articles: list[tuple[Publication, list[Work], dict[int, str]]] = []
+        self._raw_institutions: dict[str, Work] = {}
         self.authorships: list[Authorship] = []
         self.institutions: dict[str, PartnerInstitution] = {}
-        self.external_researchers: dict[str, ExternalResearcher] = {}
+        self.openalex_authors: dict[str, OpenAlexAuthor] = {}
         self.usi_authors_total = 0
         self.usi_authors_matched = 0
+        self.rolled_up = 0
 
     def add_article(self, publication: Publication, work: Work, people: dict[str, Person]) -> None:
         raw_authorships = work.get("authorships") or []
         matched = _match_usi_authors(publication, raw_authorships, people)
         self.usi_authors_total += sum(1 for author in publication.authors if author.person_id)
         self.usi_authors_matched += len(matched)
+        self._articles.append((publication, raw_authorships, matched))
+        for raw in raw_authorships:
+            for institution in raw.get("institutions") or []:
+                self._raw_institutions.setdefault(_short_id(institution["id"]), institution)
 
-        for position, raw in enumerate(raw_authorships, start=1):
-            author = raw.get("author") or {}
-            institutions = raw.get("institutions") or []
-            person_id = matched.get(position - 1)
-            is_usi = person_id is not None or any(_is_internal(institution) for institution in institutions)
-            partner_ids = [] if is_usi else [self._add_institution(institution) for institution in institutions]
-            openalex_author_id = _short_id(author["id"]) if author.get("id") else None
-            orcid = author.get("orcid")
-            name = author.get("display_name") or ""
+    def finish(self) -> None:
+        partner_of = self._resolve_partners()
+        for publication, raw_authorships, matched in self._articles:
+            for position, raw in enumerate(raw_authorships, start=1):
+                self._add_authorship(publication, position, raw, matched.get(position - 1), partner_of)
 
-            self.authorships.append(
-                Authorship(
-                    pub_id=publication.id,
-                    position=position,
-                    name=name,
-                    person_id=person_id,
-                    openalex_author_id=openalex_author_id,
-                    orcid=orcid,
-                    is_usi=is_usi,
-                    partner_ids=partner_ids,
-                )
+    def _resolve_partners(self) -> dict[str, str | None]:
+        """OpenAlex institution ID → our partner ID, or None when it is USI's side."""
+        external = {oa_id for oa_id, raw in self._raw_institutions.items() if not _is_internal(raw)}
+        partner_of: dict[str, str | None] = {}
+        for oa_id, raw in self._raw_institutions.items():
+            if oa_id not in external:
+                partner_of[oa_id] = None
+                continue
+            parents_in_data = [p for p in _lineage(raw) if p != oa_id and p in external]
+            target = parents_in_data[0] if len(parents_in_data) == 1 else oa_id
+            self.rolled_up += target != oa_id
+            partner_of[oa_id] = self._add_institution(self._raw_institutions[target])
+        return partner_of
+
+    def _add_authorship(
+        self, publication: Publication, position: int, raw: Work, person_id: str | None, partner_of: dict[str, str | None]
+    ) -> None:
+        author = raw.get("author") or {}
+        institution_ids = [_short_id(institution["id"]) for institution in raw.get("institutions") or []]
+        is_usi = person_id is not None or any(partner_of[oa_id] is None for oa_id in institution_ids)
+        partner_ids = [] if is_usi else list(dict.fromkeys(pid for oa_id in institution_ids if (pid := partner_of[oa_id])))
+        openalex_author_id = _short_id(author["id"]) if author.get("id") else None
+        researcher_id = person_id or (f"oa:{openalex_author_id}" if openalex_author_id else None)
+        name = author.get("display_name") or ""
+
+        self.authorships.append(
+            Authorship(
+                pub_id=publication.id,
+                position=position,
+                name=name,
+                researcher_id=researcher_id,
+                person_id=person_id,
+                openalex_author_id=openalex_author_id,
+                orcid=author.get("orcid"),
+                is_usi=is_usi,
+                partner_ids=partner_ids,
             )
-            if not is_usi and openalex_author_id:
-                self._add_external_researcher(openalex_author_id, name, orcid, partner_ids)
+        )
+        if person_id is None and researcher_id:
+            self._add_openalex_author(researcher_id, name, author.get("orcid"), is_usi, partner_ids)
 
     def _add_institution(self, raw: Work) -> str:
         openalex_id = _short_id(raw["id"])
@@ -80,15 +117,17 @@ class PartnerData:
         )
         return institution_id
 
-    def _add_external_researcher(self, openalex_author_id: str, name: str, orcid: str | None, partner_ids: list[str]) -> None:
-        researcher_id = f"ext:{openalex_author_id}"
-        existing = self.external_researchers.get(researcher_id)
+    def _add_openalex_author(
+        self, researcher_id: str, name: str, orcid: str | None, is_usi: bool, partner_ids: list[str]
+    ) -> None:
+        existing = self.openalex_authors.get(researcher_id)
         if existing is None:
-            self.external_researchers[researcher_id] = ExternalResearcher(
-                id=researcher_id, name=name, orcid=orcid, partner_ids=partner_ids
+            self.openalex_authors[researcher_id] = OpenAlexAuthor(
+                id=researcher_id, name=name, orcid=orcid, is_usi=is_usi, partner_ids=list(partner_ids)
             )
-        else:
-            existing.partner_ids.extend(pid for pid in partner_ids if pid not in existing.partner_ids)
+            return
+        existing.is_usi = existing.is_usi or is_usi  # USI on any article → a USI person
+        existing.partner_ids.extend(pid for pid in partner_ids if pid not in existing.partner_ids)
 
 
 def _match_usi_authors(publication: Publication, raw_authorships: list[Work], people: dict[str, Person]) -> dict[int, str]:
@@ -129,10 +168,13 @@ def _same_surname_and_initial(usi_site_name: str, openalex_tokens: list[str]) ->
 
 
 def _is_internal(raw_institution: Work) -> bool:
-    return (
-        _short_id(raw_institution["id"]) in INTERNAL_INSTITUTION_IDS
-        or bool(_INTERNAL_NAME.search(raw_institution.get("display_name") or ""))
+    return bool(INTERNAL_INSTITUTION_IDS & set(_lineage(raw_institution))) or bool(
+        _INTERNAL_NAME.search(raw_institution.get("display_name") or "")
     )
+
+
+def _lineage(raw_institution: Work) -> list[str]:
+    return [_short_id(url) for url in raw_institution.get("lineage") or [raw_institution["id"]]]
 
 
 def _tokens(name: str) -> list[str]:

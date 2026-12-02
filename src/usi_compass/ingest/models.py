@@ -95,6 +95,7 @@ class Publication(Record):
     language: str | None
     venue: str | None
     doi: str | None
+    merged_ids: list[str] = []  # duplicate portal entries folded into this one
 
 
 class Topic(Record):
@@ -145,8 +146,9 @@ class PartnerInstitution(Record):
 class Authorship(Record):
     """One author of one article matched in OpenAlex, in author order.
 
+    `researcher_id` is the author's ID in our data: `person:…` (USI profile) or `oa:…` (OpenAlex author).
     `person_id` is set when the author is one of our USI researchers.
-    `is_usi` also covers USI authors without a profile (affiliated with USI or SUPSI in OpenAlex).
+    `is_usi` also covers USI authors without a profile (affiliated with USI, IDSIA, IRSOL or SUPSI in OpenAlex).
     `partner_ids` are the author's institutions for this article; always empty for USI authors,
     so a USI professor's second affiliation is never counted as a partner.
     """
@@ -154,6 +156,7 @@ class Authorship(Record):
     pub_id: str
     position: int
     name: str
+    researcher_id: str | None
     person_id: str | None
     openalex_author_id: str | None
     orcid: str | None
@@ -161,10 +164,15 @@ class Authorship(Record):
     partner_ids: list[str]
 
 
-class ExternalResearcher(Record):
-    """A co-author from outside USI, identified by their OpenAlex author ID."""
+class OpenAlexAuthor(Record):
+    """An author without a USI profile, identified by their OpenAlex author ID (`oa:A…`).
+
+    `is_usi` marks USI people without a profile (PhD students, former members);
+    the others are co-authors from outside USI, with the partner institutions they appeared with.
+    """
 
     id: str
     name: str
     orcid: str | None
+    is_usi: bool
     partner_ids: list[str]

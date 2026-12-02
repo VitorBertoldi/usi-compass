@@ -6,7 +6,7 @@ Writes:
     data/clean/citations.jsonl                citations between publications of our dataset
     data/clean/authorships.jsonl              every author of every matched publication, in order
     data/clean/partner_institutions.jsonl     institutions outside USI that co-authored with us
-    data/clean/external_researchers.jsonl     co-authors from outside USI (by OpenAlex author ID)
+    data/clean/openalex_authors.jsonl         authors without a USI profile (by OpenAlex author ID)
 
 A publication is matched by DOI, or, without a DOI, by exact (normalized) title among USI works.
 
@@ -79,13 +79,15 @@ class OpenAlexClient:
 
 def match_works(publications: list[Publication], client: OpenAlexClient) -> list[Match]:
     matches: list[Match] = []
+    matched_work_ids: set[str] = set()
     for index, publication in enumerate(publications, start=1):
         work, matched_by = None, None
         if publication.doi:
             work, matched_by = client.work_by_doi(publication.doi), "doi"
         if work is None:
             work, matched_by = client.usi_work_by_title(publication.title), "title"
-        if work is not None:
+        if work is not None and work["id"] not in matched_work_ids:  # one OpenAlex work → one article
+            matched_work_ids.add(work["id"])
             matches.append(Match(publication, work, matched_by))
         if index % 100 == 0 or index == len(publications):
             print(f"  {index}/{len(publications)} publications, {len(matches)} matched", flush=True)
@@ -194,15 +196,14 @@ def main() -> None:
     partners = PartnerData()
     for match in matches:
         partners.add_article(match.publication, match.work, people)
+    partners.finish()
 
     write_jsonl(enrichments, CLEAN_DIR / "publication_enrichment.jsonl")
     write_jsonl(topics, CLEAN_DIR / "topics.jsonl")
     write_jsonl(citations, CLEAN_DIR / "citations.jsonl")
     write_jsonl(partners.authorships, CLEAN_DIR / "authorships.jsonl")
     write_jsonl(sorted(partners.institutions.values(), key=lambda i: i.id), CLEAN_DIR / "partner_institutions.jsonl")
-    write_jsonl(
-        sorted(partners.external_researchers.values(), key=lambda r: r.id), CLEAN_DIR / "external_researchers.jsonl"
-    )
+    write_jsonl(sorted(partners.openalex_authors.values(), key=lambda r: r.id), CLEAN_DIR / "openalex_authors.jsonl")
 
     by_doi = sum(1 for enrichment in enrichments if enrichment.matched_by == "doi")
     with_abstract = sum(1 for enrichment in enrichments if enrichment.abstract)
@@ -214,7 +215,8 @@ def main() -> None:
     print(
         f"Authorships: {len(partners.authorships)}; USI authors recognised in OpenAlex: "
         f"{partners.usi_authors_matched}/{partners.usi_authors_total}; "
-        f"partner institutions: {len(partners.institutions)}; external researchers: {len(partners.external_researchers)}"
+        f"partner institutions: {len(partners.institutions)} ({partners.rolled_up} sub-units rolled up); "
+        f"OpenAlex authors: {len(partners.openalex_authors)}"
     )
 
 

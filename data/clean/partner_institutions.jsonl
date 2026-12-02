@@ -1,6 +1,4 @@
 {"id":"inst:I100066346","name":"University of Stuttgart","country_code":"DE","type":"education","ror":"https://ror.org/04vnq7t77","openalex_id":"I100066346"}
-{"id":"inst:I100532134","name":"Lyon 1 Université","country_code":"FR","type":"education","ror":"https://ror.org/029brtt94","openalex_id":"I100532134"}
-{"id":"inst:I102197404","name":"Université Paris-Sud","country_code":"FR","type":"education","ror":"https://ror.org/028rypz17","openalex_id":"I102197404"}
 {"id":"inst:I102322142","name":"Rutgers, The State University of New Jersey","country_code":"US","type":"education","ror":"https://ror.org/05vt9qd57","openalex_id":"I102322142"}
 {"id":"inst:I102335020","name":"Karlsruhe Institute of Technology","country_code":"DE","type":"education","ror":"https://ror.org/04t3en479","openalex_id":"I102335020"}
 {"id":"inst:I103163165","name":"Florida State University","country_code":"US","type":"education","ror":"https://ror.org/05g3dte14","openalex_id":"I103163165"}
@@ -14,12 +12,9 @@
 {"id":"inst:I110200422","name":"Universidade Federal de Minas Gerais","country_code":"BR","type":"education","ror":"https://ror.org/0176yjw32","openalex_id":"I110200422"}
 {"id":"inst:I111979921","name":"Northwestern University","country_code":"US","type":"education","ror":"https://ror.org/000e0be47","openalex_id":"I111979921"}
 {"id":"inst:I112859197","name":"Università di Camerino","country_code":"IT","type":"education","ror":"https://ror.org/0005w8d69","openalex_id":"I112859197"}
-{"id":"inst:I113428412","name":"École Normale Supérieure de Lyon","country_code":"FR","type":"education","ror":"https://ror.org/04zmssz18","openalex_id":"I113428412"}
 {"id":"inst:I114090438","name":"Goethe University Frankfurt","country_code":"DE","type":"education","ror":"https://ror.org/04cvxnb49","openalex_id":"I114090438"}
 {"id":"inst:I114112103","name":"Leibniz University Hannover","country_code":"DE","type":"education","ror":"https://ror.org/0304hq317","openalex_id":"I114112103"}
 {"id":"inst:I114457229","name":"University of Geneva","country_code":"CH","type":"education","ror":"https://ror.org/01swzsf04","openalex_id":"I114457229"}
-{"id":"inst:I114772536","name":"Software Engineering Institute","country_code":"US","type":"facility","ror":"https://ror.org/01xqjjn94","openalex_id":"I114772536"}
-{"id":"inst:I115194318","name":"NSF NCAR High Altitude Observatory","country_code":"US","type":"facility","ror":"https://ror.org/03773p874","openalex_id":"I115194318"}
 {"id":"inst:I115592961","name":"Jiangsu University","country_code":"CN","type":"education","ror":"https://ror.org/03jc41j30","openalex_id":"I115592961"}
 {"id":"inst:I115752224","name":"University of Insubria","country_code":"IT","type":"education","ror":"https://ror.org/00s409261","openalex_id":"I115752224"}
 {"id":"inst:I116067653","name":"University of Rome Tor Vergata","country_code":"IT","type":"education","ror":"https://ror.org/02p77k626","openalex_id":"I116067653"}
@@ -35,19 +30,16 @@
 {"id":"inst:I121797337","name":"Leiden University","country_code":"NL","type":"education","ror":"https://ror.org/027bh9e22","openalex_id":"I121797337"}
 {"id":"inst:I121883995","name":"Johannes Kepler University of Linz","country_code":"AT","type":"education","ror":"https://ror.org/052r2xn60","openalex_id":"I121883995"}
 {"id":"inst:I122346577","name":"University of Modena and Reggio Emilia","country_code":"IT","type":"education","ror":"https://ror.org/02d4c4y02","openalex_id":"I122346577"}
-{"id":"inst:I122991210","name":"Istituto di Scienza e Tecnologie dell'Informazione \"Alessandro Faedo\"","country_code":"IT","type":"facility","ror":"https://ror.org/05kacka20","openalex_id":"I122991210"}
 {"id":"inst:I123387679","name":"Uppsala University","country_code":"SE","type":"education","ror":"https://ror.org/048a87296","openalex_id":"I123387679"}
-{"id":"inst:I12356871","name":"Télécom Paris","country_code":"FR","type":"education","ror":"https://ror.org/01naq7912","openalex_id":"I12356871"}
 {"id":"inst:I123946342","name":"Binghamton University","country_code":"US","type":"education","ror":"https://ror.org/008rmbt77","openalex_id":"I123946342"}
 {"id":"inst:I124055696","name":"University of Copenhagen","country_code":"DK","type":"education","ror":"https://ror.org/035b05819","openalex_id":"I124055696"}
 {"id":"inst:I12449238","name":"Université d'Orléans","country_code":"FR","type":"education","ror":"https://ror.org/014zrew76","openalex_id":"I12449238"}
 {"id":"inst:I125989756","name":"Skolkovo Institute of Science and Technology","country_code":"RU","type":"education","ror":"https://ror.org/03f9nc143","openalex_id":"I125989756"}
 {"id":"inst:I126231945","name":"Queen's University Belfast","country_code":"GB","type":"education","ror":"https://ror.org/00hswnk62","openalex_id":"I126231945"}
-{"id":"inst:I126520041","name":"University of Science and Technology of China","country_code":"CN","type":"education","ror":"https://ror.org/04c4dkn09","openalex_id":"I126520041"}
+{"id":"inst:I126460647","name":"Universidade Federal do Rio Grande","country_code":"BR","type":"education","ror":"https://ror.org/05hpfkn88","openalex_id":"I126460647"}
+{"id":"inst:I12708293","name":"SIB Swiss Institute of Bioinformatics","country_code":"CH","type":"nonprofit","ror":"https://ror.org/002n09z45","openalex_id":"I12708293"}
 {"id":"inst:I1280536761","name":"Ames Research Center","country_code":"US","type":"facility","ror":"https://ror.org/02acart68","openalex_id":"I1280536761"}
-{"id":"inst:I1281210470","name":"CSIRO Oceans and Atmosphere","country_code":"AU","type":"facility","ror":"https://ror.org/026nh4520","openalex_id":"I1281210470"}
 {"id":"inst:I1281378812","name":"Oak Ridge Associated Universities","country_code":"US","type":"education","ror":"https://ror.org/0526p1y61","openalex_id":"I1281378812"}
-{"id":"inst:I1282105669","name":"Argonne National Laboratory","country_code":"US","type":"facility","ror":"https://ror.org/05gvnxz63","openalex_id":"I1282105669"}
 {"id":"inst:I1286498122","name":"Hoover Institution","country_code":"US","type":"facility","ror":"https://ror.org/04ce9mt19","openalex_id":"I1286498122"}
 {"id":"inst:I1286704778","name":"Rutherford Appleton Laboratory","country_code":"GB","type":"facility","ror":"https://ror.org/03gq8fr08","openalex_id":"I1286704778"}
 {"id":"inst:I1286959531","name":"United Nations","country_code":"US","type":"government","ror":"https://ror.org/006kxhp52","openalex_id":"I1286959531"}
@@ -68,7 +60,6 @@
 {"id":"inst:I130828816","name":"University of Leeds","country_code":"GB","type":"education","ror":"https://ror.org/024mrxd33","openalex_id":"I130828816"}
 {"id":"inst:I1313323035","name":"Russian Academy of Sciences","country_code":"RU","type":"government","ror":"https://ror.org/05qrfxd25","openalex_id":"I1313323035"}
 {"id":"inst:I13134134","name":"Universidad de Cantabria","country_code":"ES","type":"education","ror":"https://ror.org/046ffzj20","openalex_id":"I13134134"}
-{"id":"inst:I1314107994","name":"European Laboratory for Non-Linear Spectroscopy","country_code":"IT","type":"facility","ror":"https://ror.org/04x48z588","openalex_id":"I1314107994"}
 {"id":"inst:I131729948","name":"University of Salerno","country_code":"IT","type":"education","ror":"https://ror.org/0192m2k53","openalex_id":"I131729948"}
 {"id":"inst:I131827901","name":"STMicroelectronics (Switzerland)","country_code":"CH","type":"company","ror":"https://ror.org/00wm3b005","openalex_id":"I131827901"}
 {"id":"inst:I1319660883","name":"Technological Educational Institute of Western Greece","country_code":"GR","type":"education","ror":"https://ror.org/01mymm084","openalex_id":"I1319660883"}
@@ -81,7 +72,6 @@
 {"id":"inst:I1343180700","name":"Intel (United States)","country_code":"US","type":"company","ror":"https://ror.org/01ek73717","openalex_id":"I1343180700"}
 {"id":"inst:I1343551460","name":"The University of Texas MD Anderson Cancer Center","country_code":"US","type":"healthcare","ror":"https://ror.org/04twxam07","openalex_id":"I1343551460"}
 {"id":"inst:I1343871089","name":"Los Alamos National Laboratory","country_code":"US","type":"facility","ror":"https://ror.org/01e41cf67","openalex_id":"I1343871089"}
-{"id":"inst:I134560555","name":"Université Toulouse III - Paul Sabatier","country_code":"FR","type":"education","ror":"https://ror.org/02v6kpv12","openalex_id":"I134560555"}
 {"id":"inst:I13469542","name":"Vrije Universiteit Brussel","country_code":"BE","type":"education","ror":"https://ror.org/006e5kg04","openalex_id":"I13469542"}
 {"id":"inst:I134820265","name":"Consejo Superior de Investigaciones Científicas","country_code":"ES","type":"government","ror":"https://ror.org/02gfc7t72","openalex_id":"I134820265"}
 {"id":"inst:I135140700","name":"University of Bonn","country_code":"DE","type":"education","ror":"https://ror.org/041nas322","openalex_id":"I135140700"}
@@ -97,10 +87,7 @@
 {"id":"inst:I141596103","name":"University of Lisbon","country_code":"PT","type":"education","ror":"https://ror.org/01c27hj86","openalex_id":"I141596103"}
 {"id":"inst:I142208455","name":"VSB - Technical University of Ostrava","country_code":"CZ","type":"education","ror":"https://ror.org/05x8mcb75","openalex_id":"I142208455"}
 {"id":"inst:I142444530","name":"University of Trieste","country_code":"IT","type":"education","ror":"https://ror.org/02n742c10","openalex_id":"I142444530"}
-{"id":"inst:I142476485","name":"École Polytechnique","country_code":"FR","type":"education","ror":"https://ror.org/05hy3tk52","openalex_id":"I142476485"}
 {"id":"inst:I142606810","name":"Pacific Northwest National Laboratory","country_code":"US","type":"facility","ror":"https://ror.org/05h992307","openalex_id":"I142606810"}
-{"id":"inst:I143288331","name":"Hasso Plattner Institute","country_code":"DE","type":"facility","ror":"https://ror.org/058rn5r42","openalex_id":"I143288331"}
-{"id":"inst:I143663144","name":"Research Institute for Advanced Computer Science","country_code":"US","type":"facility","ror":"https://ror.org/022qmyy53","openalex_id":"I143663144"}
 {"id":"inst:I145311948","name":"Johns Hopkins University","country_code":"US","type":"education","ror":"https://ror.org/00za53h95","openalex_id":"I145311948"}
 {"id":"inst:I145847075","name":"TU Wien","country_code":"AT","type":"education","ror":"https://ror.org/04d836q62","openalex_id":"I145847075"}
 {"id":"inst:I145872427","name":"Radboud University Nijmegen","country_code":"NL","type":"education","ror":"https://ror.org/016xsfp80","openalex_id":"I145872427"}
@@ -112,11 +99,12 @@
 {"id":"inst:I149768937","name":"University of Namur","country_code":"BE","type":"education","ror":"https://ror.org/03d1maw17","openalex_id":"I149768937"}
 {"id":"inst:I15057530","name":"Université de Bordeaux","country_code":"FR","type":"education","ror":"https://ror.org/057qpr032","openalex_id":"I15057530"}
 {"id":"inst:I150729083","name":"Universidade de Brasília","country_code":"BR","type":"education","ror":"https://ror.org/02xfp8v59","openalex_id":"I150729083"}
-{"id":"inst:I152304114","name":"Lamont-Doherty Earth Observatory","country_code":"US","type":"facility","ror":"https://ror.org/02e2tgs60","openalex_id":"I152304114"}
 {"id":"inst:I153267046","name":"University of Kaiserslautern","country_code":"DE","type":"education","ror":"https://ror.org/04zrf7b53","openalex_id":"I153267046"}
+{"id":"inst:I153976015","name":"University of Ljubljana","country_code":"SI","type":"education","ror":"https://ror.org/05njb9z20","openalex_id":"I153976015"}
 {"id":"inst:I154130895","name":"University of Auckland","country_code":"NZ","type":"education","ror":"https://ror.org/03b94tp07","openalex_id":"I154130895"}
 {"id":"inst:I154338468","name":"University of Fribourg","country_code":"CH","type":"education","ror":"https://ror.org/022fs9h90","openalex_id":"I154338468"}
 {"id":"inst:I154387261","name":"Vita-Salute San Raffaele University","country_code":"IT","type":"education","ror":"https://ror.org/01gmqr298","openalex_id":"I154387261"}
+{"id":"inst:I154481106","name":"AMS (Austria)","country_code":"AT","type":"company","ror":"https://ror.org/03vz6gs79","openalex_id":"I154481106"}
 {"id":"inst:I155125353","name":"Università Campus Bio-Medico","country_code":"IT","type":"education","ror":"https://ror.org/04gqx4x78","openalex_id":"I155125353"}
 {"id":"inst:I157485424","name":"Korea Advanced Institute of Science and Technology","country_code":"KR","type":"education","ror":"https://ror.org/05apxxy63","openalex_id":"I157485424"}
 {"id":"inst:I157536573","name":"Institut Pasteur","country_code":"FR","type":"nonprofit","ror":"https://ror.org/0495fxg12","openalex_id":"I157536573"}
@@ -125,9 +113,11 @@
 {"id":"inst:I157725225","name":"University of Illinois Urbana-Champaign","country_code":"US","type":"education","ror":"https://ror.org/047426m28","openalex_id":"I157725225"}
 {"id":"inst:I158438070","name":"Universidad de La Laguna","country_code":"ES","type":"education","ror":"https://ror.org/01r9z8p25","openalex_id":"I158438070"}
 {"id":"inst:I159650629","name":"University of Sassari","country_code":"IT","type":"education","ror":"https://ror.org/01bnjbv91","openalex_id":"I159650629"}
+{"id":"inst:I16097986","name":"Universitat de València","country_code":"ES","type":"education","ror":"https://ror.org/043nxc105","openalex_id":"I16097986"}
 {"id":"inst:I160993911","name":"Queensland University of Technology","country_code":"AU","type":"education","ror":"https://ror.org/03pnv4752","openalex_id":"I160993911"}
 {"id":"inst:I161593684","name":"Stockholm University","country_code":"SE","type":"education","ror":"https://ror.org/05f0yaq80","openalex_id":"I161593684"}
 {"id":"inst:I161675122","name":"Cooperative Institute for Research in Environmental Sciences","country_code":"US","type":"facility","ror":"https://ror.org/00bdqav06","openalex_id":"I161675122"}
+{"id":"inst:I161941770","name":"University of Lucerne","country_code":"CH","type":"education","ror":"https://ror.org/00kgrkn83","openalex_id":"I161941770"}
 {"id":"inst:I162096671","name":"Universidad de Los Andes","country_code":"CO","type":"education","ror":"https://ror.org/02mhbdp94","openalex_id":"I162096671"}
 {"id":"inst:I162148367","name":"Pontificia Universidad Católica de Chile","country_code":"CL","type":"education","ror":"https://ror.org/04teye511","openalex_id":"I162148367"}
 {"id":"inst:I16285277","name":"William & Mary","country_code":"US","type":"education","ror":"https://ror.org/03hsf0573","openalex_id":"I16285277"}
@@ -161,7 +151,6 @@
 {"id":"inst:I181369854","name":"Friedrich-Alexander-Universität Erlangen-Nürnberg","country_code":"DE","type":"education","ror":"https://ror.org/00f7hpc57","openalex_id":"I181369854"}
 {"id":"inst:I181391015","name":"Universidade Estadual de Campinas (UNICAMP)","country_code":"BR","type":"education","ror":"https://ror.org/04wffgt70","openalex_id":"I181391015"}
 {"id":"inst:I181647926","name":"University of Strathclyde","country_code":"GB","type":"education","ror":"https://ror.org/00n3w3b69","openalex_id":"I181647926"}
-{"id":"inst:I181653535","name":"San Diego Supercomputer Center","country_code":"US","type":"facility","ror":"https://ror.org/04mg3nk07","openalex_id":"I181653535"}
 {"id":"inst:I182083151","name":"Universidad Rey Juan Carlos","country_code":"ES","type":"education","ror":"https://ror.org/01v5cv687","openalex_id":"I182083151"}
 {"id":"inst:I182534213","name":"Universidade do Porto","country_code":"PT","type":"education","ror":"https://ror.org/043pwc612","openalex_id":"I182534213"}
 {"id":"inst:I183067930","name":"Shanghai Jiao Tong University","country_code":"CN","type":"education","ror":"https://ror.org/0220qvk04","openalex_id":"I183067930"}
@@ -183,6 +172,7 @@
 {"id":"inst:I193223587","name":"University of Trento","country_code":"IT","type":"education","ror":"https://ror.org/05trd4x28","openalex_id":"I193223587"}
 {"id":"inst:I194019607","name":"University of Ioannina","country_code":"GR","type":"education","ror":"https://ror.org/01qg3j183","openalex_id":"I194019607"}
 {"id":"inst:I19514445","name":"Victor Chang Cardiac Research Institute","country_code":"AU","type":"nonprofit","ror":"https://ror.org/03trvqr13","openalex_id":"I19514445"}
+{"id":"inst:I195893171","name":"Zuse Institute Berlin","country_code":"DE","type":"facility","ror":"https://ror.org/02eva5865","openalex_id":"I195893171"}
 {"id":"inst:I19630809","name":"Mario Negri Institute for Pharmacological Research","country_code":"IT","type":"nonprofit","ror":"https://ror.org/05aspc753","openalex_id":"I19630809"}
 {"id":"inst:I19700959","name":"Florida International University","country_code":"US","type":"education","ror":"https://ror.org/02gz6gg07","openalex_id":"I19700959"}
 {"id":"inst:I197323543","name":"Johannes Gutenberg University Mainz","country_code":"DE","type":"education","ror":"https://ror.org/023b0x485","openalex_id":"I197323543"}
@@ -224,6 +214,7 @@
 {"id":"inst:I24603500","name":"University of Massachusetts Amherst","country_code":"US","type":"education","ror":"https://ror.org/0072zz521","openalex_id":"I24603500"}
 {"id":"inst:I25112270","name":"Universidade Federal de Pernambuco","country_code":"BR","type":"education","ror":"https://ror.org/047908t24","openalex_id":"I25112270"}
 {"id":"inst:I25217355","name":"University of Pavia","country_code":"IT","type":"education","ror":"https://ror.org/00s6t1f81","openalex_id":"I25217355"}
+{"id":"inst:I255234318","name":"Universidad de Zaragoza","country_code":"ES","type":"education","ror":"https://ror.org/012a91z28","openalex_id":"I255234318"}
 {"id":"inst:I25974101","name":"University of Würzburg","country_code":"DE","type":"education","ror":"https://ror.org/00fbnyb24","openalex_id":"I25974101"}
 {"id":"inst:I2610724","name":"Chemnitz University of Technology","country_code":"DE","type":"education","ror":"https://ror.org/00a208s56","openalex_id":"I2610724"}
 {"id":"inst:I2738703131","name":"Commissariat à l'Énergie Atomique et aux Énergies Alternatives","country_code":"FR","type":"government","ror":"https://ror.org/00jjx8s55","openalex_id":"I2738703131"}
@@ -234,31 +225,27 @@
 {"id":"inst:I2799337515","name":"Toronto Western Hospital","country_code":"CA","type":"healthcare","ror":"https://ror.org/03qv8yq19","openalex_id":"I2799337515"}
 {"id":"inst:I2799391451","name":"University Hospital Bonn","country_code":"DE","type":"healthcare","ror":"https://ror.org/01xnwqx93","openalex_id":"I2799391451"}
 {"id":"inst:I2799502024","name":"Royal Observatory of Belgium","country_code":"BE","type":"facility","ror":"https://ror.org/00hjks330","openalex_id":"I2799502024"}
-{"id":"inst:I2799567181","name":"Princeton Plasma Physics Laboratory","country_code":"US","type":"facility","ror":"https://ror.org/03vn1ts68","openalex_id":"I2799567181"}
 {"id":"inst:I2799713863","name":"Leibniz Institute for Astrophysics Potsdam","country_code":"DE","type":"facility","ror":"https://ror.org/03mrbr458","openalex_id":"I2799713863"}
+{"id":"inst:I2799829267","name":"Simula Research Laboratory","country_code":"NO","type":"facility","ror":"https://ror.org/00vn06n10","openalex_id":"I2799829267"}
 {"id":"inst:I2799905109","name":"Kharkiv Institute of Physics and Technology","country_code":"UA","type":"facility","ror":"https://ror.org/00183pc12","openalex_id":"I2799905109"}
 {"id":"inst:I2800004676","name":"Observatoire de Paris","country_code":"FR","type":"facility","ror":"https://ror.org/029nkcm90","openalex_id":"I2800004676"}
 {"id":"inst:I2800191616","name":"Maastricht University Medical Centre","country_code":"NL","type":"healthcare","ror":"https://ror.org/02d9ce178","openalex_id":"I2800191616"}
 {"id":"inst:I2800512976","name":"Czech Academy of Sciences, Astronomical Institute","country_code":"CZ","type":"facility","ror":"https://ror.org/03tp8z347","openalex_id":"I2800512976"}
 {"id":"inst:I2800676788","name":"Korea Astronomy and Space Science Institute","country_code":"KR","type":"facility","ror":"https://ror.org/04g2pxh42","openalex_id":"I2800676788"}
-{"id":"inst:I2800863004","name":"Culham Centre for Fusion Energy","country_code":"GB","type":"facility","ror":"https://ror.org/05nmyph15","openalex_id":"I2800863004"}
 {"id":"inst:I2800865746","name":"Japan Aerospace Exploration Agency","country_code":"JP","type":"facility","ror":"https://ror.org/059yhyy33","openalex_id":"I2800865746"}
-{"id":"inst:I2800906181","name":"St. Petersburg Department of Steklov Institute of Mathematics","country_code":"RU","type":"facility","ror":"https://ror.org/030h9s280","openalex_id":"I2800906181"}
 {"id":"inst:I2801049591","name":"Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul","country_code":"BR","type":"education","ror":"https://ror.org/008p1v134","openalex_id":"I2801049591"}
 {"id":"inst:I2801081054","name":"The Francis Crick Institute","country_code":"GB","type":"facility","ror":"https://ror.org/04tnbqb63","openalex_id":"I2801081054"}
-{"id":"inst:I2801160905","name":"Steklov Mathematical Institute","country_code":"RU","type":"facility","ror":"https://ror.org/03zeg8w71","openalex_id":"I2801160905"}
+{"id":"inst:I2801112126","name":"University Hospital of Bern","country_code":"CH","type":"healthcare","ror":"https://ror.org/01q9sj412","openalex_id":"I2801112126"}
 {"id":"inst:I2801333002","name":"Purdue University System","country_code":"US","type":"education","ror":"https://ror.org/05p8z3f47","openalex_id":"I2801333002"}
 {"id":"inst:I2801360556","name":"CEA Paris-Saclay - Etablissement de Saclay","country_code":"FR","type":"facility","ror":"https://ror.org/01fv25t22","openalex_id":"I2801360556"}
-{"id":"inst:I2801935854","name":"SLAC National Accelerator Laboratory","country_code":"US","type":"facility","ror":"https://ror.org/05gzmn429","openalex_id":"I2801935854"}
-{"id":"inst:I2801954024","name":"Astronomical Observatory of Capodimonte","country_code":"IT","type":"facility","ror":"https://ror.org/02fwden70","openalex_id":"I2801954024"}
 {"id":"inst:I2802015276","name":"Daresbury Laboratory","country_code":"GB","type":"facility","ror":"https://ror.org/0089bg420","openalex_id":"I2802015276"}
+{"id":"inst:I2802148964","name":"Istituto Nazionale di Alta Matematica Francesco Severi","country_code":"IT","type":"nonprofit","ror":"https://ror.org/01vx64p53","openalex_id":"I2802148964"}
 {"id":"inst:I2802229882","name":"Centre Hospitalier Universitaire Vaudois","country_code":"CH","type":"healthcare","ror":"https://ror.org/05a353079","openalex_id":"I2802229882"}
 {"id":"inst:I2802229908","name":"Paul Scherrer Institute","country_code":"CH","type":"facility","ror":"https://ror.org/03eh3y714","openalex_id":"I2802229908"}
 {"id":"inst:I2802236040","name":"University of Colorado System","country_code":"US","type":"education","ror":"https://ror.org/00jc20583","openalex_id":"I2802236040"}
 {"id":"inst:I2802499160","name":"IMDEA Networks","country_code":"ES","type":"facility","ror":"https://ror.org/04mm9fg30","openalex_id":"I2802499160"}
 {"id":"inst:I2802659125","name":"Institut für Sonnenphysik","country_code":"DE","type":"facility","ror":"https://ror.org/006g31f33","openalex_id":"I2802659125"}
 {"id":"inst:I2802782265","name":"Fondazione \"Ugo Bordoni\"","country_code":"IT","type":"facility","ror":"https://ror.org/01kc65v41","openalex_id":"I2802782265"}
-{"id":"inst:I2802946424","name":"Johns Hopkins University Applied Physics Laboratory","country_code":"US","type":"facility","ror":"https://ror.org/029pp9z10","openalex_id":"I2802946424"}
 {"id":"inst:I2803209242","name":"University of California System","country_code":"US","type":"education","ror":"https://ror.org/00pjdza24","openalex_id":"I2803209242"}
 {"id":"inst:I2809107791","name":"Spanish National Centre for Cardiovascular Research","country_code":"ES","type":"facility","ror":"https://ror.org/02qs1a797","openalex_id":"I2809107791"}
 {"id":"inst:I28407311","name":"University of Manchester","country_code":"GB","type":"education","ror":"https://ror.org/027m9bs27","openalex_id":"I28407311"}
@@ -280,8 +267,6 @@
 {"id":"inst:I36234482","name":"University of Bristol","country_code":"GB","type":"education","ror":"https://ror.org/0524sp257","openalex_id":"I36234482"}
 {"id":"inst:I36258959","name":"University of California San Diego","country_code":"US","type":"education","ror":"https://ror.org/0168r3w48","openalex_id":"I36258959"}
 {"id":"inst:I36522303","name":"Universität Greifswald","country_code":"DE","type":"education","ror":"https://ror.org/00r1edq15","openalex_id":"I36522303"}
-{"id":"inst:I36672615","name":"Courant Institute School of Mathematics, Computing, and Data Science","country_code":"US","type":"education","ror":"https://ror.org/037tm7f56","openalex_id":"I36672615"}
-{"id":"inst:I39327780","name":"iMinds","country_code":"BE","type":"nonprofit","ror":"https://ror.org/03baec336","openalex_id":"I39327780"}
 {"id":"inst:I39343248","name":"Humboldt-Universität zu Berlin","country_code":"DE","type":"education","ror":"https://ror.org/01hcx6992","openalex_id":"I39343248"}
 {"id":"inst:I39555362","name":"University of Warwick","country_code":"GB","type":"education","ror":"https://ror.org/01a77tt86","openalex_id":"I39555362"}
 {"id":"inst:I39804081","name":"Sorbonne Université","country_code":"FR","type":"education","ror":"https://ror.org/02en5vm52","openalex_id":"I39804081"}
@@ -294,97 +279,68 @@
 {"id":"inst:I4210085861","name":"Laboratoire d'Intégration des Systèmes et des Technologies","country_code":"FR","type":"government","ror":"https://ror.org/000dbcc61","openalex_id":"I4210085861"}
 {"id":"inst:I4210086115","name":"Electrophysiology and Heart Modeling Institute","country_code":"FR","type":"facility","ror":"https://ror.org/00jsv7j98","openalex_id":"I4210086115"}
 {"id":"inst:I4210086977","name":"Astrophysique, Instrumentation et Modélisation","country_code":"FR","type":"facility","ror":"https://ror.org/0015h8611","openalex_id":"I4210086977"}
-{"id":"inst:I4210087012","name":"Techniques of Informatics and Microelectronics for Integrated Systems Architecture","country_code":"FR","type":"facility","ror":"https://ror.org/000063q30","openalex_id":"I4210087012"}
 {"id":"inst:I4210087773","name":"Luigi Sacco Hospital","country_code":"IT","type":"healthcare","ror":"https://ror.org/0025g8755","openalex_id":"I4210087773"}
 {"id":"inst:I4210087849","name":"University of Rwanda","country_code":"RW","type":"education","ror":"https://ror.org/00286hs46","openalex_id":"I4210087849"}
 {"id":"inst:I4210087915","name":"Massachusetts General Hospital","country_code":"US","type":"healthcare","ror":"https://ror.org/002pd6e78","openalex_id":"I4210087915"}
 {"id":"inst:I4210088762","name":"National Solar Observatory","country_code":"US","type":"facility","ror":"https://ror.org/00b9pg524","openalex_id":"I4210088762"}
 {"id":"inst:I4210089474","name":"Centro Cardiologico Monzino","country_code":"IT","type":"healthcare","ror":"https://ror.org/006pq9r08","openalex_id":"I4210089474"}
-{"id":"inst:I4210090176","name":"Institute of Computing Technology","country_code":"CN","type":"facility","ror":"https://ror.org/0090r4d87","openalex_id":"I4210090176"}
 {"id":"inst:I4210090411","name":"Google DeepMind (United Kingdom)","country_code":"GB","type":"company","ror":"https://ror.org/00971b260","openalex_id":"I4210090411"}
 {"id":"inst:I4210091780","name":"Institut National de la Transfusion Sanguine","country_code":"FR","type":"facility","ror":"https://ror.org/00fh58138","openalex_id":"I4210091780"}
 {"id":"inst:I4210091942","name":"Institut Langevin","country_code":"FR","type":"facility","ror":"https://ror.org/00kr24y60","openalex_id":"I4210091942"}
 {"id":"inst:I4210092021","name":"Weierstrass Institute for Applied Analysis and Stochastics","country_code":"DE","type":"facility","ror":"https://ror.org/00h1x4t21","openalex_id":"I4210092021"}
 {"id":"inst:I4210092978","name":"Laboratory of Excellence GR-Ex","country_code":"FR","type":"facility","ror":"https://ror.org/00ezvft90","openalex_id":"I4210092978"}
-{"id":"inst:I4210093062","name":"Thales (United Kingdom)","country_code":"GB","type":"company","ror":"https://ror.org/00r8j9489","openalex_id":"I4210093062"}
 {"id":"inst:I4210094059","name":"Kavli Institute for Particle Astrophysics and Cosmology","country_code":"US","type":"facility","ror":"https://ror.org/00pwqz914","openalex_id":"I4210094059"}
 {"id":"inst:I4210094062","name":"University Medical Center of the Johannes Gutenberg University Mainz","country_code":"DE","type":"healthcare","ror":"https://ror.org/00q1fsf04","openalex_id":"I4210094062"}
-{"id":"inst:I4210094962","name":"Culham Campus","country_code":"GB","type":"facility","ror":"https://ror.org/00mdktv23","openalex_id":"I4210094962"}
 {"id":"inst:I4210097099","name":"Institut des Sciences de la Terre de Paris","country_code":"FR","type":"facility","ror":"https://ror.org/00xagyq07","openalex_id":"I4210097099"}
 {"id":"inst:I4210097150","name":"National Centre for Nuclear Research","country_code":"PL","type":"government","ror":"https://ror.org/00nzsxq20","openalex_id":"I4210097150"}
-{"id":"inst:I4210099966","name":"Microsoft (Denmark)","country_code":"DK","type":"company","ror":"https://ror.org/015drfm81","openalex_id":"I4210099966"}
 {"id":"inst:I4210101743","name":"Laboratoire d'Informatique, de Robotique et de Microélectronique de Montpellier","country_code":"FR","type":"facility","ror":"https://ror.org/013yean28","openalex_id":"I4210101743"}
 {"id":"inst:I4210103272","name":"Institut d'Astrophysique Spatiale","country_code":"FR","type":"facility","ror":"https://ror.org/014p8mr66","openalex_id":"I4210103272"}
 {"id":"inst:I4210103661","name":"Max Planck Institute for Astrophysics","country_code":"DE","type":"facility","ror":"https://ror.org/017qcv467","openalex_id":"I4210103661"}
 {"id":"inst:I4210103826","name":"St. Petersburg Institute for Informatics and Automation","country_code":"RU","type":"facility","ror":"https://ror.org/01ccb9w37","openalex_id":"I4210103826"}
 {"id":"inst:I4210104335","name":"Institute for Basic Science","country_code":"KR","type":"facility","ror":"https://ror.org/00y0zf565","openalex_id":"I4210104335"}
-{"id":"inst:I4210105504","name":"Osservatorio Astrofisico di Torino","country_code":"IT","type":"facility","ror":"https://ror.org/00yrf4e35","openalex_id":"I4210105504"}
-{"id":"inst:I4210106035","name":"STMicroelectronics (United States)","country_code":"US","type":"company","ror":"https://ror.org/01f8c3y78","openalex_id":"I4210106035"}
-{"id":"inst:I4210106125","name":"Istituto per le Applicazioni del Calcolo Mauro Picone","country_code":"IT","type":"facility","ror":"https://ror.org/00ygy3d85","openalex_id":"I4210106125"}
 {"id":"inst:I4210106263","name":"Emteq (United Kingdom)","country_code":"GB","type":"company","ror":"https://ror.org/01gybxp05","openalex_id":"I4210106263"}
 {"id":"inst:I4210106918","name":"Institute of Nuclear Physics, Polish Academy of Sciences","country_code":"PL","type":"facility","ror":"https://ror.org/01n78t774","openalex_id":"I4210106918"}
 {"id":"inst:I4210107060","name":"DELL (Ireland)","country_code":"IE","type":"company","ror":"https://ror.org/012x04f41","openalex_id":"I4210107060"}
 {"id":"inst:I4210107353","name":"NEC (United States)","country_code":"US","type":"company","ror":"https://ror.org/01v791m31","openalex_id":"I4210107353"}
-{"id":"inst:I4210108322","name":"National Institute for Fusion Science","country_code":"JP","type":"facility","ror":"https://ror.org/01t3wyv61","openalex_id":"I4210108322"}
 {"id":"inst:I4210109712","name":"Max Planck Institute for Informatics","country_code":"DE","type":"facility","ror":"https://ror.org/01w19ak89","openalex_id":"I4210109712"}
-{"id":"inst:I4210109823","name":"STMicroelectronics (Canada)","country_code":"CA","type":"company","ror":"https://ror.org/01qcf5s69","openalex_id":"I4210109823"}
 {"id":"inst:I4210110037","name":"Laboratoire de Mécanique, Modélisation & Procédés Propres","country_code":"FR","type":"facility","ror":"https://ror.org/01vrxpt40","openalex_id":"I4210110037"}
-{"id":"inst:I4210110641","name":"CEA Cadarache","country_code":"FR","type":"government","ror":"https://ror.org/01rs1gy10","openalex_id":"I4210110641"}
 {"id":"inst:I4210110652","name":"RIKEN","country_code":"JP","type":"facility","ror":"https://ror.org/01sjwvz98","openalex_id":"I4210110652"}
-{"id":"inst:I4210111288","name":"Meta (United Kingdom)","country_code":"GB","type":"company","ror":"https://ror.org/020ye1821","openalex_id":"I4210111288"}
 {"id":"inst:I4210111736","name":"Czech Academy of Sciences, Institute of Plasma Physics","country_code":"CZ","type":"facility","ror":"https://ror.org/01h494015","openalex_id":"I4210111736"}
-{"id":"inst:I4210112150","name":"Institute of Automation","country_code":"CN","type":"facility","ror":"https://ror.org/022c3hy66","openalex_id":"I4210112150"}
 {"id":"inst:I4210112894","name":"Ernst & Young (United States)","country_code":"US","type":"company","ror":"https://ror.org/02c00bp33","openalex_id":"I4210112894"}
 {"id":"inst:I4210113215","name":"IRCCS Ospedale Galeazzi - Sant'Ambrogio","country_code":"IT","type":"healthcare","ror":"https://ror.org/01vyrje42","openalex_id":"I4210113215"}
 {"id":"inst:I4210113375","name":"International Laser Center","country_code":"SK","type":"facility","ror":"https://ror.org/030n38z97","openalex_id":"I4210113375"}
 {"id":"inst:I4210113529","name":"Jožef Stefan International Postgraduate School","country_code":"SI","type":"education","ror":"https://ror.org/01hdkb925","openalex_id":"I4210113529"}
-{"id":"inst:I4210113654","name":"IBM (Canada)","country_code":"CA","type":"company","ror":"https://ror.org/025sxka56","openalex_id":"I4210113654"}
-{"id":"inst:I4210114115","name":"IBM Research - Thomas J. Watson Research Center","country_code":"US","type":"facility","ror":"https://ror.org/0265w5591","openalex_id":"I4210114115"}
 {"id":"inst:I4210114179","name":"Sonova (Switzerland)","country_code":"CH","type":"company","ror":"https://ror.org/027rr8795","openalex_id":"I4210114179"}
 {"id":"inst:I4210114355","name":"Carnegie Robotics (United States)","country_code":"US","type":"company","ror":"https://ror.org/01ztv7k18","openalex_id":"I4210114355"}
 {"id":"inst:I4210114444","name":"Meta (United States)","country_code":"US","type":"company","ror":"https://ror.org/01zbnvs85","openalex_id":"I4210114444"}
-{"id":"inst:I4210114698","name":"Institute of Plasma Physics","country_code":"CN","type":"facility","ror":"https://ror.org/033cbzv42","openalex_id":"I4210114698"}
-{"id":"inst:I4210114704","name":"STMicroelectronics (China)","country_code":"CN","type":"company","ror":"https://ror.org/0348bpw87","openalex_id":"I4210114704"}
 {"id":"inst:I4210114974","name":"IMEC","country_code":"BE","type":"nonprofit","ror":"https://ror.org/02kcbn207","openalex_id":"I4210114974"}
 {"id":"inst:I4210116419","name":"Max Planck Institute for Solar System Research","country_code":"DE","type":"facility","ror":"https://ror.org/02j6gm739","openalex_id":"I4210116419"}
 {"id":"inst:I4210116480","name":"Flanders Make (Belgium)","country_code":"BE","type":"company","ror":"https://ror.org/02ndjfz59","openalex_id":"I4210116480"}
-{"id":"inst:I4210116617","name":"Max Planck Institute for Plasma Physics - Greifswald","country_code":"DE","type":"facility","ror":"https://ror.org/029rhq550","openalex_id":"I4210116617"}
 {"id":"inst:I4210116940","name":"Don Carlo Gnocchi Foundation","country_code":"IT","type":"nonprofit","ror":"https://ror.org/02e3ssq97","openalex_id":"I4210116940"}
 {"id":"inst:I4210117258","name":"BioTechMed-Graz","country_code":"AT","type":"facility","ror":"https://ror.org/02jfbm483","openalex_id":"I4210117258"}
-{"id":"inst:I4210117275","name":"STMicroelectronics (Belgium)","country_code":"BE","type":"company","ror":"https://ror.org/02km85a12","openalex_id":"I4210117275"}
-{"id":"inst:I4210120496","name":"National Institute of Optics","country_code":"IT","type":"facility","ror":"https://ror.org/02dp3a879","openalex_id":"I4210120496"}
 {"id":"inst:I4210120578","name":"Laboratoire d’études spatiales et d’instrumentation en astrophysique","country_code":"FR","type":"facility","ror":"https://ror.org/02eptjh02","openalex_id":"I4210120578"}
-{"id":"inst:I4210120975","name":"Hôpital Cardiologique du Haut-Lévêque","country_code":"FR","type":"healthcare","ror":"https://ror.org/02bf3a828","openalex_id":"I4210120975"}
 {"id":"inst:I4210122452","name":"International Center for Relativistic Astrophysics","country_code":"IT","type":"facility","ror":"https://ror.org/02jktn113","openalex_id":"I4210122452"}
 {"id":"inst:I4210123126","name":"Silicon Austria Labs (Austria)","country_code":"AT","type":"company","ror":"https://ror.org/03b1qgn79","openalex_id":"I4210123126"}
 {"id":"inst:I4210123892","name":"Physikalisch-Meteorologisches Observatorium Davos","country_code":"CH","type":"facility","ror":"https://ror.org/02gtrqv93","openalex_id":"I4210123892"}
-{"id":"inst:I4210124175","name":"Center for Astrophysics Harvard & Smithsonian","country_code":"US","type":"education","ror":"https://ror.org/03c3r2d17","openalex_id":"I4210124175"}
 {"id":"inst:I4210126328","name":"IBM Research - Zurich","country_code":"CH","type":"facility","ror":"https://ror.org/02js37d36","openalex_id":"I4210126328"}
 {"id":"inst:I4210128565","name":"CEA Paris-Saclay","country_code":"FR","type":"government","ror":"https://ror.org/03n15ch10","openalex_id":"I4210128565"}
 {"id":"inst:I4210128689","name":"Laboratoire de Mécanique et d’Acoustique","country_code":"FR","type":"facility","ror":"https://ror.org/03787ar02","openalex_id":"I4210128689"}
-{"id":"inst:I4210130157","name":"Institute of Informatics and Telematics","country_code":"IT","type":"facility","ror":"https://ror.org/02gdcn153","openalex_id":"I4210130157"}
-{"id":"inst:I4210130807","name":"Instituto de Astrofísica de Canarias","country_code":"ES","type":"facility","ror":"https://ror.org/03cmntr54","openalex_id":"I4210130807"}
 {"id":"inst:I4210130874","name":"Hospital Del Mar","country_code":"ES","type":"healthcare","ror":"https://ror.org/03a8gac78","openalex_id":"I4210130874"}
 {"id":"inst:I4210131140","name":"Universidad Privada Boliviana","country_code":"BO","type":"education","ror":"https://ror.org/03758j340","openalex_id":"I4210131140"}
-{"id":"inst:I4210131512","name":"Centre Inria de l'université de Bordeaux","country_code":"FR","type":"facility","ror":"https://ror.org/03tjcj052","openalex_id":"I4210131512"}
 {"id":"inst:I4210132444","name":"Systems, Applications & Products in Data Processing (Germany)","country_code":"DE","type":"company","ror":"https://ror.org/03dsc8d33","openalex_id":"I4210132444"}
 {"id":"inst:I4210133214","name":"IRCCS Ospedale San Raffaele","country_code":"IT","type":"healthcare","ror":"https://ror.org/039zxt351","openalex_id":"I4210133214"}
-{"id":"inst:I4210133362","name":"Institut National de Physique Nucléaire et de Physique des Particules","country_code":"FR","type":"facility","ror":"https://ror.org/03fd77x13","openalex_id":"I4210133362"}
 {"id":"inst:I4210133814","name":"Gilardoni Vittorio (Italy)","country_code":"IT","type":"company","ror":"https://ror.org/047b7n641","openalex_id":"I4210133814"}
-{"id":"inst:I4210133876","name":"Intel (Taiwan)","country_code":"TW","type":"company","ror":"https://ror.org/03gezv924","openalex_id":"I4210133876"}
+{"id":"inst:I4210134521","name":"UniDistance Suisse","country_code":"CH","type":"education","ror":"https://ror.org/03exthx58","openalex_id":"I4210134521"}
 {"id":"inst:I4210134795","name":"Fortiss","country_code":"DE","type":"nonprofit","ror":"https://ror.org/042x1tp92","openalex_id":"I4210134795"}
 {"id":"inst:I4210135511","name":"AlbaNova","country_code":"SE","type":"facility","ror":"https://ror.org/044kkfr75","openalex_id":"I4210135511"}
 {"id":"inst:I4210136145","name":"Municipal Institute for Medical Research","country_code":"ES","type":"healthcare","ror":"https://ror.org/039evc422","openalex_id":"I4210136145"}
 {"id":"inst:I4210136150","name":"L3S Research Center","country_code":"DE","type":"facility","ror":"https://ror.org/039t4wk02","openalex_id":"I4210136150"}
-{"id":"inst:I4210136277","name":"Institute of Space and Astronautical Science","country_code":"JP","type":"facility","ror":"https://ror.org/034gcgw60","openalex_id":"I4210136277"}
-{"id":"inst:I4210137033","name":"Istituto di Matematica Applicata e Tecnologie Informatiche","country_code":"IT","type":"education","ror":"https://ror.org/03m0n3c07","openalex_id":"I4210137033"}
 {"id":"inst:I4210138034","name":"HW Communications (United Kingdom)","country_code":"GB","type":"company","ror":"https://ror.org/04mmty540","openalex_id":"I4210138034"}
 {"id":"inst:I4210139461","name":"Laboratoire d'Informatique de l'École Polytechnique","country_code":"FR","type":"facility","ror":"https://ror.org/04afed728","openalex_id":"I4210139461"}
 {"id":"inst:I4210139716","name":"Max Planck Institute for Plasma Physics","country_code":"DE","type":"facility","ror":"https://ror.org/03taest98","openalex_id":"I4210139716"}
 {"id":"inst:I4210140035","name":"NXP (United States)","country_code":"US","type":"company","ror":"https://ror.org/054fc6480","openalex_id":"I4210140035"}
 {"id":"inst:I4210140880","name":"Cefriel","country_code":"IT","type":"nonprofit","ror":"https://ror.org/046bfkz44","openalex_id":"I4210140880"}
 {"id":"inst:I4210140930","name":"Thales (France)","country_code":"FR","type":"company","ror":"https://ror.org/04emwm605","openalex_id":"I4210140930"}
-{"id":"inst:I4210142114","name":"Institut de Recherche sur la Fusion par confinement Magnétique","country_code":"FR","type":"government","ror":"https://ror.org/03hffat62","openalex_id":"I4210142114"}
 {"id":"inst:I4210142337","name":"Institute of Plasma Physics and Laser Microfusion","country_code":"PL","type":"facility","ror":"https://ror.org/0452jaa17","openalex_id":"I4210142337"}
 {"id":"inst:I4210142724","name":"Centrale Méditerranée","country_code":"FR","type":"education","ror":"https://ror.org/040baw385","openalex_id":"I4210142724"}
 {"id":"inst:I4210143063","name":"Maxeler Technologies (United Kingdom)","country_code":"GB","type":"company","ror":"https://ror.org/05bm26z17","openalex_id":"I4210143063"}
@@ -397,70 +353,38 @@
 {"id":"inst:I4210147097","name":"Dutch Institute for Fundamental Energy Research","country_code":"NL","type":"facility","ror":"https://ror.org/03w5dn804","openalex_id":"I4210147097"}
 {"id":"inst:I4210149612","name":"National Cooperative for the Disposal of Radioactive Waste (Switzerland)","country_code":"CH","type":"company","ror":"https://ror.org/04gaaqn72","openalex_id":"I4210149612"}
 {"id":"inst:I4210150763","name":"Gran Sasso Science Institute","country_code":"IT","type":"education","ror":"https://ror.org/043qcb444","openalex_id":"I4210150763"}
-{"id":"inst:I4210154486","name":"Institute for the Science and Technology of Plasmas","country_code":"IT","type":"facility","ror":"https://ror.org/047rmsn51","openalex_id":"I4210154486"}
-{"id":"inst:I4210154781","name":"STMicroelectronics (Italy)","country_code":"IT","type":"company","ror":"https://ror.org/053bqv655","openalex_id":"I4210154781"}
 {"id":"inst:I4210155236","name":"National Research Council","country_code":"IT","type":"nonprofit","ror":"https://ror.org/04zaypm56","openalex_id":"I4210155236"}
 {"id":"inst:I4210155633","name":"Astronomical Observatory","country_code":"RS","type":"facility","ror":"https://ror.org/04t4pcw17","openalex_id":"I4210155633"}
 {"id":"inst:I4210156109","name":"Hospital del Mar Research Institute","country_code":"ES","type":"healthcare","ror":"https://ror.org/042nkmz09","openalex_id":"I4210156109"}
-{"id":"inst:I4210156361","name":"Verimag","country_code":"FR","type":"facility","ror":"https://ror.org/05afmzm11","openalex_id":"I4210156361"}
-{"id":"inst:I4210157891","name":"NOAA National Centers for Environmental Information","country_code":"US","type":"government","ror":"https://ror.org/04r0wrp59","openalex_id":"I4210157891"}
 {"id":"inst:I4210158291","name":"Laboratoire Jacques-Louis Lions","country_code":"FR","type":"facility","ror":"https://ror.org/04xmteb38","openalex_id":"I4210158291"}
-{"id":"inst:I4210159940","name":"National Astronomical Observatory of Japan","country_code":"JP","type":"facility","ror":"https://ror.org/052rrw050","openalex_id":"I4210159940"}
 {"id":"inst:I4210160382","name":"Istituto Nazionale di Fisica Nucleare, Sezione di Pisa","country_code":"IT","type":"facility","ror":"https://ror.org/05symbg58","openalex_id":"I4210160382"}
-{"id":"inst:I4210162062","name":"Istituto di Analisi dei Sistemi ed Informatica Antonio Ruberti","country_code":"IT","type":"facility","ror":"https://ror.org/054ye0e45","openalex_id":"I4210162062"}
 {"id":"inst:I4210164122","name":"NEC (Germany)","country_code":"DE","type":"company","ror":"https://ror.org/05hxss661","openalex_id":"I4210164122"}
-{"id":"inst:I4210164937","name":"Microsoft Research (United Kingdom)","country_code":"GB","type":"company","ror":"https://ror.org/05k87vq12","openalex_id":"I4210164937"}
-{"id":"inst:I4210165232","name":"Institut de Recherche sur les Lois Fondamentales de l'Univers","country_code":"FR","type":"government","ror":"https://ror.org/05k705z76","openalex_id":"I4210165232"}
 {"id":"inst:I4210165258","name":"Laboratoire d'informatique de Nantes Atlantique","country_code":"FR","type":"facility","ror":"https://ror.org/05487pd16","openalex_id":"I4210165258"}
 {"id":"inst:I4210165452","name":"Institut de Recherche en Astrophysique et Planétologie","country_code":"FR","type":"facility","ror":"https://ror.org/05hm2ja81","openalex_id":"I4210165452"}
 {"id":"inst:I4210166017","name":"Institut de Mathématiques de Bordeaux","country_code":"FR","type":"facility","ror":"https://ror.org/05m3r1b84","openalex_id":"I4210166017"}
 {"id":"inst:I4210166615","name":"INESC TEC","country_code":"PT","type":"nonprofit","ror":"https://ror.org/05fa8ka61","openalex_id":"I4210166615"}
-{"id":"inst:I4210166982","name":"ABB (Germany)","country_code":"DE","type":"company","ror":"https://ror.org/05yeg2858","openalex_id":"I4210166982"}
 {"id":"inst:I4210167297","name":"IBM Research - Haifa","country_code":"IL","type":"facility","ror":"https://ror.org/05rw9t746","openalex_id":"I4210167297"}
-{"id":"inst:I4387152247","name":"Institute for Research in Biomedicine","country_code":"CH","type":"nonprofit","ror":"https://ror.org/05gfswd81","openalex_id":"I4387152247"}
-{"id":"inst:I4387152517","name":"Instituto Superior Técnico","country_code":"PT","type":"education","ror":"https://ror.org/03db2by73","openalex_id":"I4387152517"}
-{"id":"inst:I4387154366","name":"Université Paris Diderot","country_code":"FR","type":"education","ror":"https://ror.org/02n7qrg46","openalex_id":"I4387154366"}
 {"id":"inst:I4387154409","name":"Laboratoire de Physique et Chimie de l’Environnement et de l’Espace","country_code":"FR","type":"facility","ror":"https://ror.org/049k66y27","openalex_id":"I4387154409"}
-{"id":"inst:I4387154756","name":"Université Montpellier 2","country_code":"FR","type":"education","ror":"https://ror.org/00wh4bp03","openalex_id":"I4387154756"}
-{"id":"inst:I4387154942","name":"ENEA Frascati Research Centre","country_code":"IT","type":"government","ror":"https://ror.org/01026pq66","openalex_id":"I4387154942"}
-{"id":"inst:I4387156284","name":"Université Paris Descartes","country_code":"FR","type":"education","ror":"https://ror.org/0220k9r37","openalex_id":"I4387156284"}
 {"id":"inst:I4387156368","name":"Centro Alti Studi per la Difesa (CASD)","country_code":"IT","type":"government","ror":"https://ror.org/02g3h9440","openalex_id":"I4387156368"}
 {"id":"inst:I4388891890","name":"Krembil Brain Institute","country_code":"CA","type":"facility","ror":"https://ror.org/05vagpr62","openalex_id":"I4388891890"}
-{"id":"inst:I4391767926","name":"CSCS - Swiss National Supercomputing Centre","country_code":"CH","type":"facility","ror":"https://ror.org/04rzmms09","openalex_id":"I4391767926"}
-{"id":"inst:I4391768122","name":"Namur Digital Institute","country_code":"BE","type":"facility","ror":"https://ror.org/03423gs92","openalex_id":"I4391768122"}
 {"id":"inst:I4396570546","name":"Instituto Federal de Educação Ciência e Tecnologia do Mato Grosso do Sul","country_code":"BR","type":"education","ror":"https://ror.org/01cfras43","openalex_id":"I4396570546"}
-{"id":"inst:I4399598484","name":"Pädagogische Hochschule FHNW","country_code":"CH","type":"education","ror":"https://ror.org/04fawj142","openalex_id":"I4399598484"}
-{"id":"inst:I4405253065","name":"Instituto de Plasmas e Fusão Nuclear","country_code":"PT","type":"facility","ror":"https://ror.org/008yzrs90","openalex_id":"I4405253065"}
-{"id":"inst:I4405253140","name":"Seminar for Applied Mathematics","country_code":"CH","type":"facility","ror":"https://ror.org/00bfrk915","openalex_id":"I4405253140"}
-{"id":"inst:I4405253860","name":"Integrated Systems Laboratory","country_code":"CH","type":"facility","ror":"https://ror.org/015f9wa43","openalex_id":"I4405253860"}
-{"id":"inst:I4405254069","name":"Institute for Particle Physics and Astrophysics","country_code":"CH","type":"facility","ror":"https://ror.org/01cgmpb23","openalex_id":"I4405254069"}
-{"id":"inst:I4405255353","name":"Institute of Geophysics","country_code":"CH","type":"facility","ror":"https://ror.org/02xcy2g83","openalex_id":"I4405255353"}
-{"id":"inst:I4405256501","name":"Space Sciences Laboratory","country_code":"US","type":"education","ror":"https://ror.org/048400679","openalex_id":"I4405256501"}
-{"id":"inst:I4405256745","name":"Université Bordeaux Segalen","country_code":"FR","type":"education","ror":"https://ror.org/04gbzm373","openalex_id":"I4405256745"}
-{"id":"inst:I4405256901","name":"Institute of Pharmaceutical Sciences","country_code":"CH","type":"facility","ror":"https://ror.org/04n35qp23","openalex_id":"I4405256901"}
-{"id":"inst:I4405256952","name":"Instituto de Geofísica","country_code":"MX","type":"facility","ror":"https://ror.org/04q88r129","openalex_id":"I4405256952"}
-{"id":"inst:I4405257335","name":"Institute of Microbiology","country_code":"CH","type":"facility","ror":"https://ror.org/0556as610","openalex_id":"I4405257335"}
-{"id":"inst:I4405257520","name":"Institute for Atmospheric and Climate Science","country_code":"CH","type":"facility","ror":"https://ror.org/05bzz1e33","openalex_id":"I4405257520"}
 {"id":"inst:I4405258862","name":"Université de Toulouse","country_code":"FR","type":"education","ror":"https://ror.org/01ahyrz84","openalex_id":"I4405258862"}
 {"id":"inst:I4405260170","name":"Bitergia (Spain)","country_code":"ES","type":"company","ror":"https://ror.org/03bv29q22","openalex_id":"I4405260170"}
 {"id":"inst:I4405261008","name":"CARMEN: Modélisation et calculs pour l'électrophysiologie cardiaque","country_code":"FR","type":"facility","ror":"https://ror.org/04m5zyp18","openalex_id":"I4405261008"}
-{"id":"inst:I4405261073","name":"Cornell Tech","country_code":"US","type":"education","ror":"https://ror.org/04qscbg47","openalex_id":"I4405261073"}
-{"id":"inst:I4405264447","name":"Université Pierre-et-Marie-Curie","country_code":"FR","type":"education","ror":"https://ror.org/01yvrd251","openalex_id":"I4405264447"}
 {"id":"inst:I4405265031","name":"Novo Nordisk Foundation Center for Stem Cell Medicine","country_code":"DK","type":"education","ror":"https://ror.org/03nqjyg83","openalex_id":"I4405265031"}
-{"id":"inst:I4405266314","name":"College of Science and Technology - University of Rwanda","country_code":"RW","type":"education","ror":"https://ror.org/023czzp12","openalex_id":"I4405266314"}
+{"id":"inst:I4405267757","name":"Istituto Cardiocentro Ticino","country_code":"CH","type":"healthcare","ror":"https://ror.org/046pbr705","openalex_id":"I4405267757"}
 {"id":"inst:I4405268458","name":"ExtreMe Matter Institute EMMI","country_code":"DE","type":"facility","ror":"https://ror.org/011msx734","openalex_id":"I4405268458"}
 {"id":"inst:I4405268836","name":"Earthquake Research Institute, University of Tokyo","country_code":"JP","type":"facility","ror":"https://ror.org/027j3zg65","openalex_id":"I4405268836"}
-{"id":"inst:I4405269201","name":"Centre de recherches mathématiques","country_code":"CA","type":"facility","ror":"https://ror.org/03czdsq06","openalex_id":"I4405269201"}
 {"id":"inst:I4405269544","name":"Jülich Supercomputing Centre","country_code":"DE","type":"facility","ror":"https://ror.org/04g2j9721","openalex_id":"I4405269544"}
 {"id":"inst:I4405269892","name":"Ethereum Foundation","country_code":"CH","type":"nonprofit","ror":"https://ror.org/05j1x9f71","openalex_id":"I4405269892"}
 {"id":"inst:I4405277765","name":"Temasek Laboratories","country_code":"SG","type":"facility","ror":"https://ror.org/03tg9kr68","openalex_id":"I4405277765"}
 {"id":"inst:I4405277871","name":"Temasek Laboratories @ SUTD","country_code":"SG","type":"facility","ror":"https://ror.org/044v79b59","openalex_id":"I4405277871"}
 {"id":"inst:I4405277998","name":"Temasek Laboratories@NTU","country_code":"SG","type":"facility","ror":"https://ror.org/04k7mjn74","openalex_id":"I4405277998"}
-{"id":"inst:I4405278283","name":"University of Toronto Scarborough","country_code":"CA","type":"education","ror":"https://ror.org/05k33q843","openalex_id":"I4405278283"}
 {"id":"inst:I4405280660","name":"Agensi Angkasa Malaysia","country_code":"MY","type":"government","ror":"https://ror.org/038g2f915","openalex_id":"I4405280660"}
 {"id":"inst:I4405280871","name":"African Regional Centre for Space Science and Technology Education in English","country_code":"NG","type":"government","ror":"https://ror.org/03hpx0h32","openalex_id":"I4405280871"}
 {"id":"inst:I4405292983","name":"Autism Spectrum Australia","country_code":"AU","type":"nonprofit","ror":"https://ror.org/05kk16t93","openalex_id":"I4405292983"}
 {"id":"inst:I4405392","name":"Boğaziçi University","country_code":"TR","type":"education","ror":"https://ror.org/03z9tma90","openalex_id":"I4405392"}
+{"id":"inst:I44260953","name":"Heinrich Heine University Düsseldorf","country_code":"DE","type":"education","ror":"https://ror.org/024z2rq82","openalex_id":"I44260953"}
 {"id":"inst:I45084792","name":"University of Florence","country_code":"IT","type":"education","ror":"https://ror.org/04jr1s763","openalex_id":"I45084792"}
 {"id":"inst:I45129253","name":"University College London","country_code":"GB","type":"education","ror":"https://ror.org/02jx3x895","openalex_id":"I45129253"}
 {"id":"inst:I45204951","name":"University of Calabria","country_code":"IT","type":"education","ror":"https://ror.org/02rc97e94","openalex_id":"I45204951"}
@@ -553,6 +477,7 @@
 {"id":"inst:I91203450","name":"University of Haifa","country_code":"IL","type":"education","ror":"https://ror.org/02f009v59","openalex_id":"I91203450"}
 {"id":"inst:I91712215","name":"Saarland University","country_code":"DE","type":"education","ror":"https://ror.org/01jdpyv68","openalex_id":"I91712215"}
 {"id":"inst:I921990950","name":"University of Colorado Denver","country_code":"US","type":"education","ror":"https://ror.org/02hh7en24","openalex_id":"I921990950"}
+{"id":"inst:I922237871","name":"Netherlands Institute for Radio Astronomy","country_code":"NL","type":"other","ror":"https://ror.org/000k1q888","openalex_id":"I922237871"}
 {"id":"inst:I9360294","name":"University of Bologna","country_code":"IT","type":"education","ror":"https://ror.org/01111rn36","openalex_id":"I9360294"}
 {"id":"inst:I93860229","name":"Politecnico di Milano","country_code":"IT","type":"education","ror":"https://ror.org/01nffqt88","openalex_id":"I93860229"}
 {"id":"inst:I94509681","name":"Technische Universität Braunschweig","country_code":"DE","type":"education","ror":"https://ror.org/010nsgg66","openalex_id":"I94509681"}

@@ -13,6 +13,7 @@ from pathlib import Path
 from pydantic import BaseModel
 
 from usi_compass.ingest import usi_parsers
+from usi_compass.ingest.dedupe import merge_duplicates
 from usi_compass.ingest.fetcher import CachedFetcher
 from usi_compass.ingest.models import Department, Person, Project, Publication
 
@@ -20,7 +21,9 @@ FACULTY_URL = "https://search.usi.ch/en/faculties/3/faculty-of-informatics"
 FACULTY_ID = "unit:faculty-3"
 # Cross-faculty Law Institute: listed under Informatics but no Informatics people, articles or projects.
 EXCLUDED_DEPARTMENT_IDS = {"unit:50"}
-ENTITIES = ("departments", "people", "projects", "publications")
+# people last: it also scrapes USI profiles linked from publications but missing from the Informatics listing
+ENTITIES = ("departments", "projects", "publications", "people")
+LINKED_PERSON_ROLE = "Not listed in the Faculty of Informatics"
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 RAW_DIR = PROJECT_ROOT / "data" / "raw" / "usi"
@@ -44,11 +47,22 @@ class Scraper:
 
     def people(self) -> list[Person]:
         roles_by_url = usi_parsers.people_with_faculty_role(self._listing("people"))
-        return self._parse_all(
+        listed = self._parse_all(
             list(roles_by_url),
             lambda html, url: usi_parsers.parse_person(html, url, roles_by_url[url]),
             "people",
         )
+        listed_ids = {person.id for person in listed}
+        linked_urls = [
+            f"https://search.usi.ch/en/people/{person_id.removeprefix('person:')}/"
+            for person_id in sorted(_person_ids_in_publications() - listed_ids)
+        ]
+        linked = self._parse_all(
+            linked_urls,
+            lambda html, url: usi_parsers.parse_person(html, url, LINKED_PERSON_ROLE),
+            "linked people",
+        )
+        return listed + linked
 
     def projects(self) -> list[Project]:
         urls = usi_parsers.detail_urls(self._listing("projects"), "projects")
@@ -56,7 +70,10 @@ class Scraper:
 
     def publications(self) -> list[Publication]:
         urls = usi_parsers.detail_urls(self._listing("publications"), "publications")
-        return self._parse_all(urls, usi_parsers.parse_publication, "publications")
+        publications = self._parse_all(urls, usi_parsers.parse_publication, "publications")
+        merged = merge_duplicates(publications)
+        print(f"  merged {len(publications) - len(merged)} duplicate entries", flush=True)
+        return merged
 
     def _listing(self, tab: str) -> str:
         return self._fetcher.get_text(f"{FACULTY_URL}/{tab}")
@@ -72,6 +89,15 @@ class Scraper:
             if index % 50 == 0 or index == len(selected):
                 print(f"  {label}: {index}/{len(selected)}", flush=True)
         return records
+
+
+def _person_ids_in_publications() -> set[str]:
+    path = CLEAN_DIR / "publications.jsonl"
+    if not path.exists():
+        return set()
+    with path.open(encoding="utf-8") as file:
+        publications = [Publication.model_validate_json(line) for line in file if line.strip()]
+    return {author.person_id for publication in publications for author in publication.authors if author.person_id}
 
 
 def write_jsonl(records: Iterable[BaseModel], path: Path) -> int:
