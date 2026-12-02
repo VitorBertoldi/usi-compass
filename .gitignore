@@ -17,3 +17,6 @@ data/raw/
 
 # macOS
 .DS_Store
+
+# Generated search vectors (rebuild with: uv run python -m usi_compass.es_search.embeddings)
+data/search/
