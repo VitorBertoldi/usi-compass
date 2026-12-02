@@ -1,71 +1,60 @@
-"""Compute article embeddings for semantic search in Elasticsearch.
+"""Compute one vector per article for semantic search.
 
-Embeds `embedding_text` (title + abstract) of data/load/elasticsearch/articles.jsonl
-with all-MiniLM-L6-v2 and saves ids + vectors to data/search/embeddings.npz,
-so the index loader does not recompute them. The .npz file is not in git:
-regenerate it with the command below (about 1 minute the first time).
+Reads the article documents, turns `embedding_text` (title + abstract) into a vector
+and saves ids and vectors to a file, so loading the index does not recompute them.
+The vectors file is not versioned: regenerate it with the command below.
 
 Run from the project root:
     uv run python -m usi_compass.es_search.embeddings
 """
 
-import json
-from pathlib import Path
-
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
-# This file is in src/usi_compass/es_search/: three levels up is the project root.
-PROJECT_ROOT = Path(__file__).resolve().parents[3]
-ARTICLES_FILE = PROJECT_ROOT / "data" / "load" / "elasticsearch" / "articles.jsonl"
-EMBEDDINGS_FILE = PROJECT_ROOT / "data" / "search" / "embeddings.npz"
-
-# Small English model, downloaded once from Hugging Face (~90 MB) and then cached.
-MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
-# Size of every vector produced by this model.
-# Must match "dims" of the `embedding` field in the index mapping:
-# if you change the model, change this number and rebuild the index.
-VECTOR_SIZE = 384
+from usi_compass.es_search.config import (
+    ARTICLES_FILE,
+    EMBEDDINGS_FILE,
+    MODEL_NAME,
+    VECTOR_SIZE,
+)
+from usi_compass.es_search.documents import read_jsonl
 
 
 def load_model() -> SentenceTransformer:
-    """Load the embedding model."""
+    """Load the embedding model (downloaded on first use, then cached)."""
     return SentenceTransformer(MODEL_NAME)
 
 
 def embed(model: SentenceTransformer, texts: list[str]) -> np.ndarray:
     """Return one vector per text.
 
-    Vectors are normalized (length 1), so cosine similarity becomes a simple
-    dot product. The search queries must embed the user's text with this same
-    function, otherwise query and article vectors are not comparable.
-    Texts longer than 256 tokens are cut by the model (title + start of abstract are kept).
+    Vectors are normalized to length 1, so cosine similarity is a simple dot product.
+    Search queries must embed their text with this same function to be comparable.
+    Very long texts are truncated by the model; the beginning carries most of the meaning.
     """
-    return model.encode(
+    vectors = model.encode(
         texts, batch_size=64, normalize_embeddings=True, show_progress_bar=True
     )
-
-
-def read_articles() -> list[dict]:
-    """Read the articles file (one JSON document per line)."""
-    with ARTICLES_FILE.open(encoding="utf-8") as file:
-        return [json.loads(line) for line in file if line.strip()]
+    # The model can return several array types: always hand back a NumPy array.
+    return np.asarray(vectors, dtype=np.float32)
 
 
 def main() -> None:
-    articles = read_articles()
+    articles = read_jsonl(ARTICLES_FILE)
     ids = [article["id"] for article in articles]
     texts = [article["embedding_text"] for article in articles]
 
     vectors = embed(load_model(), texts)
-    # Stop here if something went wrong, instead of saving bad data.
-    assert vectors.shape == (len(ids), VECTOR_SIZE), f"unexpected shape {vectors.shape}"
+    # Stop instead of saving vectors of the wrong number or size.
+    if vectors.shape != (len(ids), VECTOR_SIZE):
+        expected = (len(ids), VECTOR_SIZE)
+        raise SystemExit(
+            f"Unexpected vectors shape {vectors.shape}, expected {expected}"
+        )
 
-    # Same order in both arrays: ids[i] is the article of vectors[i].
+    # Both arrays keep the same order: ids[i] is the article of vectors[i].
     EMBEDDINGS_FILE.parent.mkdir(parents=True, exist_ok=True)
-    np.savez_compressed(
-        EMBEDDINGS_FILE, ids=np.array(ids), vectors=vectors.astype(np.float32)
-    )
+    np.savez_compressed(EMBEDDINGS_FILE, ids=np.array(ids), vectors=vectors)
     print(f"Saved {len(ids)} vectors of size {VECTOR_SIZE} to {EMBEDDINGS_FILE}")
 
 
