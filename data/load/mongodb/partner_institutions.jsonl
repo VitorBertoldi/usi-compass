@@ -1,0 +1,500 @@
+{"id": "inst:I100066346", "name": "University of Stuttgart", "country": "DE", "type": "education", "ror": "https://ror.org/04vnq7t77", "openalex_id": "I100066346", "is_international": true}
+{"id": "inst:I102322142", "name": "Rutgers, The State University of New Jersey", "country": "US", "type": "education", "ror": "https://ror.org/05vt9qd57", "openalex_id": "I102322142", "is_international": true}
+{"id": "inst:I102335020", "name": "Karlsruhe Institute of Technology", "country": "DE", "type": "education", "ror": "https://ror.org/04t3en479", "openalex_id": "I102335020", "is_international": true}
+{"id": "inst:I103163165", "name": "Florida State University", "country": "US", "type": "education", "ror": "https://ror.org/05g3dte14", "openalex_id": "I103163165", "is_international": true}
+{"id": "inst:I103635307", "name": "University of California, Riverside", "country": "US", "type": "education", "ror": "https://ror.org/03nawhv43", "openalex_id": "I103635307", "is_international": true}
+{"id": "inst:I107077323", "name": "Worcester Polytechnic Institute", "country": "US", "type": "education", "ror": "https://ror.org/05ejpqr48", "openalex_id": "I107077323", "is_international": true}
+{"id": "inst:I107639228", "name": "University of Notre Dame", "country": "US", "type": "education", "ror": "https://ror.org/00mkhxb43", "openalex_id": "I107639228", "is_international": true}
+{"id": "inst:I107766831", "name": "NSF National Center for Atmospheric Research", "country": "US", "type": "facility", "ror": "https://ror.org/05cvfcr44", "openalex_id": "I107766831", "is_international": true}
+{"id": "inst:I108290504", "name": "University of Pisa", "country": "IT", "type": "education", "ror": "https://ror.org/03ad39j10", "openalex_id": "I108290504", "is_international": true}
+{"id": "inst:I110026055", "name": "Iscte – Instituto Universitário de Lisboa", "country": "PT", "type": "education", "ror": "https://ror.org/014837179", "openalex_id": "I110026055", "is_international": true}
+{"id": "inst:I110120368", "name": "National Agency for New Technologies, Energy and Sustainable Economic Development", "country": "IT", "type": "government", "ror": "https://ror.org/02an8es95", "openalex_id": "I110120368", "is_international": true}
+{"id": "inst:I110200422", "name": "Universidade Federal de Minas Gerais", "country": "BR", "type": "education", "ror": "https://ror.org/0176yjw32", "openalex_id": "I110200422", "is_international": true}
+{"id": "inst:I111979921", "name": "Northwestern University", "country": "US", "type": "education", "ror": "https://ror.org/000e0be47", "openalex_id": "I111979921", "is_international": true}
+{"id": "inst:I112859197", "name": "Università di Camerino", "country": "IT", "type": "education", "ror": "https://ror.org/0005w8d69", "openalex_id": "I112859197", "is_international": true}
+{"id": "inst:I114090438", "name": "Goethe University Frankfurt", "country": "DE", "type": "education", "ror": "https://ror.org/04cvxnb49", "openalex_id": "I114090438", "is_international": true}
+{"id": "inst:I114112103", "name": "Leibniz University Hannover", "country": "DE", "type": "education", "ror": "https://ror.org/0304hq317", "openalex_id": "I114112103", "is_international": true}
+{"id": "inst:I114457229", "name": "University of Geneva", "country": "CH", "type": "education", "ror": "https://ror.org/01swzsf04", "openalex_id": "I114457229", "is_international": false}
+{"id": "inst:I115592961", "name": "Jiangsu University", "country": "CN", "type": "education", "ror": "https://ror.org/03jc41j30", "openalex_id": "I115592961", "is_international": true}
+{"id": "inst:I115752224", "name": "University of Insubria", "country": "IT", "type": "education", "ror": "https://ror.org/00s409261", "openalex_id": "I115752224", "is_international": true}
+{"id": "inst:I116067653", "name": "University of Rome Tor Vergata", "country": "IT", "type": "education", "ror": "https://ror.org/02p77k626", "openalex_id": "I116067653", "is_international": true}
+{"id": "inst:I1174212", "name": "University of Southern California", "country": "US", "type": "education", "ror": "https://ror.org/03taz7m60", "openalex_id": "I1174212", "is_international": true}
+{"id": "inst:I118118575", "name": "New Jersey Institute of Technology", "country": "US", "type": "education", "ror": "https://ror.org/05e74xb87", "openalex_id": "I118118575", "is_international": true}
+{"id": "inst:I118347636", "name": "Australian National University", "country": "AU", "type": "education", "ror": "https://ror.org/019wvm592", "openalex_id": "I118347636", "is_international": true}
+{"id": "inst:I118501908", "name": "National Research University Higher School of Economics", "country": "RU", "type": "education", "ror": "https://ror.org/055f7t516", "openalex_id": "I118501908", "is_international": true}
+{"id": "inst:I118564535", "name": "University of Bern", "country": "CH", "type": "education", "ror": "https://ror.org/02k7v4d05", "openalex_id": "I118564535", "is_international": false}
+{"id": "inst:I119003972", "name": "Roma Tre University", "country": "IT", "type": "education", "ror": "https://ror.org/05vf0dg29", "openalex_id": "I119003972", "is_international": true}
+{"id": "inst:I119439378", "name": "University of Verona", "country": "IT", "type": "education", "ror": "https://ror.org/039bp8j42", "openalex_id": "I119439378", "is_international": true}
+{"id": "inst:I120156002", "name": "Boise State University", "country": "US", "type": "education", "ror": "https://ror.org/02e3zdp86", "openalex_id": "I120156002", "is_international": true}
+{"id": "inst:I121345201", "name": "Instituto de Engenharia de Sistemas e Computadores Investigação e Desenvolvimento", "country": "PT", "type": "nonprofit", "ror": "https://ror.org/04mqy3p58", "openalex_id": "I121345201", "is_international": true}
+{"id": "inst:I121797337", "name": "Leiden University", "country": "NL", "type": "education", "ror": "https://ror.org/027bh9e22", "openalex_id": "I121797337", "is_international": true}
+{"id": "inst:I121883995", "name": "Johannes Kepler University of Linz", "country": "AT", "type": "education", "ror": "https://ror.org/052r2xn60", "openalex_id": "I121883995", "is_international": true}
+{"id": "inst:I122346577", "name": "University of Modena and Reggio Emilia", "country": "IT", "type": "education", "ror": "https://ror.org/02d4c4y02", "openalex_id": "I122346577", "is_international": true}
+{"id": "inst:I123387679", "name": "Uppsala University", "country": "SE", "type": "education", "ror": "https://ror.org/048a87296", "openalex_id": "I123387679", "is_international": true}
+{"id": "inst:I123946342", "name": "Binghamton University", "country": "US", "type": "education", "ror": "https://ror.org/008rmbt77", "openalex_id": "I123946342", "is_international": true}
+{"id": "inst:I124055696", "name": "University of Copenhagen", "country": "DK", "type": "education", "ror": "https://ror.org/035b05819", "openalex_id": "I124055696", "is_international": true}
+{"id": "inst:I12449238", "name": "Université d'Orléans", "country": "FR", "type": "education", "ror": "https://ror.org/014zrew76", "openalex_id": "I12449238", "is_international": true}
+{"id": "inst:I125989756", "name": "Skolkovo Institute of Science and Technology", "country": "RU", "type": "education", "ror": "https://ror.org/03f9nc143", "openalex_id": "I125989756", "is_international": true}
+{"id": "inst:I126231945", "name": "Queen's University Belfast", "country": "GB", "type": "education", "ror": "https://ror.org/00hswnk62", "openalex_id": "I126231945", "is_international": true}
+{"id": "inst:I126460647", "name": "Universidade Federal do Rio Grande", "country": "BR", "type": "education", "ror": "https://ror.org/05hpfkn88", "openalex_id": "I126460647", "is_international": true}
+{"id": "inst:I12708293", "name": "SIB Swiss Institute of Bioinformatics", "country": "CH", "type": "nonprofit", "ror": "https://ror.org/002n09z45", "openalex_id": "I12708293", "is_international": false}
+{"id": "inst:I1280536761", "name": "Ames Research Center", "country": "US", "type": "facility", "ror": "https://ror.org/02acart68", "openalex_id": "I1280536761", "is_international": true}
+{"id": "inst:I1281378812", "name": "Oak Ridge Associated Universities", "country": "US", "type": "education", "ror": "https://ror.org/0526p1y61", "openalex_id": "I1281378812", "is_international": true}
+{"id": "inst:I1286498122", "name": "Hoover Institution", "country": "US", "type": "facility", "ror": "https://ror.org/04ce9mt19", "openalex_id": "I1286498122", "is_international": true}
+{"id": "inst:I1286704778", "name": "Rutherford Appleton Laboratory", "country": "GB", "type": "facility", "ror": "https://ror.org/03gq8fr08", "openalex_id": "I1286704778", "is_international": true}
+{"id": "inst:I1286959531", "name": "United Nations", "country": "US", "type": "government", "ror": "https://ror.org/006kxhp52", "openalex_id": "I1286959531", "is_international": true}
+{"id": "inst:I1287521167", "name": "Lockheed Martin (United States)", "country": "US", "type": "company", "ror": "https://ror.org/026er9r08", "openalex_id": "I1287521167", "is_international": true}
+{"id": "inst:I1289243028", "name": "Oak Ridge National Laboratory", "country": "US", "type": "facility", "ror": "https://ror.org/01qz5mb56", "openalex_id": "I1289243028", "is_international": true}
+{"id": "inst:I1290206253", "name": "Microsoft (United States)", "country": "US", "type": "company", "ror": "https://ror.org/00d0nc645", "openalex_id": "I1290206253", "is_international": true}
+{"id": "inst:I129043915", "name": "University of Udine", "country": "IT", "type": "education", "ror": "https://ror.org/05ht0mh31", "openalex_id": "I129043915", "is_international": true}
+{"id": "inst:I1291425158", "name": "Google (United States)", "country": "US", "type": "company", "ror": "https://ror.org/00njsd438", "openalex_id": "I1291425158", "is_international": true}
+{"id": "inst:I1292875679", "name": "Commonwealth Scientific and Industrial Research Organisation", "country": "AU", "type": "government", "ror": "https://ror.org/03qn8fb07", "openalex_id": "I1292875679", "is_international": true}
+{"id": "inst:I1294504835", "name": "Marshall Space Flight Center", "country": "US", "type": "facility", "ror": "https://ror.org/02epydz83", "openalex_id": "I1294504835", "is_international": true}
+{"id": "inst:I1294671590", "name": "Centre National de la Recherche Scientifique", "country": "FR", "type": "government", "ror": "https://ror.org/02feahw73", "openalex_id": "I1294671590", "is_international": true}
+{"id": "inst:I129627893", "name": "University of Molise", "country": "IT", "type": "education", "ror": "https://ror.org/04z08z627", "openalex_id": "I129627893", "is_international": true}
+{"id": "inst:I129774422", "name": "University of Vienna", "country": "AT", "type": "education", "ror": "https://ror.org/03prydq77", "openalex_id": "I129774422", "is_international": true}
+{"id": "inst:I130238516", "name": "University of Minnesota", "country": "US", "type": "education", "ror": "https://ror.org/017zqws13", "openalex_id": "I130238516", "is_international": true}
+{"id": "inst:I130442723", "name": "Universidade Federal do Rio Grande do Sul", "country": "BR", "type": "education", "ror": "https://ror.org/041yk2d64", "openalex_id": "I130442723", "is_international": true}
+{"id": "inst:I1307098950", "name": "Salk Institute for Biological Studies", "country": "US", "type": "nonprofit", "ror": "https://ror.org/03xez1567", "openalex_id": "I1307098950", "is_international": true}
+{"id": "inst:I1308126019", "name": "National Oceanic and Atmospheric Administration", "country": "US", "type": "government", "ror": "https://ror.org/02z5nhe81", "openalex_id": "I1308126019", "is_international": true}
+{"id": "inst:I130828816", "name": "University of Leeds", "country": "GB", "type": "education", "ror": "https://ror.org/024mrxd33", "openalex_id": "I130828816", "is_international": true}
+{"id": "inst:I1313323035", "name": "Russian Academy of Sciences", "country": "RU", "type": "government", "ror": "https://ror.org/05qrfxd25", "openalex_id": "I1313323035", "is_international": true}
+{"id": "inst:I13134134", "name": "Universidad de Cantabria", "country": "ES", "type": "education", "ror": "https://ror.org/046ffzj20", "openalex_id": "I13134134", "is_international": true}
+{"id": "inst:I131729948", "name": "University of Salerno", "country": "IT", "type": "education", "ror": "https://ror.org/0192m2k53", "openalex_id": "I131729948", "is_international": true}
+{"id": "inst:I131827901", "name": "STMicroelectronics (Switzerland)", "country": "CH", "type": "company", "ror": "https://ror.org/00wm3b005", "openalex_id": "I131827901", "is_international": false}
+{"id": "inst:I1319660883", "name": "Technological Educational Institute of Western Greece", "country": "GR", "type": "education", "ror": "https://ror.org/01mymm084", "openalex_id": "I1319660883", "is_international": true}
+{"id": "inst:I1326498283", "name": "Institut national de recherche en sciences et technologies du numérique", "country": "FR", "type": "government", "ror": "https://ror.org/02kvxyf05", "openalex_id": "I1326498283", "is_international": true}
+{"id": "inst:I1329765538", "name": "Universities Space Research Association", "country": "US", "type": "nonprofit", "ror": "https://ror.org/043pgqy52", "openalex_id": "I1329765538", "is_international": true}
+{"id": "inst:I1340728805", "name": "Ifo Institute for Economic Research", "country": "DE", "type": "facility", "ror": "https://ror.org/045495t75", "openalex_id": "I1340728805", "is_international": true}
+{"id": "inst:I1341412227", "name": "IBM (United States)", "country": "US", "type": "company", "ror": "https://ror.org/05hh8d621", "openalex_id": "I1341412227", "is_international": true}
+{"id": "inst:I1341640284", "name": "Centrum Wiskunde & Informatica", "country": "NL", "type": "facility", "ror": "https://ror.org/00x7ekv49", "openalex_id": "I1341640284", "is_international": true}
+{"id": "inst:I1342911587", "name": "Oracle (United States)", "country": "US", "type": "company", "ror": "https://ror.org/006c77m33", "openalex_id": "I1342911587", "is_international": true}
+{"id": "inst:I1343180700", "name": "Intel (United States)", "country": "US", "type": "company", "ror": "https://ror.org/01ek73717", "openalex_id": "I1343180700", "is_international": true}
+{"id": "inst:I1343551460", "name": "The University of Texas MD Anderson Cancer Center", "country": "US", "type": "healthcare", "ror": "https://ror.org/04twxam07", "openalex_id": "I1343551460", "is_international": true}
+{"id": "inst:I1343871089", "name": "Los Alamos National Laboratory", "country": "US", "type": "facility", "ror": "https://ror.org/01e41cf67", "openalex_id": "I1343871089", "is_international": true}
+{"id": "inst:I13469542", "name": "Vrije Universiteit Brussel", "country": "BE", "type": "education", "ror": "https://ror.org/006e5kg04", "openalex_id": "I13469542", "is_international": true}
+{"id": "inst:I134820265", "name": "Consejo Superior de Investigaciones Científicas", "country": "ES", "type": "government", "ror": "https://ror.org/02gfc7t72", "openalex_id": "I134820265", "is_international": true}
+{"id": "inst:I135140700", "name": "University of Bonn", "country": "DE", "type": "education", "ror": "https://ror.org/041nas322", "openalex_id": "I135140700", "is_international": true}
+{"id": "inst:I135310074", "name": "University of Wisconsin–Madison", "country": "US", "type": "education", "ror": "https://ror.org/01y2jtd41", "openalex_id": "I135310074", "is_international": true}
+{"id": "inst:I135428043", "name": "Cisco Systems (United States)", "country": "US", "type": "company", "ror": "https://ror.org/03yt1ez60", "openalex_id": "I135428043", "is_international": true}
+{"id": "inst:I135598925", "name": "Kyushu University", "country": "JP", "type": "education", "ror": "https://ror.org/00p4k0j84", "openalex_id": "I135598925", "is_international": true}
+{"id": "inst:I136199984", "name": "Harvard University", "country": "US", "type": "education", "ror": "https://ror.org/03vek6s52", "openalex_id": "I136199984", "is_international": true}
+{"id": "inst:I138689650", "name": "University of Padua", "country": "IT", "type": "education", "ror": "https://ror.org/00240q980", "openalex_id": "I138689650", "is_international": true}
+{"id": "inst:I138801177", "name": "University of Ulster", "country": "GB", "type": "education", "ror": "https://ror.org/01yp9g959", "openalex_id": "I138801177", "is_international": true}
+{"id": "inst:I138938424", "name": "Università degli Studi della Tuscia", "country": "IT", "type": "education", "ror": "https://ror.org/03svwq685", "openalex_id": "I138938424", "is_international": true}
+{"id": "inst:I140717209", "name": "Indian Institute of Astrophysics", "country": "IN", "type": "facility", "ror": "https://ror.org/01msc1703", "openalex_id": "I140717209", "is_international": true}
+{"id": "inst:I141584323", "name": "University of Hertfordshire", "country": "GB", "type": "education", "ror": "https://ror.org/0267vjk41", "openalex_id": "I141584323", "is_international": true}
+{"id": "inst:I141596103", "name": "University of Lisbon", "country": "PT", "type": "education", "ror": "https://ror.org/01c27hj86", "openalex_id": "I141596103", "is_international": true}
+{"id": "inst:I142208455", "name": "VSB - Technical University of Ostrava", "country": "CZ", "type": "education", "ror": "https://ror.org/05x8mcb75", "openalex_id": "I142208455", "is_international": true}
+{"id": "inst:I142444530", "name": "University of Trieste", "country": "IT", "type": "education", "ror": "https://ror.org/02n742c10", "openalex_id": "I142444530", "is_international": true}
+{"id": "inst:I142606810", "name": "Pacific Northwest National Laboratory", "country": "US", "type": "facility", "ror": "https://ror.org/05h992307", "openalex_id": "I142606810", "is_international": true}
+{"id": "inst:I145311948", "name": "Johns Hopkins University", "country": "US", "type": "education", "ror": "https://ror.org/00za53h95", "openalex_id": "I145311948", "is_international": true}
+{"id": "inst:I145847075", "name": "TU Wien", "country": "AT", "type": "education", "ror": "https://ror.org/04d836q62", "openalex_id": "I145847075", "is_international": true}
+{"id": "inst:I145872427", "name": "Radboud University Nijmegen", "country": "NL", "type": "education", "ror": "https://ror.org/016xsfp80", "openalex_id": "I145872427", "is_international": true}
+{"id": "inst:I146655781", "name": "University of Liverpool", "country": "GB", "type": "education", "ror": "https://ror.org/04xs57h96", "openalex_id": "I146655781", "is_international": true}
+{"id": "inst:I148283060", "name": "Lawrence Berkeley National Laboratory", "country": "US", "type": "facility", "ror": "https://ror.org/02jbv0t02", "openalex_id": "I148283060", "is_international": true}
+{"id": "inst:I148297040", "name": "Netherlands Organisation for Applied Scientific Research", "country": "NL", "type": "nonprofit", "ror": "https://ror.org/01bnjb948", "openalex_id": "I148297040", "is_international": true}
+{"id": "inst:I149213910", "name": "University of Antwerp", "country": "BE", "type": "education", "ror": "https://ror.org/008x57b05", "openalex_id": "I149213910", "is_international": true}
+{"id": "inst:I149461666", "name": "Ca' Foscari University of Venice", "country": "IT", "type": "education", "ror": "https://ror.org/04yzxz566", "openalex_id": "I149461666", "is_international": true}
+{"id": "inst:I149768937", "name": "University of Namur", "country": "BE", "type": "education", "ror": "https://ror.org/03d1maw17", "openalex_id": "I149768937", "is_international": true}
+{"id": "inst:I15057530", "name": "Université de Bordeaux", "country": "FR", "type": "education", "ror": "https://ror.org/057qpr032", "openalex_id": "I15057530", "is_international": true}
+{"id": "inst:I150729083", "name": "Universidade de Brasília", "country": "BR", "type": "education", "ror": "https://ror.org/02xfp8v59", "openalex_id": "I150729083", "is_international": true}
+{"id": "inst:I153267046", "name": "University of Kaiserslautern", "country": "DE", "type": "education", "ror": "https://ror.org/04zrf7b53", "openalex_id": "I153267046", "is_international": true}
+{"id": "inst:I153976015", "name": "University of Ljubljana", "country": "SI", "type": "education", "ror": "https://ror.org/05njb9z20", "openalex_id": "I153976015", "is_international": true}
+{"id": "inst:I154130895", "name": "University of Auckland", "country": "NZ", "type": "education", "ror": "https://ror.org/03b94tp07", "openalex_id": "I154130895", "is_international": true}
+{"id": "inst:I154338468", "name": "University of Fribourg", "country": "CH", "type": "education", "ror": "https://ror.org/022fs9h90", "openalex_id": "I154338468", "is_international": false}
+{"id": "inst:I154387261", "name": "Vita-Salute San Raffaele University", "country": "IT", "type": "education", "ror": "https://ror.org/01gmqr298", "openalex_id": "I154387261", "is_international": true}
+{"id": "inst:I154481106", "name": "AMS (Austria)", "country": "AT", "type": "company", "ror": "https://ror.org/03vz6gs79", "openalex_id": "I154481106", "is_international": true}
+{"id": "inst:I155125353", "name": "Università Campus Bio-Medico", "country": "IT", "type": "education", "ror": "https://ror.org/04gqx4x78", "openalex_id": "I155125353", "is_international": true}
+{"id": "inst:I157485424", "name": "Korea Advanced Institute of Science and Technology", "country": "KR", "type": "education", "ror": "https://ror.org/05apxxy63", "openalex_id": "I157485424", "is_international": true}
+{"id": "inst:I157536573", "name": "Institut Pasteur", "country": "FR", "type": "nonprofit", "ror": "https://ror.org/0495fxg12", "openalex_id": "I157536573", "is_international": true}
+{"id": "inst:I15766117", "name": "University of Graz", "country": "AT", "type": "education", "ror": "https://ror.org/01faaaf77", "openalex_id": "I15766117", "is_international": true}
+{"id": "inst:I157696592", "name": "Universiti Malaysia Terengganu", "country": "MY", "type": "education", "ror": "https://ror.org/02474f074", "openalex_id": "I157696592", "is_international": true}
+{"id": "inst:I157725225", "name": "University of Illinois Urbana-Champaign", "country": "US", "type": "education", "ror": "https://ror.org/047426m28", "openalex_id": "I157725225", "is_international": true}
+{"id": "inst:I158438070", "name": "Universidad de La Laguna", "country": "ES", "type": "education", "ror": "https://ror.org/01r9z8p25", "openalex_id": "I158438070", "is_international": true}
+{"id": "inst:I159650629", "name": "University of Sassari", "country": "IT", "type": "education", "ror": "https://ror.org/01bnjbv91", "openalex_id": "I159650629", "is_international": true}
+{"id": "inst:I16097986", "name": "Universitat de València", "country": "ES", "type": "education", "ror": "https://ror.org/043nxc105", "openalex_id": "I16097986", "is_international": true}
+{"id": "inst:I160993911", "name": "Queensland University of Technology", "country": "AU", "type": "education", "ror": "https://ror.org/03pnv4752", "openalex_id": "I160993911", "is_international": true}
+{"id": "inst:I161593684", "name": "Stockholm University", "country": "SE", "type": "education", "ror": "https://ror.org/05f0yaq80", "openalex_id": "I161593684", "is_international": true}
+{"id": "inst:I161675122", "name": "Cooperative Institute for Research in Environmental Sciences", "country": "US", "type": "facility", "ror": "https://ror.org/00bdqav06", "openalex_id": "I161675122", "is_international": true}
+{"id": "inst:I161941770", "name": "University of Lucerne", "country": "CH", "type": "education", "ror": "https://ror.org/00kgrkn83", "openalex_id": "I161941770", "is_international": false}
+{"id": "inst:I162096671", "name": "Universidad de Los Andes", "country": "CO", "type": "education", "ror": "https://ror.org/02mhbdp94", "openalex_id": "I162096671", "is_international": true}
+{"id": "inst:I162148367", "name": "Pontificia Universidad Católica de Chile", "country": "CL", "type": "education", "ror": "https://ror.org/04teye511", "openalex_id": "I162148367", "is_international": true}
+{"id": "inst:I16285277", "name": "William & Mary", "country": "US", "type": "education", "ror": "https://ror.org/03hsf0573", "openalex_id": "I16285277", "is_international": true}
+{"id": "inst:I16337185", "name": "University of Sannio", "country": "IT", "type": "education", "ror": "https://ror.org/04vc81p87", "openalex_id": "I16337185", "is_international": true}
+{"id": "inst:I163902620", "name": "Mount Allison University", "country": "CA", "type": "education", "ror": "https://ror.org/03grc6f14", "openalex_id": "I163902620", "is_international": true}
+{"id": "inst:I16391192", "name": "Tel Aviv University", "country": "IL", "type": "education", "ror": "https://ror.org/04mhzgx49", "openalex_id": "I16391192", "is_international": true}
+{"id": "inst:I165143802", "name": "The University of Queensland", "country": "AU", "type": "education", "ror": "https://ror.org/00rqy9422", "openalex_id": "I165143802", "is_international": true}
+{"id": "inst:I165556055", "name": "Loyola University Maryland", "country": "US", "type": "education", "ror": "https://ror.org/01by1wp65", "openalex_id": "I165556055", "is_international": true}
+{"id": "inst:I166337079", "name": "Queen Mary University of London", "country": "GB", "type": "education", "ror": "https://ror.org/026zzn846", "openalex_id": "I166337079", "is_international": true}
+{"id": "inst:I168864056", "name": "Bilkent University", "country": "TR", "type": "education", "ror": "https://ror.org/02vh8a032", "openalex_id": "I168864056", "is_international": true}
+{"id": "inst:I169045520", "name": "Universidade Federal da Paraíba", "country": "BR", "type": "education", "ror": "https://ror.org/00p9vpz11", "openalex_id": "I169045520", "is_international": true}
+{"id": "inst:I169046204", "name": "Universidad Autónoma de Nuevo León", "country": "MX", "type": "education", "ror": "https://ror.org/01fh86n78", "openalex_id": "I169046204", "is_international": true}
+{"id": "inst:I169381384", "name": "University of Groningen", "country": "NL", "type": "education", "ror": "https://ror.org/012p63287", "openalex_id": "I169381384", "is_international": true}
+{"id": "inst:I169556180", "name": "GSI Helmholtz Centre for Heavy Ion Research", "country": "DE", "type": "facility", "ror": "https://ror.org/02k8cbn47", "openalex_id": "I169556180", "is_international": true}
+{"id": "inst:I170201317", "name": "University of Pittsburgh", "country": "US", "type": "education", "ror": "https://ror.org/01an3r305", "openalex_id": "I170201317", "is_international": true}
+{"id": "inst:I170726198", "name": "University of Novi Sad", "country": "RS", "type": "education", "ror": "https://ror.org/00xa57a59", "openalex_id": "I170726198", "is_international": true}
+{"id": "inst:I170897317", "name": "Duke University", "country": "US", "type": "education", "ror": "https://ror.org/00py81415", "openalex_id": "I170897317", "is_international": true}
+{"id": "inst:I171892758", "name": "Forschungszentrum Jülich", "country": "DE", "type": "facility", "ror": "https://ror.org/02nv7yv05", "openalex_id": "I171892758", "is_international": true}
+{"id": "inst:I172446870", "name": "University of Cagliari", "country": "IT", "type": "education", "ror": "https://ror.org/003109y17", "openalex_id": "I172446870", "is_international": true}
+{"id": "inst:I172675005", "name": "Nanyang Technological University", "country": "SG", "type": "education", "ror": "https://ror.org/02e7b5302", "openalex_id": "I172675005", "is_international": true}
+{"id": "inst:I173212132", "name": "Vilnius University", "country": "LT", "type": "education", "ror": "https://ror.org/03nadee84", "openalex_id": "I173212132", "is_international": true}
+{"id": "inst:I173911158", "name": "Iowa State University", "country": "US", "type": "education", "ror": "https://ror.org/04rswrd78", "openalex_id": "I173911158", "is_international": true}
+{"id": "inst:I174306211", "name": "Technion – Israel Institute of Technology", "country": "IL", "type": "education", "ror": "https://ror.org/03qryx823", "openalex_id": "I174306211", "is_international": true}
+{"id": "inst:I176453806", "name": "University of Potsdam", "country": "DE", "type": "education", "ror": "https://ror.org/03bnmw459", "openalex_id": "I176453806", "is_international": true}
+{"id": "inst:I177477856", "name": "Politecnico di Torino", "country": "IT", "type": "education", "ror": "https://ror.org/00bgk9508", "openalex_id": "I177477856", "is_international": true}
+{"id": "inst:I177969490", "name": "University of Southern Denmark", "country": "DK", "type": "education", "ror": "https://ror.org/03yrrjy16", "openalex_id": "I177969490", "is_international": true}
+{"id": "inst:I17974374", "name": "Universidade de São Paulo", "country": "BR", "type": "education", "ror": "https://ror.org/036rp1748", "openalex_id": "I17974374", "is_international": true}
+{"id": "inst:I180437899", "name": "University of Bremen", "country": "DE", "type": "education", "ror": "https://ror.org/04ers2y35", "openalex_id": "I180437899", "is_international": true}
+{"id": "inst:I180923762", "name": "University of Cologne", "country": "DE", "type": "education", "ror": "https://ror.org/00rcxh774", "openalex_id": "I180923762", "is_international": true}
+{"id": "inst:I181233156", "name": "University of Oregon", "country": "US", "type": "education", "ror": "https://ror.org/0293rh119", "openalex_id": "I181233156", "is_international": true}
+{"id": "inst:I181369854", "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg", "country": "DE", "type": "education", "ror": "https://ror.org/00f7hpc57", "openalex_id": "I181369854", "is_international": true}
+{"id": "inst:I181391015", "name": "Universidade Estadual de Campinas (UNICAMP)", "country": "BR", "type": "education", "ror": "https://ror.org/04wffgt70", "openalex_id": "I181391015", "is_international": true}
+{"id": "inst:I181647926", "name": "University of Strathclyde", "country": "GB", "type": "education", "ror": "https://ror.org/00n3w3b69", "openalex_id": "I181647926", "is_international": true}
+{"id": "inst:I182083151", "name": "Universidad Rey Juan Carlos", "country": "ES", "type": "education", "ror": "https://ror.org/01v5cv687", "openalex_id": "I182083151", "is_international": true}
+{"id": "inst:I182534213", "name": "Universidade do Porto", "country": "PT", "type": "education", "ror": "https://ror.org/043pwc612", "openalex_id": "I182534213", "is_international": true}
+{"id": "inst:I183067930", "name": "Shanghai Jiao Tong University", "country": "CN", "type": "education", "ror": "https://ror.org/0220qvk04", "openalex_id": "I183067930", "is_international": true}
+{"id": "inst:I183935753", "name": "King's College London", "country": "GB", "type": "education", "ror": "https://ror.org/0220mzb33", "openalex_id": "I183935753", "is_international": true}
+{"id": "inst:I184558857", "name": "Royal Holloway University of London", "country": "GB", "type": "education", "ror": "https://ror.org/04g2vpn86", "openalex_id": "I184558857", "is_international": true}
+{"id": "inst:I184942183", "name": "University of Oslo", "country": "NO", "type": "education", "ror": "https://ror.org/01xtthb56", "openalex_id": "I184942183", "is_international": true}
+{"id": "inst:I1850255", "name": "University of Basel", "country": "CH", "type": "education", "ror": "https://ror.org/02s6k3f65", "openalex_id": "I1850255", "is_international": false}
+{"id": "inst:I185261750", "name": "University of Toronto", "country": "CA", "type": "education", "ror": "https://ror.org/03dbr7087", "openalex_id": "I185261750", "is_international": true}
+{"id": "inst:I186143895", "name": "Lehigh University", "country": "US", "type": "education", "ror": "https://ror.org/012afjb06", "openalex_id": "I186143895", "is_international": true}
+{"id": "inst:I186903577", "name": "University of Luxembourg", "country": "LU", "type": "education", "ror": "https://ror.org/036x5ad56", "openalex_id": "I186903577", "is_international": true}
+{"id": "inst:I187400657", "name": "South China Normal University", "country": "CN", "type": "education", "ror": "https://ror.org/01kq0pv72", "openalex_id": "I187400657", "is_international": true}
+{"id": "inst:I188538660", "name": "University of Colorado Boulder", "country": "US", "type": "education", "ror": "https://ror.org/02ttsq026", "openalex_id": "I188538660", "is_international": true}
+{"id": "inst:I189158943", "name": "University of Milan", "country": "IT", "type": "education", "ror": "https://ror.org/00wjc7c48", "openalex_id": "I189158943", "is_international": true}
+{"id": "inst:I190082696", "name": "Durham University", "country": "GB", "type": "education", "ror": "https://ror.org/01v29qb04", "openalex_id": "I190082696", "is_international": true}
+{"id": "inst:I190249584", "name": "Universität Innsbruck", "country": "AT", "type": "education", "ror": "https://ror.org/054pv6659", "openalex_id": "I190249584", "is_international": true}
+{"id": "inst:I1902872", "name": "EURECOM", "country": "FR", "type": "education", "ror": "https://ror.org/00sse7z02", "openalex_id": "I1902872", "is_international": true}
+{"id": "inst:I190752583", "name": "ParisTech", "country": "FR", "type": "education", "ror": "https://ror.org/05c2qg481", "openalex_id": "I190752583", "is_international": true}
+{"id": "inst:I192455969", "name": "York University", "country": "CA", "type": "education", "ror": "https://ror.org/05fq50484", "openalex_id": "I192455969", "is_international": true}
+{"id": "inst:I193223587", "name": "University of Trento", "country": "IT", "type": "education", "ror": "https://ror.org/05trd4x28", "openalex_id": "I193223587", "is_international": true}
+{"id": "inst:I194019607", "name": "University of Ioannina", "country": "GR", "type": "education", "ror": "https://ror.org/01qg3j183", "openalex_id": "I194019607", "is_international": true}
+{"id": "inst:I19514445", "name": "Victor Chang Cardiac Research Institute", "country": "AU", "type": "nonprofit", "ror": "https://ror.org/03trvqr13", "openalex_id": "I19514445", "is_international": true}
+{"id": "inst:I195893171", "name": "Zuse Institute Berlin", "country": "DE", "type": "facility", "ror": "https://ror.org/02eva5865", "openalex_id": "I195893171", "is_international": true}
+{"id": "inst:I19630809", "name": "Mario Negri Institute for Pharmacological Research", "country": "IT", "type": "nonprofit", "ror": "https://ror.org/05aspc753", "openalex_id": "I19630809", "is_international": true}
+{"id": "inst:I19700959", "name": "Florida International University", "country": "US", "type": "education", "ror": "https://ror.org/02gz6gg07", "openalex_id": "I19700959", "is_international": true}
+{"id": "inst:I197323543", "name": "Johannes Gutenberg University Mainz", "country": "DE", "type": "education", "ror": "https://ror.org/023b0x485", "openalex_id": "I197323543", "is_international": true}
+{"id": "inst:I197809005", "name": "University of Campania \"Luigi Vanvitelli\"", "country": "IT", "type": "education", "ror": "https://ror.org/02kqnpp86", "openalex_id": "I197809005", "is_international": true}
+{"id": "inst:I19820366", "name": "Chinese Academy of Sciences", "country": "CN", "type": "government", "ror": "https://ror.org/034t30j35", "openalex_id": "I19820366", "is_international": true}
+{"id": "inst:I19880235", "name": "Lomonosov Moscow State University", "country": "RU", "type": "education", "ror": "https://ror.org/010pmpe69", "openalex_id": "I19880235", "is_international": true}
+{"id": "inst:I19894307", "name": "Université de Montpellier", "country": "FR", "type": "education", "ror": "https://ror.org/051escj72", "openalex_id": "I19894307", "is_international": true}
+{"id": "inst:I199525922", "name": "National Institutes of Natural Sciences", "country": "JP", "type": "facility", "ror": "https://ror.org/055n47h92", "openalex_id": "I199525922", "is_international": true}
+{"id": "inst:I200284239", "name": "Universidade de Santiago de Compostela", "country": "ES", "type": "education", "ror": "https://ror.org/030eybx10", "openalex_id": "I200284239", "is_international": true}
+{"id": "inst:I200332995", "name": "TU Dortmund University", "country": "DE", "type": "education", "ror": "https://ror.org/01k97gp34", "openalex_id": "I200332995", "is_international": true}
+{"id": "inst:I200475212", "name": "The Graduate University for Advanced Studies, SOKENDAI", "country": "JP", "type": "education", "ror": "https://ror.org/0516ah480", "openalex_id": "I200475212", "is_international": true}
+{"id": "inst:I200777214", "name": "National and Kapodistrian University of Athens", "country": "GR", "type": "education", "ror": "https://ror.org/04gnjpq42", "openalex_id": "I200777214", "is_international": true}
+{"id": "inst:I20089843", "name": "Princeton University", "country": "US", "type": "education", "ror": "https://ror.org/00hx57361", "openalex_id": "I20089843", "is_international": true}
+{"id": "inst:I20121455", "name": "Bielefeld University", "country": "DE", "type": "education", "ror": "https://ror.org/02hpadn98", "openalex_id": "I20121455", "is_international": true}
+{"id": "inst:I201448701", "name": "University of Washington", "country": "US", "type": "education", "ror": "https://ror.org/00cvxb145", "openalex_id": "I201448701", "is_international": true}
+{"id": "inst:I202276237", "name": "Medical University of Graz", "country": "AT", "type": "education", "ror": "https://ror.org/02n0bts35", "openalex_id": "I202276237", "is_international": true}
+{"id": "inst:I20231570", "name": "Peking University", "country": "CN", "type": "education", "ror": "https://ror.org/02v51f717", "openalex_id": "I20231570", "is_international": true}
+{"id": "inst:I202697423", "name": "University of Zurich", "country": "CH", "type": "education", "ror": "https://ror.org/02crff812", "openalex_id": "I202697423", "is_international": false}
+{"id": "inst:I203238179", "name": "Rhodes University", "country": "ZA", "type": "education", "ror": "https://ror.org/016sewp10", "openalex_id": "I203238179", "is_international": true}
+{"id": "inst:I203339264", "name": "Université de Lyon", "country": "FR", "type": "education", "ror": "https://ror.org/01rk35k63", "openalex_id": "I203339264", "is_international": true}
+{"id": "inst:I204250578", "name": "University of California, Irvine", "country": "US", "type": "education", "ror": "https://ror.org/04gyf1771", "openalex_id": "I204250578", "is_international": true}
+{"id": "inst:I204337017", "name": "Aarhus University", "country": "DK", "type": "education", "ror": "https://ror.org/01aj84f44", "openalex_id": "I204337017", "is_international": true}
+{"id": "inst:I204730241", "name": "Université Paris Cité", "country": "FR", "type": "education", "ror": "https://ror.org/05f82e368", "openalex_id": "I204730241", "is_international": true}
+{"id": "inst:I204778367", "name": "Norwegian University of Science and Technology", "country": "NO", "type": "education", "ror": "https://ror.org/05xg72x27", "openalex_id": "I204778367", "is_international": true}
+{"id": "inst:I205783295", "name": "Cornell University", "country": "US", "type": "education", "ror": "https://ror.org/05bnh6r87", "openalex_id": "I205783295", "is_international": true}
+{"id": "inst:I206895457", "name": "University of Siegen", "country": "DE", "type": "education", "ror": "https://ror.org/02azyry73", "openalex_id": "I206895457", "is_international": true}
+{"id": "inst:I206945453", "name": "Paderborn University", "country": "DE", "type": "education", "ror": "https://ror.org/058kzsd48", "openalex_id": "I206945453", "is_international": true}
+{"id": "inst:I212119943", "name": "University of Victoria", "country": "CA", "type": "education", "ror": "https://ror.org/04s5mat29", "openalex_id": "I212119943", "is_international": true}
+{"id": "inst:I21250087", "name": "Charles University", "country": "CZ", "type": "education", "ror": "https://ror.org/024d6js02", "openalex_id": "I21250087", "is_international": true}
+{"id": "inst:I21370196", "name": "Aristotle University of Thessaloniki", "country": "GR", "type": "education", "ror": "https://ror.org/02j61yw88", "openalex_id": "I21370196", "is_international": true}
+{"id": "inst:I21491767", "name": "Aix-Marseille Université", "country": "FR", "type": "education", "ror": "https://ror.org/035xkbk20", "openalex_id": "I21491767", "is_international": true}
+{"id": "inst:I219193219", "name": "Purdue University West Lafayette", "country": "US", "type": "education", "ror": "https://ror.org/02dqehb95", "openalex_id": "I219193219", "is_international": true}
+{"id": "inst:I223822909", "name": "Heidelberg University", "country": "DE", "type": "education", "ror": "https://ror.org/038t36y30", "openalex_id": "I223822909", "is_international": true}
+{"id": "inst:I2250955327", "name": "Huawei Technologies (China)", "country": "CN", "type": "company", "ror": "https://ror.org/00cmhce21", "openalex_id": "I2250955327", "is_international": true}
+{"id": "inst:I2277624104", "name": "Fondazione Bruno Kessler", "country": "IT", "type": "facility", "ror": "https://ror.org/01j33xk10", "openalex_id": "I2277624104", "is_international": true}
+{"id": "inst:I2279609970", "name": "Université de Lille", "country": "FR", "type": "education", "ror": "https://ror.org/02kzqn938", "openalex_id": "I2279609970", "is_international": true}
+{"id": "inst:I23923803", "name": "University of Exeter", "country": "GB", "type": "education", "ror": "https://ror.org/03yghzc09", "openalex_id": "I23923803", "is_international": true}
+{"id": "inst:I241749", "name": "University of Cambridge", "country": "GB", "type": "education", "ror": "https://ror.org/013meh722", "openalex_id": "I241749", "is_international": true}
+{"id": "inst:I24603500", "name": "University of Massachusetts Amherst", "country": "US", "type": "education", "ror": "https://ror.org/0072zz521", "openalex_id": "I24603500", "is_international": true}
+{"id": "inst:I25112270", "name": "Universidade Federal de Pernambuco", "country": "BR", "type": "education", "ror": "https://ror.org/047908t24", "openalex_id": "I25112270", "is_international": true}
+{"id": "inst:I25217355", "name": "University of Pavia", "country": "IT", "type": "education", "ror": "https://ror.org/00s6t1f81", "openalex_id": "I25217355", "is_international": true}
+{"id": "inst:I255234318", "name": "Universidad de Zaragoza", "country": "ES", "type": "education", "ror": "https://ror.org/012a91z28", "openalex_id": "I255234318", "is_international": true}
+{"id": "inst:I25974101", "name": "University of Würzburg", "country": "DE", "type": "education", "ror": "https://ror.org/00fbnyb24", "openalex_id": "I25974101", "is_international": true}
+{"id": "inst:I2610724", "name": "Chemnitz University of Technology", "country": "DE", "type": "education", "ror": "https://ror.org/00a208s56", "openalex_id": "I2610724", "is_international": true}
+{"id": "inst:I2738703131", "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives", "country": "FR", "type": "government", "ror": "https://ror.org/00jjx8s55", "openalex_id": "I2738703131", "is_international": true}
+{"id": "inst:I2746051580", "name": "Université Paris Sciences et Lettres", "country": "FR", "type": "education", "ror": "https://ror.org/013cjyk83", "openalex_id": "I2746051580", "is_international": true}
+{"id": "inst:I27577105", "name": "University College Cork", "country": "IE", "type": "education", "ror": "https://ror.org/03265fv13", "openalex_id": "I27577105", "is_international": true}
+{"id": "inst:I277688954", "name": "Université Paris-Saclay", "country": "FR", "type": "education", "ror": "https://ror.org/03xjwb503", "openalex_id": "I277688954", "is_international": true}
+{"id": "inst:I27804330", "name": "Brown University", "country": "US", "type": "education", "ror": "https://ror.org/05gq02987", "openalex_id": "I27804330", "is_international": true}
+{"id": "inst:I2799337515", "name": "Toronto Western Hospital", "country": "CA", "type": "healthcare", "ror": "https://ror.org/03qv8yq19", "openalex_id": "I2799337515", "is_international": true}
+{"id": "inst:I2799391451", "name": "University Hospital Bonn", "country": "DE", "type": "healthcare", "ror": "https://ror.org/01xnwqx93", "openalex_id": "I2799391451", "is_international": true}
+{"id": "inst:I2799502024", "name": "Royal Observatory of Belgium", "country": "BE", "type": "facility", "ror": "https://ror.org/00hjks330", "openalex_id": "I2799502024", "is_international": true}
+{"id": "inst:I2799713863", "name": "Leibniz Institute for Astrophysics Potsdam", "country": "DE", "type": "facility", "ror": "https://ror.org/03mrbr458", "openalex_id": "I2799713863", "is_international": true}
+{"id": "inst:I2799829267", "name": "Simula Research Laboratory", "country": "NO", "type": "facility", "ror": "https://ror.org/00vn06n10", "openalex_id": "I2799829267", "is_international": true}
+{"id": "inst:I2799905109", "name": "Kharkiv Institute of Physics and Technology", "country": "UA", "type": "facility", "ror": "https://ror.org/00183pc12", "openalex_id": "I2799905109", "is_international": true}
+{"id": "inst:I2800004676", "name": "Observatoire de Paris", "country": "FR", "type": "facility", "ror": "https://ror.org/029nkcm90", "openalex_id": "I2800004676", "is_international": true}
+{"id": "inst:I2800191616", "name": "Maastricht University Medical Centre", "country": "NL", "type": "healthcare", "ror": "https://ror.org/02d9ce178", "openalex_id": "I2800191616", "is_international": true}
+{"id": "inst:I2800512976", "name": "Czech Academy of Sciences, Astronomical Institute", "country": "CZ", "type": "facility", "ror": "https://ror.org/03tp8z347", "openalex_id": "I2800512976", "is_international": true}
+{"id": "inst:I2800676788", "name": "Korea Astronomy and Space Science Institute", "country": "KR", "type": "facility", "ror": "https://ror.org/04g2pxh42", "openalex_id": "I2800676788", "is_international": true}
+{"id": "inst:I2800865746", "name": "Japan Aerospace Exploration Agency", "country": "JP", "type": "facility", "ror": "https://ror.org/059yhyy33", "openalex_id": "I2800865746", "is_international": true}
+{"id": "inst:I2801049591", "name": "Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul", "country": "BR", "type": "education", "ror": "https://ror.org/008p1v134", "openalex_id": "I2801049591", "is_international": true}
+{"id": "inst:I2801081054", "name": "The Francis Crick Institute", "country": "GB", "type": "facility", "ror": "https://ror.org/04tnbqb63", "openalex_id": "I2801081054", "is_international": true}
+{"id": "inst:I2801112126", "name": "University Hospital of Bern", "country": "CH", "type": "healthcare", "ror": "https://ror.org/01q9sj412", "openalex_id": "I2801112126", "is_international": false}
+{"id": "inst:I2801333002", "name": "Purdue University System", "country": "US", "type": "education", "ror": "https://ror.org/05p8z3f47", "openalex_id": "I2801333002", "is_international": true}
+{"id": "inst:I2801360556", "name": "CEA Paris-Saclay - Etablissement de Saclay", "country": "FR", "type": "facility", "ror": "https://ror.org/01fv25t22", "openalex_id": "I2801360556", "is_international": true}
+{"id": "inst:I2802015276", "name": "Daresbury Laboratory", "country": "GB", "type": "facility", "ror": "https://ror.org/0089bg420", "openalex_id": "I2802015276", "is_international": true}
+{"id": "inst:I2802148964", "name": "Istituto Nazionale di Alta Matematica Francesco Severi", "country": "IT", "type": "nonprofit", "ror": "https://ror.org/01vx64p53", "openalex_id": "I2802148964", "is_international": true}
+{"id": "inst:I2802229882", "name": "Centre Hospitalier Universitaire Vaudois", "country": "CH", "type": "healthcare", "ror": "https://ror.org/05a353079", "openalex_id": "I2802229882", "is_international": false}
+{"id": "inst:I2802229908", "name": "Paul Scherrer Institute", "country": "CH", "type": "facility", "ror": "https://ror.org/03eh3y714", "openalex_id": "I2802229908", "is_international": false}
+{"id": "inst:I2802236040", "name": "University of Colorado System", "country": "US", "type": "education", "ror": "https://ror.org/00jc20583", "openalex_id": "I2802236040", "is_international": true}
+{"id": "inst:I2802499160", "name": "IMDEA Networks", "country": "ES", "type": "facility", "ror": "https://ror.org/04mm9fg30", "openalex_id": "I2802499160", "is_international": true}
+{"id": "inst:I2802659125", "name": "Institut für Sonnenphysik", "country": "DE", "type": "facility", "ror": "https://ror.org/006g31f33", "openalex_id": "I2802659125", "is_international": true}
+{"id": "inst:I2802782265", "name": "Fondazione \"Ugo Bordoni\"", "country": "IT", "type": "facility", "ror": "https://ror.org/01kc65v41", "openalex_id": "I2802782265", "is_international": true}
+{"id": "inst:I2803209242", "name": "University of California System", "country": "US", "type": "education", "ror": "https://ror.org/00pjdza24", "openalex_id": "I2803209242", "is_international": true}
+{"id": "inst:I2809107791", "name": "Spanish National Centre for Cardiovascular Research", "country": "ES", "type": "facility", "ror": "https://ror.org/02qs1a797", "openalex_id": "I2809107791", "is_international": true}
+{"id": "inst:I28407311", "name": "University of Manchester", "country": "GB", "type": "education", "ror": "https://ror.org/027m9bs27", "openalex_id": "I28407311", "is_international": true}
+{"id": "inst:I2898391981", "name": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)", "country": "DE", "type": "facility", "ror": "https://ror.org/04bwf3e34", "openalex_id": "I2898391981", "is_international": true}
+{"id": "inst:I29078338", "name": "Istituto Nazionale di Geofisica e Vulcanologia", "country": "IT", "type": "facility", "ror": "https://ror.org/00qps9a02", "openalex_id": "I29078338", "is_international": true}
+{"id": "inst:I2972652528", "name": "FHNW University of Applied Sciences and Arts Northwestern Switzerland", "country": "CH", "type": "education", "ror": "https://ror.org/04mq2g308", "openalex_id": "I2972652528", "is_international": false}
+{"id": "inst:I29770179", "name": "Budapest University of Technology and Economics", "country": "HU", "type": "education", "ror": "https://ror.org/02w42ss30", "openalex_id": "I29770179", "is_international": true}
+{"id": "inst:I3006985408", "name": "Jožef Stefan Institute", "country": "SI", "type": "facility", "ror": "https://ror.org/05060sz93", "openalex_id": "I3006985408", "is_international": true}
+{"id": "inst:I3018323443", "name": "Centre Hospitalier Universitaire de Bordeaux", "country": "FR", "type": "healthcare", "ror": "https://ror.org/01hq89f96", "openalex_id": "I3018323443", "is_international": true}
+{"id": "inst:I31512782", "name": "Technische Universität Darmstadt", "country": "DE", "type": "education", "ror": "https://ror.org/05n911h24", "openalex_id": "I31512782", "is_international": true}
+{"id": "inst:I32021983", "name": "Christian-Albrechts-Universität zu Kiel", "country": "DE", "type": "education", "ror": "https://ror.org/04v76ef78", "openalex_id": "I32021983", "is_international": true}
+{"id": "inst:I32597200", "name": "Ghent University", "country": "BE", "type": "education", "ror": "https://ror.org/00cv9y106", "openalex_id": "I32597200", "is_international": true}
+{"id": "inst:I32923980", "name": "Xilinx (United States)", "country": "US", "type": "company", "ror": "https://ror.org/01rb7bk56", "openalex_id": "I32923980", "is_international": true}
+{"id": "inst:I32971472", "name": "Yale University", "country": "US", "type": "education", "ror": "https://ror.org/03v76x132", "openalex_id": "I32971472", "is_international": true}
+{"id": "inst:I33849332", "name": "University of Malaya", "country": "MY", "type": "education", "ror": "https://ror.org/00rzspn62", "openalex_id": "I33849332", "is_international": true}
+{"id": "inst:I34352273", "name": "Maastricht University", "country": "NL", "type": "education", "ror": "https://ror.org/02jz4aj89", "openalex_id": "I34352273", "is_international": true}
+{"id": "inst:I35440088", "name": "ETH Zurich", "country": "CH", "type": "education", "ror": "https://ror.org/05a28rw58", "openalex_id": "I35440088", "is_international": false}
+{"id": "inst:I35928602", "name": "Kyung Hee University", "country": "KR", "type": "education", "ror": "https://ror.org/01zqcg218", "openalex_id": "I35928602", "is_international": true}
+{"id": "inst:I36234482", "name": "University of Bristol", "country": "GB", "type": "education", "ror": "https://ror.org/0524sp257", "openalex_id": "I36234482", "is_international": true}
+{"id": "inst:I36258959", "name": "University of California San Diego", "country": "US", "type": "education", "ror": "https://ror.org/0168r3w48", "openalex_id": "I36258959", "is_international": true}
+{"id": "inst:I36522303", "name": "Universität Greifswald", "country": "DE", "type": "education", "ror": "https://ror.org/00r1edq15", "openalex_id": "I36522303", "is_international": true}
+{"id": "inst:I39343248", "name": "Humboldt-Universität zu Berlin", "country": "DE", "type": "education", "ror": "https://ror.org/01hcx6992", "openalex_id": "I39343248", "is_international": true}
+{"id": "inst:I39555362", "name": "University of Warwick", "country": "GB", "type": "education", "ror": "https://ror.org/01a77tt86", "openalex_id": "I39555362", "is_international": true}
+{"id": "inst:I39804081", "name": "Sorbonne Université", "country": "FR", "type": "education", "ror": "https://ror.org/02en5vm52", "openalex_id": "I39804081", "is_international": true}
+{"id": "inst:I40120149", "name": "University of Oxford", "country": "GB", "type": "education", "ror": "https://ror.org/052gg0110", "openalex_id": "I40120149", "is_international": true}
+{"id": "inst:I40347166", "name": "University of Chicago", "country": "US", "type": "education", "ror": "https://ror.org/024mw5h28", "openalex_id": "I40347166", "is_international": true}
+{"id": "inst:I4068193", "name": "University of Belgrade", "country": "RS", "type": "education", "ror": "https://ror.org/02qsmb048", "openalex_id": "I4068193", "is_international": true}
+{"id": "inst:I4092182", "name": "Graz University of Technology", "country": "AT", "type": "education", "ror": "https://ror.org/00d7xrm67", "openalex_id": "I4092182", "is_international": true}
+{"id": "inst:I41455075", "name": "Universidade Federal de Campina Grande", "country": "BR", "type": "education", "ror": "https://ror.org/00eftnx64", "openalex_id": "I41455075", "is_international": true}
+{"id": "inst:I42014448", "name": "Sardar Vallabhbhai National Institute of Technology Surat", "country": "IN", "type": "education", "ror": "https://ror.org/02y394t43", "openalex_id": "I42014448", "is_international": true}
+{"id": "inst:I4210085861", "name": "Laboratoire d'Intégration des Systèmes et des Technologies", "country": "FR", "type": "government", "ror": "https://ror.org/000dbcc61", "openalex_id": "I4210085861", "is_international": true}
+{"id": "inst:I4210086115", "name": "Electrophysiology and Heart Modeling Institute", "country": "FR", "type": "facility", "ror": "https://ror.org/00jsv7j98", "openalex_id": "I4210086115", "is_international": true}
+{"id": "inst:I4210086977", "name": "Astrophysique, Instrumentation et Modélisation", "country": "FR", "type": "facility", "ror": "https://ror.org/0015h8611", "openalex_id": "I4210086977", "is_international": true}
+{"id": "inst:I4210087773", "name": "Luigi Sacco Hospital", "country": "IT", "type": "healthcare", "ror": "https://ror.org/0025g8755", "openalex_id": "I4210087773", "is_international": true}
+{"id": "inst:I4210087849", "name": "University of Rwanda", "country": "RW", "type": "education", "ror": "https://ror.org/00286hs46", "openalex_id": "I4210087849", "is_international": true}
+{"id": "inst:I4210087915", "name": "Massachusetts General Hospital", "country": "US", "type": "healthcare", "ror": "https://ror.org/002pd6e78", "openalex_id": "I4210087915", "is_international": true}
+{"id": "inst:I4210088762", "name": "National Solar Observatory", "country": "US", "type": "facility", "ror": "https://ror.org/00b9pg524", "openalex_id": "I4210088762", "is_international": true}
+{"id": "inst:I4210089474", "name": "Centro Cardiologico Monzino", "country": "IT", "type": "healthcare", "ror": "https://ror.org/006pq9r08", "openalex_id": "I4210089474", "is_international": true}
+{"id": "inst:I4210090411", "name": "Google DeepMind (United Kingdom)", "country": "GB", "type": "company", "ror": "https://ror.org/00971b260", "openalex_id": "I4210090411", "is_international": true}
+{"id": "inst:I4210091780", "name": "Institut National de la Transfusion Sanguine", "country": "FR", "type": "facility", "ror": "https://ror.org/00fh58138", "openalex_id": "I4210091780", "is_international": true}
+{"id": "inst:I4210091942", "name": "Institut Langevin", "country": "FR", "type": "facility", "ror": "https://ror.org/00kr24y60", "openalex_id": "I4210091942", "is_international": true}
+{"id": "inst:I4210092021", "name": "Weierstrass Institute for Applied Analysis and Stochastics", "country": "DE", "type": "facility", "ror": "https://ror.org/00h1x4t21", "openalex_id": "I4210092021", "is_international": true}
+{"id": "inst:I4210092978", "name": "Laboratory of Excellence GR-Ex", "country": "FR", "type": "facility", "ror": "https://ror.org/00ezvft90", "openalex_id": "I4210092978", "is_international": true}
+{"id": "inst:I4210094059", "name": "Kavli Institute for Particle Astrophysics and Cosmology", "country": "US", "type": "facility", "ror": "https://ror.org/00pwqz914", "openalex_id": "I4210094059", "is_international": true}
+{"id": "inst:I4210094062", "name": "University Medical Center of the Johannes Gutenberg University Mainz", "country": "DE", "type": "healthcare", "ror": "https://ror.org/00q1fsf04", "openalex_id": "I4210094062", "is_international": true}
+{"id": "inst:I4210097099", "name": "Institut des Sciences de la Terre de Paris", "country": "FR", "type": "facility", "ror": "https://ror.org/00xagyq07", "openalex_id": "I4210097099", "is_international": true}
+{"id": "inst:I4210097150", "name": "National Centre for Nuclear Research", "country": "PL", "type": "government", "ror": "https://ror.org/00nzsxq20", "openalex_id": "I4210097150", "is_international": true}
+{"id": "inst:I4210101743", "name": "Laboratoire d'Informatique, de Robotique et de Microélectronique de Montpellier", "country": "FR", "type": "facility", "ror": "https://ror.org/013yean28", "openalex_id": "I4210101743", "is_international": true}
+{"id": "inst:I4210103272", "name": "Institut d'Astrophysique Spatiale", "country": "FR", "type": "facility", "ror": "https://ror.org/014p8mr66", "openalex_id": "I4210103272", "is_international": true}
+{"id": "inst:I4210103661", "name": "Max Planck Institute for Astrophysics", "country": "DE", "type": "facility", "ror": "https://ror.org/017qcv467", "openalex_id": "I4210103661", "is_international": true}
+{"id": "inst:I4210103826", "name": "St. Petersburg Institute for Informatics and Automation", "country": "RU", "type": "facility", "ror": "https://ror.org/01ccb9w37", "openalex_id": "I4210103826", "is_international": true}
+{"id": "inst:I4210104335", "name": "Institute for Basic Science", "country": "KR", "type": "facility", "ror": "https://ror.org/00y0zf565", "openalex_id": "I4210104335", "is_international": true}
+{"id": "inst:I4210106263", "name": "Emteq (United Kingdom)", "country": "GB", "type": "company", "ror": "https://ror.org/01gybxp05", "openalex_id": "I4210106263", "is_international": true}
+{"id": "inst:I4210106918", "name": "Institute of Nuclear Physics, Polish Academy of Sciences", "country": "PL", "type": "facility", "ror": "https://ror.org/01n78t774", "openalex_id": "I4210106918", "is_international": true}
+{"id": "inst:I4210107060", "name": "DELL (Ireland)", "country": "IE", "type": "company", "ror": "https://ror.org/012x04f41", "openalex_id": "I4210107060", "is_international": true}
+{"id": "inst:I4210107353", "name": "NEC (United States)", "country": "US", "type": "company", "ror": "https://ror.org/01v791m31", "openalex_id": "I4210107353", "is_international": true}
+{"id": "inst:I4210109712", "name": "Max Planck Institute for Informatics", "country": "DE", "type": "facility", "ror": "https://ror.org/01w19ak89", "openalex_id": "I4210109712", "is_international": true}
+{"id": "inst:I4210110037", "name": "Laboratoire de Mécanique, Modélisation & Procédés Propres", "country": "FR", "type": "facility", "ror": "https://ror.org/01vrxpt40", "openalex_id": "I4210110037", "is_international": true}
+{"id": "inst:I4210110652", "name": "RIKEN", "country": "JP", "type": "facility", "ror": "https://ror.org/01sjwvz98", "openalex_id": "I4210110652", "is_international": true}
+{"id": "inst:I4210111736", "name": "Czech Academy of Sciences, Institute of Plasma Physics", "country": "CZ", "type": "facility", "ror": "https://ror.org/01h494015", "openalex_id": "I4210111736", "is_international": true}
+{"id": "inst:I4210112894", "name": "Ernst & Young (United States)", "country": "US", "type": "company", "ror": "https://ror.org/02c00bp33", "openalex_id": "I4210112894", "is_international": true}
+{"id": "inst:I4210113215", "name": "IRCCS Ospedale Galeazzi - Sant'Ambrogio", "country": "IT", "type": "healthcare", "ror": "https://ror.org/01vyrje42", "openalex_id": "I4210113215", "is_international": true}
+{"id": "inst:I4210113375", "name": "International Laser Center", "country": "SK", "type": "facility", "ror": "https://ror.org/030n38z97", "openalex_id": "I4210113375", "is_international": true}
+{"id": "inst:I4210113529", "name": "Jožef Stefan International Postgraduate School", "country": "SI", "type": "education", "ror": "https://ror.org/01hdkb925", "openalex_id": "I4210113529", "is_international": true}
+{"id": "inst:I4210114179", "name": "Sonova (Switzerland)", "country": "CH", "type": "company", "ror": "https://ror.org/027rr8795", "openalex_id": "I4210114179", "is_international": false}
+{"id": "inst:I4210114355", "name": "Carnegie Robotics (United States)", "country": "US", "type": "company", "ror": "https://ror.org/01ztv7k18", "openalex_id": "I4210114355", "is_international": true}
+{"id": "inst:I4210114444", "name": "Meta (United States)", "country": "US", "type": "company", "ror": "https://ror.org/01zbnvs85", "openalex_id": "I4210114444", "is_international": true}
+{"id": "inst:I4210114974", "name": "IMEC", "country": "BE", "type": "nonprofit", "ror": "https://ror.org/02kcbn207", "openalex_id": "I4210114974", "is_international": true}
+{"id": "inst:I4210116419", "name": "Max Planck Institute for Solar System Research", "country": "DE", "type": "facility", "ror": "https://ror.org/02j6gm739", "openalex_id": "I4210116419", "is_international": true}
+{"id": "inst:I4210116480", "name": "Flanders Make (Belgium)", "country": "BE", "type": "company", "ror": "https://ror.org/02ndjfz59", "openalex_id": "I4210116480", "is_international": true}
+{"id": "inst:I4210116940", "name": "Don Carlo Gnocchi Foundation", "country": "IT", "type": "nonprofit", "ror": "https://ror.org/02e3ssq97", "openalex_id": "I4210116940", "is_international": true}
+{"id": "inst:I4210117258", "name": "BioTechMed-Graz", "country": "AT", "type": "facility", "ror": "https://ror.org/02jfbm483", "openalex_id": "I4210117258", "is_international": true}
+{"id": "inst:I4210120578", "name": "Laboratoire d’études spatiales et d’instrumentation en astrophysique", "country": "FR", "type": "facility", "ror": "https://ror.org/02eptjh02", "openalex_id": "I4210120578", "is_international": true}
+{"id": "inst:I4210122452", "name": "International Center for Relativistic Astrophysics", "country": "IT", "type": "facility", "ror": "https://ror.org/02jktn113", "openalex_id": "I4210122452", "is_international": true}
+{"id": "inst:I4210123126", "name": "Silicon Austria Labs (Austria)", "country": "AT", "type": "company", "ror": "https://ror.org/03b1qgn79", "openalex_id": "I4210123126", "is_international": true}
+{"id": "inst:I4210123892", "name": "Physikalisch-Meteorologisches Observatorium Davos", "country": "CH", "type": "facility", "ror": "https://ror.org/02gtrqv93", "openalex_id": "I4210123892", "is_international": false}
+{"id": "inst:I4210126328", "name": "IBM Research - Zurich", "country": "CH", "type": "facility", "ror": "https://ror.org/02js37d36", "openalex_id": "I4210126328", "is_international": false}
+{"id": "inst:I4210128565", "name": "CEA Paris-Saclay", "country": "FR", "type": "government", "ror": "https://ror.org/03n15ch10", "openalex_id": "I4210128565", "is_international": true}
+{"id": "inst:I4210128689", "name": "Laboratoire de Mécanique et d’Acoustique", "country": "FR", "type": "facility", "ror": "https://ror.org/03787ar02", "openalex_id": "I4210128689", "is_international": true}
+{"id": "inst:I4210130874", "name": "Hospital Del Mar", "country": "ES", "type": "healthcare", "ror": "https://ror.org/03a8gac78", "openalex_id": "I4210130874", "is_international": true}
+{"id": "inst:I4210131140", "name": "Universidad Privada Boliviana", "country": "BO", "type": "education", "ror": "https://ror.org/03758j340", "openalex_id": "I4210131140", "is_international": true}
+{"id": "inst:I4210132444", "name": "Systems, Applications & Products in Data Processing (Germany)", "country": "DE", "type": "company", "ror": "https://ror.org/03dsc8d33", "openalex_id": "I4210132444", "is_international": true}
+{"id": "inst:I4210133214", "name": "IRCCS Ospedale San Raffaele", "country": "IT", "type": "healthcare", "ror": "https://ror.org/039zxt351", "openalex_id": "I4210133214", "is_international": true}
+{"id": "inst:I4210133814", "name": "Gilardoni Vittorio (Italy)", "country": "IT", "type": "company", "ror": "https://ror.org/047b7n641", "openalex_id": "I4210133814", "is_international": true}
+{"id": "inst:I4210134521", "name": "UniDistance Suisse", "country": "CH", "type": "education", "ror": "https://ror.org/03exthx58", "openalex_id": "I4210134521", "is_international": false}
+{"id": "inst:I4210134795", "name": "Fortiss", "country": "DE", "type": "nonprofit", "ror": "https://ror.org/042x1tp92", "openalex_id": "I4210134795", "is_international": true}
+{"id": "inst:I4210135511", "name": "AlbaNova", "country": "SE", "type": "facility", "ror": "https://ror.org/044kkfr75", "openalex_id": "I4210135511", "is_international": true}
+{"id": "inst:I4210136145", "name": "Municipal Institute for Medical Research", "country": "ES", "type": "healthcare", "ror": "https://ror.org/039evc422", "openalex_id": "I4210136145", "is_international": true}
+{"id": "inst:I4210136150", "name": "L3S Research Center", "country": "DE", "type": "facility", "ror": "https://ror.org/039t4wk02", "openalex_id": "I4210136150", "is_international": true}
+{"id": "inst:I4210138034", "name": "HW Communications (United Kingdom)", "country": "GB", "type": "company", "ror": "https://ror.org/04mmty540", "openalex_id": "I4210138034", "is_international": true}
+{"id": "inst:I4210139461", "name": "Laboratoire d'Informatique de l'École Polytechnique", "country": "FR", "type": "facility", "ror": "https://ror.org/04afed728", "openalex_id": "I4210139461", "is_international": true}
+{"id": "inst:I4210139716", "name": "Max Planck Institute for Plasma Physics", "country": "DE", "type": "facility", "ror": "https://ror.org/03taest98", "openalex_id": "I4210139716", "is_international": true}
+{"id": "inst:I4210140035", "name": "NXP (United States)", "country": "US", "type": "company", "ror": "https://ror.org/054fc6480", "openalex_id": "I4210140035", "is_international": true}
+{"id": "inst:I4210140880", "name": "Cefriel", "country": "IT", "type": "nonprofit", "ror": "https://ror.org/046bfkz44", "openalex_id": "I4210140880", "is_international": true}
+{"id": "inst:I4210140930", "name": "Thales (France)", "country": "FR", "type": "company", "ror": "https://ror.org/04emwm605", "openalex_id": "I4210140930", "is_international": true}
+{"id": "inst:I4210142337", "name": "Institute of Plasma Physics and Laser Microfusion", "country": "PL", "type": "facility", "ror": "https://ror.org/0452jaa17", "openalex_id": "I4210142337", "is_international": true}
+{"id": "inst:I4210142724", "name": "Centrale Méditerranée", "country": "FR", "type": "education", "ror": "https://ror.org/040baw385", "openalex_id": "I4210142724", "is_international": true}
+{"id": "inst:I4210143063", "name": "Maxeler Technologies (United Kingdom)", "country": "GB", "type": "company", "ror": "https://ror.org/05bm26z17", "openalex_id": "I4210143063", "is_international": true}
+{"id": "inst:I4210143116", "name": "Électricité de France (France)", "country": "FR", "type": "company", "ror": "https://ror.org/03wb8xz10", "openalex_id": "I4210143116", "is_international": true}
+{"id": "inst:I4210143797", "name": "Sony (Japan)", "country": "JP", "type": "company", "ror": "https://ror.org/04wzv3n59", "openalex_id": "I4210143797", "is_international": true}
+{"id": "inst:I4210144566", "name": "Laboratoire de l'Informatique du Parallélisme", "country": "FR", "type": "facility", "ror": "https://ror.org/04msnz457", "openalex_id": "I4210144566", "is_international": true}
+{"id": "inst:I4210145102", "name": "Institut Polytechnique de Paris", "country": "FR", "type": "education", "ror": "https://ror.org/042tfbd02", "openalex_id": "I4210145102", "is_international": true}
+{"id": "inst:I4210145385", "name": "Capital Region of Denmark", "country": "DK", "type": "government", "ror": "https://ror.org/049qz7x77", "openalex_id": "I4210145385", "is_international": true}
+{"id": "inst:I4210146414", "name": "Altran (Italy)", "country": "IT", "type": "company", "ror": "https://ror.org/04xhfgr69", "openalex_id": "I4210146414", "is_international": true}
+{"id": "inst:I4210147097", "name": "Dutch Institute for Fundamental Energy Research", "country": "NL", "type": "facility", "ror": "https://ror.org/03w5dn804", "openalex_id": "I4210147097", "is_international": true}
+{"id": "inst:I4210149612", "name": "National Cooperative for the Disposal of Radioactive Waste (Switzerland)", "country": "CH", "type": "company", "ror": "https://ror.org/04gaaqn72", "openalex_id": "I4210149612", "is_international": false}
+{"id": "inst:I4210150763", "name": "Gran Sasso Science Institute", "country": "IT", "type": "education", "ror": "https://ror.org/043qcb444", "openalex_id": "I4210150763", "is_international": true}
+{"id": "inst:I4210155236", "name": "National Research Council", "country": "IT", "type": "nonprofit", "ror": "https://ror.org/04zaypm56", "openalex_id": "I4210155236", "is_international": true}
+{"id": "inst:I4210155633", "name": "Astronomical Observatory", "country": "RS", "type": "facility", "ror": "https://ror.org/04t4pcw17", "openalex_id": "I4210155633", "is_international": true}
+{"id": "inst:I4210156109", "name": "Hospital del Mar Research Institute", "country": "ES", "type": "healthcare", "ror": "https://ror.org/042nkmz09", "openalex_id": "I4210156109", "is_international": true}
+{"id": "inst:I4210158291", "name": "Laboratoire Jacques-Louis Lions", "country": "FR", "type": "facility", "ror": "https://ror.org/04xmteb38", "openalex_id": "I4210158291", "is_international": true}
+{"id": "inst:I4210160382", "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Pisa", "country": "IT", "type": "facility", "ror": "https://ror.org/05symbg58", "openalex_id": "I4210160382", "is_international": true}
+{"id": "inst:I4210164122", "name": "NEC (Germany)", "country": "DE", "type": "company", "ror": "https://ror.org/05hxss661", "openalex_id": "I4210164122", "is_international": true}
+{"id": "inst:I4210165258", "name": "Laboratoire d'informatique de Nantes Atlantique", "country": "FR", "type": "facility", "ror": "https://ror.org/05487pd16", "openalex_id": "I4210165258", "is_international": true}
+{"id": "inst:I4210165452", "name": "Institut de Recherche en Astrophysique et Planétologie", "country": "FR", "type": "facility", "ror": "https://ror.org/05hm2ja81", "openalex_id": "I4210165452", "is_international": true}
+{"id": "inst:I4210166017", "name": "Institut de Mathématiques de Bordeaux", "country": "FR", "type": "facility", "ror": "https://ror.org/05m3r1b84", "openalex_id": "I4210166017", "is_international": true}
+{"id": "inst:I4210166615", "name": "INESC TEC", "country": "PT", "type": "nonprofit", "ror": "https://ror.org/05fa8ka61", "openalex_id": "I4210166615", "is_international": true}
+{"id": "inst:I4210167297", "name": "IBM Research - Haifa", "country": "IL", "type": "facility", "ror": "https://ror.org/05rw9t746", "openalex_id": "I4210167297", "is_international": true}
+{"id": "inst:I4387154409", "name": "Laboratoire de Physique et Chimie de l’Environnement et de l’Espace", "country": "FR", "type": "facility", "ror": "https://ror.org/049k66y27", "openalex_id": "I4387154409", "is_international": true}
+{"id": "inst:I4387156368", "name": "Centro Alti Studi per la Difesa (CASD)", "country": "IT", "type": "government", "ror": "https://ror.org/02g3h9440", "openalex_id": "I4387156368", "is_international": true}
+{"id": "inst:I4388891890", "name": "Krembil Brain Institute", "country": "CA", "type": "facility", "ror": "https://ror.org/05vagpr62", "openalex_id": "I4388891890", "is_international": true}
+{"id": "inst:I4396570546", "name": "Instituto Federal de Educação Ciência e Tecnologia do Mato Grosso do Sul", "country": "BR", "type": "education", "ror": "https://ror.org/01cfras43", "openalex_id": "I4396570546", "is_international": true}
+{"id": "inst:I4405258862", "name": "Université de Toulouse", "country": "FR", "type": "education", "ror": "https://ror.org/01ahyrz84", "openalex_id": "I4405258862", "is_international": true}
+{"id": "inst:I4405260170", "name": "Bitergia (Spain)", "country": "ES", "type": "company", "ror": "https://ror.org/03bv29q22", "openalex_id": "I4405260170", "is_international": true}
+{"id": "inst:I4405261008", "name": "CARMEN: Modélisation et calculs pour l'électrophysiologie cardiaque", "country": "FR", "type": "facility", "ror": "https://ror.org/04m5zyp18", "openalex_id": "I4405261008", "is_international": true}
+{"id": "inst:I4405265031", "name": "Novo Nordisk Foundation Center for Stem Cell Medicine", "country": "DK", "type": "education", "ror": "https://ror.org/03nqjyg83", "openalex_id": "I4405265031", "is_international": true}
+{"id": "inst:I4405267757", "name": "Istituto Cardiocentro Ticino", "country": "CH", "type": "healthcare", "ror": "https://ror.org/046pbr705", "openalex_id": "I4405267757", "is_international": false}
+{"id": "inst:I4405268458", "name": "ExtreMe Matter Institute EMMI", "country": "DE", "type": "facility", "ror": "https://ror.org/011msx734", "openalex_id": "I4405268458", "is_international": true}
+{"id": "inst:I4405268836", "name": "Earthquake Research Institute, University of Tokyo", "country": "JP", "type": "facility", "ror": "https://ror.org/027j3zg65", "openalex_id": "I4405268836", "is_international": true}
+{"id": "inst:I4405269544", "name": "Jülich Supercomputing Centre", "country": "DE", "type": "facility", "ror": "https://ror.org/04g2j9721", "openalex_id": "I4405269544", "is_international": true}
+{"id": "inst:I4405269892", "name": "Ethereum Foundation", "country": "CH", "type": "nonprofit", "ror": "https://ror.org/05j1x9f71", "openalex_id": "I4405269892", "is_international": false}
+{"id": "inst:I4405277765", "name": "Temasek Laboratories", "country": "SG", "type": "facility", "ror": "https://ror.org/03tg9kr68", "openalex_id": "I4405277765", "is_international": true}
+{"id": "inst:I4405277871", "name": "Temasek Laboratories @ SUTD", "country": "SG", "type": "facility", "ror": "https://ror.org/044v79b59", "openalex_id": "I4405277871", "is_international": true}
+{"id": "inst:I4405277998", "name": "Temasek Laboratories@NTU", "country": "SG", "type": "facility", "ror": "https://ror.org/04k7mjn74", "openalex_id": "I4405277998", "is_international": true}
+{"id": "inst:I4405280660", "name": "Agensi Angkasa Malaysia", "country": "MY", "type": "government", "ror": "https://ror.org/038g2f915", "openalex_id": "I4405280660", "is_international": true}
+{"id": "inst:I4405280871", "name": "African Regional Centre for Space Science and Technology Education in English", "country": "NG", "type": "government", "ror": "https://ror.org/03hpx0h32", "openalex_id": "I4405280871", "is_international": true}
+{"id": "inst:I4405292983", "name": "Autism Spectrum Australia", "country": "AU", "type": "nonprofit", "ror": "https://ror.org/05kk16t93", "openalex_id": "I4405292983", "is_international": true}
+{"id": "inst:I4405392", "name": "Boğaziçi University", "country": "TR", "type": "education", "ror": "https://ror.org/03z9tma90", "openalex_id": "I4405392", "is_international": true}
+{"id": "inst:I44260953", "name": "Heinrich Heine University Düsseldorf", "country": "DE", "type": "education", "ror": "https://ror.org/024z2rq82", "openalex_id": "I44260953", "is_international": true}
+{"id": "inst:I45084792", "name": "University of Florence", "country": "IT", "type": "education", "ror": "https://ror.org/04jr1s763", "openalex_id": "I45084792", "is_international": true}
+{"id": "inst:I45129253", "name": "University College London", "country": "GB", "type": "education", "ror": "https://ror.org/02jx3x895", "openalex_id": "I45129253", "is_international": true}
+{"id": "inst:I45204951", "name": "University of Calabria", "country": "IT", "type": "education", "ror": "https://ror.org/02rc97e94", "openalex_id": "I45204951", "is_international": true}
+{"id": "inst:I45643870", "name": "Pontifícia Universidade Católica do Rio Grande do Sul", "country": "BR", "type": "education", "ror": "https://ror.org/025vmq686", "openalex_id": "I45643870", "is_international": true}
+{"id": "inst:I45711476", "name": "Obafemi Awolowo University", "country": "NG", "type": "education", "ror": "https://ror.org/04snhqa82", "openalex_id": "I45711476", "is_international": true}
+{"id": "inst:I46247651", "name": "University of Manitoba", "country": "CA", "type": "education", "ror": "https://ror.org/02gfys938", "openalex_id": "I46247651", "is_international": true}
+{"id": "inst:I46597724", "name": "Poznań University of Technology", "country": "PL", "type": "education", "ror": "https://ror.org/00p7p3302", "openalex_id": "I46597724", "is_international": true}
+{"id": "inst:I47367911", "name": "United Kingdom Atomic Energy Authority", "country": "GB", "type": "government", "ror": "https://ror.org/0361bwx64", "openalex_id": "I47367911", "is_international": true}
+{"id": "inst:I47508984", "name": "Imperial College London", "country": "GB", "type": "education", "ror": "https://ror.org/041kmwe10", "openalex_id": "I47508984", "is_international": true}
+{"id": "inst:I50357001", "name": "Universidad Carlos III de Madrid", "country": "ES", "type": "education", "ror": "https://ror.org/03ths8210", "openalex_id": "I50357001", "is_international": true}
+{"id": "inst:I50702494", "name": "Milwaukee School of Engineering", "country": "US", "type": "education", "ror": "https://ror.org/04h7cfr36", "openalex_id": "I50702494", "is_international": true}
+{"id": "inst:I50760025", "name": "Hangzhou Dianzi University", "country": "CN", "type": "education", "ror": "https://ror.org/0576gt767", "openalex_id": "I50760025", "is_international": true}
+{"id": "inst:I51209816", "name": "Eskişehir Osmangazi University", "country": "TR", "type": "education", "ror": "https://ror.org/01dzjez04", "openalex_id": "I51209816", "is_international": true}
+{"id": "inst:I5124864", "name": "École Polytechnique Fédérale de Lausanne", "country": "CH", "type": "education", "ror": "https://ror.org/02s376052", "openalex_id": "I5124864", "is_international": false}
+{"id": "inst:I51569856", "name": "Sultan Zainal Abidin University", "country": "MY", "type": "education", "ror": "https://ror.org/00bnk2e50", "openalex_id": "I51569856", "is_international": true}
+{"id": "inst:I51601045", "name": "University of Bath", "country": "GB", "type": "education", "ror": "https://ror.org/002h8g185", "openalex_id": "I51601045", "is_international": true}
+{"id": "inst:I52099693", "name": "University of York", "country": "GB", "type": "education", "ror": "https://ror.org/04m01e293", "openalex_id": "I52099693", "is_international": true}
+{"id": "inst:I54157616", "name": "Swiss Finance Institute", "country": "CH", "type": "education", "ror": "https://ror.org/02cgn2a44", "openalex_id": "I54157616", "is_international": false}
+{"id": "inst:I55143463", "name": "University of Turin", "country": "IT", "type": "education", "ror": "https://ror.org/048tbm396", "openalex_id": "I55143463", "is_international": true}
+{"id": "inst:I55741626", "name": "Technical University of Crete", "country": "GR", "type": "education", "ror": "https://ror.org/03f8bz564", "openalex_id": "I55741626", "is_international": true}
+{"id": "inst:I56590836", "name": "Monash University", "country": "AU", "type": "education", "ror": "https://ror.org/02bfwt286", "openalex_id": "I56590836", "is_international": true}
+{"id": "inst:I57206974", "name": "New York University", "country": "US", "type": "education", "ror": "https://ror.org/0190ak572", "openalex_id": "I57206974", "is_international": true}
+{"id": "inst:I57664883", "name": "Ajou University", "country": "KR", "type": "education", "ror": "https://ror.org/03tzb2h73", "openalex_id": "I57664883", "is_international": true}
+{"id": "inst:I57825437", "name": "University of Neuchâtel", "country": "CH", "type": "education", "ror": "https://ror.org/00vasag41", "openalex_id": "I57825437", "is_international": false}
+{"id": "inst:I57930482", "name": "Hiroshima City University", "country": "JP", "type": "education", "ror": "https://ror.org/001et4e78", "openalex_id": "I57930482", "is_international": true}
+{"id": "inst:I58918642", "name": "Sofia University \"St. Kliment Ohridski\"", "country": "BG", "type": "education", "ror": "https://ror.org/02jv3k292", "openalex_id": "I58918642", "is_international": true}
+{"id": "inst:I59433898", "name": "Brunel University of London", "country": "GB", "type": "education", "ror": "https://ror.org/00dn4t376", "openalex_id": "I59433898", "is_international": true}
+{"id": "inst:I60158472", "name": "Concordia University", "country": "CA", "type": "education", "ror": "https://ror.org/0420zvk78", "openalex_id": "I60158472", "is_international": true}
+{"id": "inst:I60668342", "name": "University of Regensburg", "country": "DE", "type": "education", "ror": "https://ror.org/01eezs655", "openalex_id": "I60668342", "is_international": true}
+{"id": "inst:I61641377", "name": "Universitatea Națională de Știință și Tehnologie Politehnica București", "country": "RO", "type": "education", "ror": "https://ror.org/0558j5q12", "openalex_id": "I61641377", "is_international": true}
+{"id": "inst:I61893789", "name": "TU Bergakademie Freiberg", "country": "DE", "type": "education", "ror": "https://ror.org/031vc2293", "openalex_id": "I61893789", "is_international": true}
+{"id": "inst:I62318514", "name": "University of Duisburg-Essen", "country": "DE", "type": "education", "ror": "https://ror.org/04mz5ra38", "openalex_id": "I62318514", "is_international": true}
+{"id": "inst:I62916508", "name": "Technical University of Munich", "country": "DE", "type": "education", "ror": "https://ror.org/02kkvpp62", "openalex_id": "I62916508", "is_international": true}
+{"id": "inst:I63772739", "name": "Florida Atlantic University", "country": "US", "type": "education", "ror": "https://ror.org/05p8w6387", "openalex_id": "I63772739", "is_international": true}
+{"id": "inst:I63966007", "name": "Massachusetts Institute of Technology", "country": "US", "type": "education", "ror": "https://ror.org/042nb2s44", "openalex_id": "I63966007", "is_international": true}
+{"id": "inst:I66217453", "name": "Cadence Design Systems (United States)", "country": "US", "type": "company", "ror": "https://ror.org/04w8xa018", "openalex_id": "I66217453", "is_international": true}
+{"id": "inst:I66752286", "name": "University of Milano-Bicocca", "country": "IT", "type": "education", "ror": "https://ror.org/01ynf4891", "openalex_id": "I66752286", "is_international": true}
+{"id": "inst:I66862912", "name": "Chalmers University of Technology", "country": "SE", "type": "education", "ror": "https://ror.org/040wg7k59", "openalex_id": "I66862912", "is_international": true}
+{"id": "inst:I66946132", "name": "University of Maryland, College Park", "country": "US", "type": "education", "ror": "https://ror.org/047s2c258", "openalex_id": "I66946132", "is_international": true}
+{"id": "inst:I67031392", "name": "Carleton University", "country": "CA", "type": "education", "ror": "https://ror.org/02qtvee93", "openalex_id": "I67031392", "is_international": true}
+{"id": "inst:I70931966", "name": "Université de Montréal", "country": "CA", "type": "education", "ror": "https://ror.org/0161xgx34", "openalex_id": "I70931966", "is_international": true}
+{"id": "inst:I71267560", "name": "University of Naples Federico II", "country": "IT", "type": "education", "ror": "https://ror.org/05290cv24", "openalex_id": "I71267560", "is_international": true}
+{"id": "inst:I71920554", "name": "King Abdullah University of Science and Technology", "country": "SA", "type": "education", "ror": "https://ror.org/01q3tbs38", "openalex_id": "I71920554", "is_international": true}
+{"id": "inst:I7454413", "name": "Centrale Lille Institut", "country": "FR", "type": "education", "ror": "https://ror.org/01x441g73", "openalex_id": "I7454413", "is_international": true}
+{"id": "inst:I74788687", "name": "Comenius University Bratislava", "country": "SK", "type": "education", "ror": "https://ror.org/0587ef340", "openalex_id": "I74788687", "is_international": true}
+{"id": "inst:I74801974", "name": "The University of Tokyo", "country": "JP", "type": "education", "ror": "https://ror.org/057zh3y96", "openalex_id": "I74801974", "is_international": true}
+{"id": "inst:I74973139", "name": "Carnegie Mellon University", "country": "US", "type": "education", "ror": "https://ror.org/05x2bcf33", "openalex_id": "I74973139", "is_international": true}
+{"id": "inst:I75917431", "name": "Nara Institute of Science and Technology", "country": "JP", "type": "education", "ror": "https://ror.org/05bhada84", "openalex_id": "I75917431", "is_international": true}
+{"id": "inst:I75951250", "name": "Freie Universität Berlin", "country": "DE", "type": "education", "ror": "https://ror.org/046ak2485", "openalex_id": "I75951250", "is_international": true}
+{"id": "inst:I76130692", "name": "Zhejiang University", "country": "CN", "type": "education", "ror": "https://ror.org/00a2xv884", "openalex_id": "I76130692", "is_international": true}
+{"id": "inst:I76245029", "name": "Ss. Cyril and Methodius University in Skopje", "country": "MK", "type": "education", "ror": "https://ror.org/02wk2vx54", "openalex_id": "I76245029", "is_international": true}
+{"id": "inst:I76903346", "name": "University of Coimbra", "country": "PT", "type": "education", "ror": "https://ror.org/04z8k9a98", "openalex_id": "I76903346", "is_international": true}
+{"id": "inst:I78037679", "name": "UiT The Arctic University of Norway", "country": "NO", "type": "education", "ror": "https://ror.org/00wge5k78", "openalex_id": "I78037679", "is_international": true}
+{"id": "inst:I78577930", "name": "Columbia University", "country": "US", "type": "education", "ror": "https://ror.org/00hj8s172", "openalex_id": "I78577930", "is_international": true}
+{"id": "inst:I7876267", "name": "Open University of the Netherlands", "country": "NL", "type": "education", "ror": "https://ror.org/018dfmf50", "openalex_id": "I7876267", "is_international": true}
+{"id": "inst:I7882870", "name": "University of Glasgow", "country": "GB", "type": "education", "ror": "https://ror.org/00vtgdb53", "openalex_id": "I7882870", "is_international": true}
+{"id": "inst:I78978612", "name": "Yangzhou University", "country": "CN", "type": "education", "ror": "https://ror.org/03tqb8s11", "openalex_id": "I78978612", "is_international": true}
+{"id": "inst:I79172759", "name": "Lantiq (Germany)", "country": "DE", "type": "company", "ror": "https://ror.org/01bvfdq42", "openalex_id": "I79172759", "is_international": true}
+{"id": "inst:I79238269", "name": "Universidad de Sevilla", "country": "ES", "type": "education", "ror": "https://ror.org/03yxnpp24", "openalex_id": "I79238269", "is_international": true}
+{"id": "inst:I79510175", "name": "Cardiff University", "country": "GB", "type": "education", "ror": "https://ror.org/03kk7td41", "openalex_id": "I79510175", "is_international": true}
+{"id": "inst:I79576946", "name": "University of Pennsylvania", "country": "US", "type": "education", "ror": "https://ror.org/00b30xv10", "openalex_id": "I79576946", "is_international": true}
+{"id": "inst:I79891267", "name": "Singapore Management University", "country": "SG", "type": "education", "ror": "https://ror.org/050qmg959", "openalex_id": "I79891267", "is_international": true}
+{"id": "inst:I80043", "name": "Institut Curie", "country": "FR", "type": "nonprofit", "ror": "https://ror.org/04t0gwh46", "openalex_id": "I80043", "is_international": true}
+{"id": "inst:I80606768", "name": "Universidad de Extremadura", "country": "ES", "type": "education", "ror": "https://ror.org/0174shg90", "openalex_id": "I80606768", "is_international": true}
+{"id": "inst:I80849659", "name": "Instituto Nacional de Pesquisas Espaciais", "country": "BR", "type": "facility", "ror": "https://ror.org/04xbn6x09", "openalex_id": "I80849659", "is_international": true}
+{"id": "inst:I80850581", "name": "Universidade Federal de Uberlândia", "country": "BR", "type": "education", "ror": "https://ror.org/04x3wvr31", "openalex_id": "I80850581", "is_international": true}
+{"id": "inst:I8204097", "name": "Ludwig-Maximilians-Universität München", "country": "DE", "type": "education", "ror": "https://ror.org/05591te55", "openalex_id": "I8204097", "is_international": true}
+{"id": "inst:I83019370", "name": "Eindhoven University of Technology", "country": "NL", "type": "education", "ror": "https://ror.org/02c2kyt77", "openalex_id": "I83019370", "is_international": true}
+{"id": "inst:I83467386", "name": "IT University of Copenhagen", "country": "DK", "type": "education", "ror": "https://ror.org/02309jg23", "openalex_id": "I83467386", "is_international": true}
+{"id": "inst:I83816512", "name": "University of Genoa", "country": "IT", "type": "education", "ror": "https://ror.org/0107c5v14", "openalex_id": "I83816512", "is_international": true}
+{"id": "inst:I84218800", "name": "University of California, Davis", "country": "US", "type": "education", "ror": "https://ror.org/05rrcem69", "openalex_id": "I84218800", "is_international": true}
+{"id": "inst:I84884186", "name": "Newcastle University", "country": "GB", "type": "education", "ror": "https://ror.org/01kj2bm70", "openalex_id": "I84884186", "is_international": true}
+{"id": "inst:I858936495", "name": "ZHAW Zurich University of Applied Sciences", "country": "CH", "type": "education", "ror": "https://ror.org/05pmsvm27", "openalex_id": "I858936495", "is_international": false}
+{"id": "inst:I86519309", "name": "The University of Texas at Austin", "country": "US", "type": "education", "ror": "https://ror.org/00hj54h04", "openalex_id": "I86519309", "is_international": true}
+{"id": "inst:I865915315", "name": "Vrije Universiteit Amsterdam", "country": "NL", "type": "education", "ror": "https://ror.org/008xxew50", "openalex_id": "I865915315", "is_international": true}
+{"id": "inst:I86897205", "name": "Athabasca University", "country": "CA", "type": "education", "ror": "https://ror.org/01y3xgc52", "openalex_id": "I86897205", "is_international": true}
+{"id": "inst:I86987016", "name": "KTH Royal Institute of Technology", "country": "SE", "type": "education", "ror": "https://ror.org/026vcq606", "openalex_id": "I86987016", "is_international": true}
+{"id": "inst:I875825670", "name": "National Institute for Astrophysics", "country": "IT", "type": "government", "ror": "https://ror.org/02gh4kt33", "openalex_id": "I875825670", "is_international": true}
+{"id": "inst:I87653560", "name": "VTT Technical Research Centre of Finland", "country": "FI", "type": "nonprofit", "ror": "https://ror.org/04b181w54", "openalex_id": "I87653560", "is_international": true}
+{"id": "inst:I885143765", "name": "ABB (Switzerland)", "country": "CH", "type": "company", "ror": "https://ror.org/00ks5vt51", "openalex_id": "I885143765", "is_international": false}
+{"id": "inst:I887054487", "name": "MathWorks (United States)", "country": "US", "type": "company", "ror": "https://ror.org/01n8qtk87", "openalex_id": "I887054487", "is_international": true}
+{"id": "inst:I887064364", "name": "University of Amsterdam", "country": "NL", "type": "education", "ror": "https://ror.org/04dkp9463", "openalex_id": "I887064364", "is_international": true}
+{"id": "inst:I887968799", "name": "RWTH Aachen University", "country": "DE", "type": "education", "ror": "https://ror.org/04xfq0f34", "openalex_id": "I887968799", "is_international": true}
+{"id": "inst:I8901234", "name": "Foundation for Research and Technology Hellas", "country": "GR", "type": "facility", "ror": "https://ror.org/052rphn09", "openalex_id": "I8901234", "is_international": true}
+{"id": "inst:I8961855", "name": "Universidad Nacional Autónoma de México", "country": "MX", "type": "education", "ror": "https://ror.org/01tmp8f25", "openalex_id": "I8961855", "is_international": true}
+{"id": "inst:I89864525", "name": "Universität Trier", "country": "DE", "type": "education", "ror": "https://ror.org/02778hg05", "openalex_id": "I89864525", "is_international": true}
+{"id": "inst:I904495901", "name": "Ruhr University Bochum", "country": "DE", "type": "education", "ror": "https://ror.org/04tsk2644", "openalex_id": "I904495901", "is_international": true}
+{"id": "inst:I90671886", "name": "Epoka University", "country": "AL", "type": "education", "ror": "https://ror.org/04xgcc957", "openalex_id": "I90671886", "is_international": true}
+{"id": "inst:I909854389", "name": "London School of Economics and Political Science", "country": "GB", "type": "education", "ror": "https://ror.org/0090zs177", "openalex_id": "I909854389", "is_international": true}
+{"id": "inst:I91203450", "name": "University of Haifa", "country": "IL", "type": "education", "ror": "https://ror.org/02f009v59", "openalex_id": "I91203450", "is_international": true}
+{"id": "inst:I91712215", "name": "Saarland University", "country": "DE", "type": "education", "ror": "https://ror.org/01jdpyv68", "openalex_id": "I91712215", "is_international": true}
+{"id": "inst:I921990950", "name": "University of Colorado Denver", "country": "US", "type": "education", "ror": "https://ror.org/02hh7en24", "openalex_id": "I921990950", "is_international": true}
+{"id": "inst:I922237871", "name": "Netherlands Institute for Radio Astronomy", "country": "NL", "type": "other", "ror": "https://ror.org/000k1q888", "openalex_id": "I922237871", "is_international": true}
+{"id": "inst:I9360294", "name": "University of Bologna", "country": "IT", "type": "education", "ror": "https://ror.org/01111rn36", "openalex_id": "I9360294", "is_international": true}
+{"id": "inst:I93860229", "name": "Politecnico di Milano", "country": "IT", "type": "education", "ror": "https://ror.org/01nffqt88", "openalex_id": "I93860229", "is_international": true}
+{"id": "inst:I94509681", "name": "Technische Universität Braunschweig", "country": "DE", "type": "education", "ror": "https://ror.org/010nsgg66", "openalex_id": "I94509681", "is_international": true}
+{"id": "inst:I94624287", "name": "University of Twente", "country": "NL", "type": "education", "ror": "https://ror.org/006hf6230", "openalex_id": "I94624287", "is_international": true}
+{"id": "inst:I95023434", "name": "University of KwaZulu-Natal", "country": "ZA", "type": "education", "ror": "https://ror.org/04qzfn040", "openalex_id": "I95023434", "is_international": true}
+{"id": "inst:I95457486", "name": "University of California, Berkeley", "country": "US", "type": "education", "ror": "https://ror.org/01an7q238", "openalex_id": "I95457486", "is_international": true}
+{"id": "inst:I95674353", "name": "UCLouvain", "country": "BE", "type": "education", "ror": "https://ror.org/02495e989", "openalex_id": "I95674353", "is_international": true}
+{"id": "inst:I9617848", "name": "Universitat Politècnica de Catalunya", "country": "ES", "type": "education", "ror": "https://ror.org/03mb6wj31", "openalex_id": "I9617848", "is_international": true}
+{"id": "inst:I96673099", "name": "Technical University of Denmark", "country": "DK", "type": "education", "ror": "https://ror.org/04qtj9h94", "openalex_id": "I96673099", "is_international": true}
+{"id": "inst:I97018004", "name": "Stanford University", "country": "US", "type": "education", "ror": "https://ror.org/00f54p054", "openalex_id": "I97018004", "is_international": true}
+{"id": "inst:I97188460", "name": "Nantes Université", "country": "FR", "type": "education", "ror": "https://ror.org/03gnr7b55", "openalex_id": "I97188460", "is_international": true}
+{"id": "inst:I9736820", "name": "École de Technologie Supérieure", "country": "CA", "type": "education", "ror": "https://ror.org/0020snb74", "openalex_id": "I9736820", "is_international": true}
+{"id": "inst:I97565354", "name": "University of Lausanne", "country": "CH", "type": "education", "ror": "https://ror.org/019whta54", "openalex_id": "I97565354", "is_international": false}
+{"id": "inst:I98259816", "name": "Birkbeck, University of London", "country": "GB", "type": "education", "ror": "https://ror.org/02mb95055", "openalex_id": "I98259816", "is_international": true}
+{"id": "inst:I98358874", "name": "Delft University of Technology", "country": "NL", "type": "education", "ror": "https://ror.org/02e2c7k09", "openalex_id": "I98358874", "is_international": true}
+{"id": "inst:I98910050", "name": "ESPCI Paris", "country": "FR", "type": "education", "ror": "https://ror.org/03zx86w41", "openalex_id": "I98910050", "is_international": true}
+{"id": "inst:I99065089", "name": "Tsinghua University", "country": "CN", "type": "education", "ror": "https://ror.org/03cve4549", "openalex_id": "I99065089", "is_international": true}
+{"id": "inst:I9927081", "name": "Aalto University", "country": "FI", "type": "education", "ror": "https://ror.org/020hwjq30", "openalex_id": "I9927081", "is_international": true}
+{"id": "inst:I99464096", "name": "KU Leuven", "country": "BE", "type": "education", "ror": "https://ror.org/05f950310", "openalex_id": "I99464096", "is_international": true}
+{"id": "inst:I99682543", "name": "University of Minho", "country": "PT", "type": "education", "ror": "https://ror.org/037wpkx04", "openalex_id": "I99682543", "is_international": true}

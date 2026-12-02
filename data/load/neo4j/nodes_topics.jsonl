@@ -1,0 +1,445 @@
+{"id": "topic:T10002", "name": "Advanced Chemical Physics Studies", "subfield": "Atomic and Molecular Physics, and Optics", "field": "Physics and Astronomy"}
+{"id": "topic:T10020", "name": "Quantum Information and Cryptography", "subfield": "Atomic and Molecular Physics, and Optics", "field": "Physics and Astronomy"}
+{"id": "topic:T10028", "name": "Topic Modeling", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T10029", "name": "Climate variability and models", "subfield": "Global and Planetary Change", "field": "Environmental Science"}
+{"id": "topic:T10036", "name": "Advanced Neural Network Applications", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T10039", "name": "Stellar, planetary, and galactic studies", "subfield": "Astronomy and Astrophysics", "field": "Physics and Astronomy"}
+{"id": "topic:T10040", "name": "Adaptive Control of Nonlinear Systems", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T10041", "name": "COVID-19 Clinical Research Studies", "subfield": "Infectious Diseases", "field": "Medicine"}
+{"id": "topic:T10044", "name": "Protein Structure and Dynamics", "subfield": "Molecular Biology", "field": "Biochemistry, Genetics and Molecular Biology"}
+{"id": "topic:T10047", "name": "Financial Markets and Investment Strategies", "subfield": "Finance", "field": "Economics, Econometrics and Finance"}
+{"id": "topic:T10048", "name": "Particle physics theoretical and experimental studies", "subfield": "Nuclear and High Energy Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T10050", "name": "Multi-Criteria Decision Making", "subfield": "Management Science and Operations Research", "field": "Decision Sciences"}
+{"id": "topic:T10052", "name": "Medical Image Segmentation Techniques", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T10054", "name": "Parallel Computing and Optimization Techniques", "subfield": "Hardware and Architecture", "field": "Computer Science"}
+{"id": "topic:T10057", "name": "Face and Expression Recognition", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T10064", "name": "Complex Network Analysis Techniques", "subfield": "Statistical and Nonlinear Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T10065", "name": "Atrial Fibrillation Management and Outcomes", "subfield": "Cardiology and Cardiovascular Medicine", "field": "Medicine"}
+{"id": "topic:T10072", "name": "Science Education and Pedagogy", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T10080", "name": "Energy Efficient Wireless Sensor Networks", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T10084", "name": "Musculoskeletal pain and rehabilitation", "subfield": "Physical Therapy, Sports Therapy and Rehabilitation", "field": "Health Professions"}
+{"id": "topic:T10094", "name": "Epilepsy research and treatment", "subfield": "Clinical Neurology", "field": "Medicine"}
+{"id": "topic:T10095", "name": "Cosmology and Gravitation Theories", "subfield": "Astronomy and Astrophysics", "field": "Physics and Astronomy"}
+{"id": "topic:T10100", "name": "Metaheuristic Optimization Algorithms Research", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T10101", "name": "Cloud Computing and Resource Management", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T10102", "name": "scientometrics and bibliometrics research", "subfield": "Library and Information Sciences", "field": "Social Sciences"}
+{"id": "topic:T10110", "name": "earthquake and tectonic studies", "subfield": "Geophysics", "field": "Earth and Planetary Sciences"}
+{"id": "topic:T10113", "name": "Dental materials and restorations", "subfield": "General Dentistry", "field": "Dentistry"}
+{"id": "topic:T10118", "name": "SARS-CoV-2 and COVID-19 Research", "subfield": "Infectious Diseases", "field": "Medicine"}
+{"id": "topic:T10126", "name": "Logic, programming, and type systems", "subfield": "Software", "field": "Computer Science"}
+{"id": "topic:T10136", "name": "Statistical Methods and Inference", "subfield": "Statistics and Probability", "field": "Mathematics"}
+{"id": "topic:T10138", "name": "Network Traffic and Congestion Control", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T10142", "name": "Formal Methods in Verification", "subfield": "Computational Theory and Mathematics", "field": "Computer Science"}
+{"id": "topic:T10148", "name": "Advanced MIMO Systems Optimization", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10159", "name": "Ionosphere and magnetosphere dynamics", "subfield": "Space and Planetary Science", "field": "Earth and Planetary Sciences"}
+{"id": "topic:T10161", "name": "Rock Mechanics and Modeling", "subfield": "Mechanics of Materials", "field": "Engineering"}
+{"id": "topic:T10162", "name": "Online and Blended Learning", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T10172", "name": "Cardiac Valve Diseases and Treatments", "subfield": "Cardiology and Cardiovascular Medicine", "field": "Medicine"}
+{"id": "topic:T10173", "name": "Computational Fluid Dynamics and Aerodynamics", "subfield": "Computational Mechanics", "field": "Engineering"}
+{"id": "topic:T10181", "name": "Natural Language Processing Techniques", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T10201", "name": "Speech Recognition and Synthesis", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T10203", "name": "Recommender Systems and Techniques", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T10211", "name": "Computational Drug Discovery Methods", "subfield": "Drug Discovery", "field": "Pharmacology, Toxicology and Pharmaceutics"}
+{"id": "topic:T10215", "name": "Semantic Web and Ontologies", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T10217", "name": "Cardiac electrophysiology and arrhythmias", "subfield": "Cardiology and Cardiovascular Medicine", "field": "Medicine"}
+{"id": "topic:T10220", "name": "Machine Fault Diagnosis Techniques", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T10223", "name": "Microgrid Control and Optimization", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T10224", "name": "Quantum Chromodynamics and Particle Interactions", "subfield": "Nuclear and High Energy Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T10229", "name": "Geometric Analysis and Curvature Flows", "subfield": "Applied Mathematics", "field": "Mathematics"}
+{"id": "topic:T10232", "name": "Optical Network Technologies", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10237", "name": "Cryptography and Data Security", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T10238", "name": "Spine and Intervertebral Disc Pathology", "subfield": "Orthopedics and Sports Medicine", "field": "Medicine"}
+{"id": "topic:T10241", "name": "Functional Brain Connectivity Studies", "subfield": "Cognitive Neuroscience", "field": "Neuroscience"}
+{"id": "topic:T10243", "name": "Statistical Methods and Bayesian Inference", "subfield": "Statistics and Probability", "field": "Mathematics"}
+{"id": "topic:T10246", "name": "Mobile Ad Hoc Networks", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T10249", "name": "Distributed Control Multi-Agent Systems", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T10251", "name": "Solar and Space Plasma Dynamics", "subfield": "Astronomy and Astrophysics", "field": "Physics and Astronomy"}
+{"id": "topic:T10257", "name": "Oral microbiology and periodontitis research", "subfield": "Periodontics", "field": "Dentistry"}
+{"id": "topic:T10260", "name": "Software Engineering Research", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T10270", "name": "Blockchain Technology Applications and Security", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T10271", "name": "Seismic Imaging and Inversion Techniques", "subfield": "Geophysics", "field": "Earth and Planetary Sciences"}
+{"id": "topic:T10273", "name": "IoT and Edge/Fog Computing", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T10286", "name": "Information Retrieval and Search Behavior", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T10288", "name": "Fractional Differential Equations Solutions", "subfield": "Modeling and Simulation", "field": "Mathematics"}
+{"id": "topic:T10305", "name": "Power System Optimization and Stability", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10315", "name": "Decision-Making and Behavioral Economics", "subfield": "General Decision Sciences", "field": "Decision Sciences"}
+{"id": "topic:T10316", "name": "Sleep and related disorders", "subfield": "Experimental and Cognitive Psychology", "field": "Psychology"}
+{"id": "topic:T10317", "name": "Advanced Database Systems and Queries", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T10320", "name": "Neural Networks and Applications", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T10323", "name": "Analog and Mixed-Signal Circuit Design", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10326", "name": "Indoor and Outdoor Localization Technologies", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10331", "name": "Video Surveillance and Tracking Methods", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T10336", "name": "Cancer Cells and Metastasis", "subfield": "Oncology", "field": "Medicine"}
+{"id": "topic:T10338", "name": "Advanced Sensor and Energy Harvesting Materials", "subfield": "Biomedical Engineering", "field": "Engineering"}
+{"id": "topic:T10339", "name": "Advanced Numerical Methods in Computational Mathematics", "subfield": "Computational Mechanics", "field": "Engineering"}
+{"id": "topic:T10342", "name": "Circadian rhythm and melatonin", "subfield": "Endocrine and Autonomic Systems", "field": "Neuroscience"}
+{"id": "topic:T10346", "name": "Magnetic confinement fusion research", "subfield": "Nuclear and High Energy Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T10356", "name": "Orthodontics and Dentofacial Orthopedics", "subfield": "Orthodontics", "field": "Dentistry"}
+{"id": "topic:T10360", "name": "Fluid Dynamics and Turbulent Flows", "subfield": "Computational Mechanics", "field": "Engineering"}
+{"id": "topic:T10363", "name": "Low-power high-performance VLSI design", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10366", "name": "Discourse Analysis in Language Studies", "subfield": "Linguistics and Language", "field": "Social Sciences"}
+{"id": "topic:T10372", "name": "Cardiac Imaging and Diagnostics", "subfield": "Radiology, Nuclear Medicine and Imaging", "field": "Medicine"}
+{"id": "topic:T10374", "name": "Advanced Graph Theory Research", "subfield": "Computational Theory and Mathematics", "field": "Computer Science"}
+{"id": "topic:T10379", "name": "Cellular Mechanics and Interactions", "subfield": "Cell Biology", "field": "Biochemistry, Genetics and Molecular Biology"}
+{"id": "topic:T10382", "name": "Quantum and electron transport phenomena", "subfield": "Condensed Matter Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T10383", "name": "Language, Discourse, Communication Strategies", "subfield": "Language and Linguistics", "field": "Arts and Humanities"}
+{"id": "topic:T10396", "name": "Fatigue and fracture mechanics", "subfield": "Mechanics of Materials", "field": "Engineering"}
+{"id": "topic:T10399", "name": "Hydrocarbon exploration and reservoir analysis", "subfield": "Geology", "field": "Earth and Planetary Sciences"}
+{"id": "topic:T10400", "name": "Network Security and Intrusion Detection", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T10407", "name": "Lipid Membrane Structure and Behavior", "subfield": "Molecular Biology", "field": "Biochemistry, Genetics and Molecular Biology"}
+{"id": "topic:T10410", "name": "COVID-19 epidemiological studies", "subfield": "Modeling and Simulation", "field": "Mathematics"}
+{"id": "topic:T10420", "name": "Intracranial Aneurysms: Treatment and Complications", "subfield": "Clinical Neurology", "field": "Medicine"}
+{"id": "topic:T10424", "name": "Electric Power System Optimization", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10429", "name": "EEG and Brain-Computer Interfaces", "subfield": "Cognitive Neuroscience", "field": "Neuroscience"}
+{"id": "topic:T10430", "name": "Software Engineering Techniques and Practices", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T10444", "name": "Context-Aware Activity Recognition Systems", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T10454", "name": "Optimal Power Flow Distribution", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10456", "name": "Multi-Agent Systems and Negotiation", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T10462", "name": "Reinforcement Learning in Robotics", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T10470", "name": "Usability and User Interface Design", "subfield": "Human-Computer Interaction", "field": "Computer Science"}
+{"id": "topic:T10471", "name": "Climate Change Policy and Economics", "subfield": "Economics and Econometrics", "field": "Economics, Econometrics and Finance"}
+{"id": "topic:T10472", "name": "Semiconductor materials and devices", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10477", "name": "Astrophysics and Star Formation Studies", "subfield": "Astronomy and Astrophysics", "field": "Physics and Astronomy"}
+{"id": "topic:T10481", "name": "Computer Graphics and Visualization Techniques", "subfield": "Computer Graphics and Computer-Aided Design", "field": "Computer Science"}
+{"id": "topic:T10500", "name": "Sparse and Compressive Sensing Techniques", "subfield": "Signal Processing", "field": "Computer Science"}
+{"id": "topic:T10502", "name": "Advanced Memory and Neural Computing", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10514", "name": "Numerical methods in engineering", "subfield": "Mechanics of Materials", "field": "Engineering"}
+{"id": "topic:T10524", "name": "Traffic control and management", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T10525", "name": "Human-Automation Interaction and Safety", "subfield": "Human Factors and Ergonomics", "field": "Social Sciences"}
+{"id": "topic:T10527", "name": "High-Energy Particle Collisions Research", "subfield": "Nuclear and High Energy Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T10533", "name": "Teaching and Learning Programming", "subfield": "Computer Science Applications", "field": "Computer Science"}
+{"id": "topic:T10540", "name": "Advanced Fluorescence Microscopy Techniques", "subfield": "Biophysics", "field": "Biochemistry, Genetics and Molecular Biology"}
+{"id": "topic:T10545", "name": "Optimization and Variational Analysis", "subfield": "Computational Theory and Mathematics", "field": "Computer Science"}
+{"id": "topic:T10551", "name": "Scheduling and Optimization Algorithms", "subfield": "Industrial and Manufacturing Engineering", "field": "Engineering"}
+{"id": "topic:T10554", "name": "Hemoglobinopathies and Related Disorders", "subfield": "Genetics (clinical)", "field": "Medicine"}
+{"id": "topic:T10558", "name": "Advancements in Semiconductor Devices and Circuit Design", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10571", "name": "Robotic Mechanisms and Dynamics", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T10574", "name": "Crime Patterns and Interventions", "subfield": "Sociology and Political Science", "field": "Social Sciences"}
+{"id": "topic:T10581", "name": "Neural dynamics and brain function", "subfield": "Cognitive Neuroscience", "field": "Neuroscience"}
+{"id": "topic:T10586", "name": "Robotic Path Planning Algorithms", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T10592", "name": "Fusion materials and technologies", "subfield": "Materials Chemistry", "field": "Materials Science"}
+{"id": "topic:T10594", "name": "Genetic and phenotypic traits in livestock", "subfield": "Genetics", "field": "Biochemistry, Genetics and Molecular Biology"}
+{"id": "topic:T10598", "name": "Cardiac pacing and defibrillation studies", "subfield": "Cardiology and Cardiovascular Medicine", "field": "Medicine"}
+{"id": "topic:T10603", "name": "Smart Grid Energy Management", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10616", "name": "Smart Agriculture and AI", "subfield": "Plant Science", "field": "Agricultural and Biological Sciences"}
+{"id": "topic:T10618", "name": "Aortic Disease and Treatment Approaches", "subfield": "Cardiology and Cardiovascular Medicine", "field": "Medicine"}
+{"id": "topic:T10621", "name": "Gene Regulatory Network Analysis", "subfield": "Molecular Biology", "field": "Biochemistry, Genetics and Molecular Biology"}
+{"id": "topic:T10622", "name": "Quantum Mechanics and Applications", "subfield": "Atomic and Molecular Physics, and Optics", "field": "Physics and Astronomy"}
+{"id": "topic:T10627", "name": "Advanced Image and Video Retrieval Techniques", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T10635", "name": "Hydraulic Fracturing and Reservoir Analysis", "subfield": "Fuel Technology", "field": "Energy"}
+{"id": "topic:T10636", "name": "Innovative Teaching and Learning Methods", "subfield": "Developmental and Educational Psychology", "field": "Psychology"}
+{"id": "topic:T10637", "name": "Advanced Clustering Algorithms Research", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T10639", "name": "Advanced Software Engineering Methodologies", "subfield": "Software", "field": "Computer Science"}
+{"id": "topic:T10640", "name": "Spectroscopy and Chemometric Analyses", "subfield": "Analytical Chemistry", "field": "Chemistry"}
+{"id": "topic:T10651", "name": "IPv6, Mobility, Handover, Networks, Security", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10653", "name": "Robot Manipulation and Learning", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T10659", "name": "Marine animal studies overview", "subfield": "Ecology", "field": "Environmental Science"}
+{"id": "topic:T10663", "name": "Battery Modeling and Management", "subfield": "Automotive Engineering", "field": "Engineering"}
+{"id": "topic:T10664", "name": "Sentiment Analysis and Opinion Mining", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T10667", "name": "Emotion and Mood Recognition", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T10672", "name": "Design Education and Practice", "subfield": "Mechanical Engineering", "field": "Engineering"}
+{"id": "topic:T10679", "name": "Service-Oriented Architecture and Web Services", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T10682", "name": "Quantum Computing Algorithms and Architecture", "subfield": "Atomic and Molecular Physics, and Optics", "field": "Physics and Astronomy"}
+{"id": "topic:T10688", "name": "Image and Signal Denoising Methods", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T10700", "name": "Metal Forming Simulation Techniques", "subfield": "Mechanical Engineering", "field": "Engineering"}
+{"id": "topic:T10703", "name": "Business Process Modeling and Analysis", "subfield": "Management Information Systems", "field": "Business, Management and Accounting"}
+{"id": "topic:T10709", "name": "Social Robot Interaction and HRI", "subfield": "Social Psychology", "field": "Psychology"}
+{"id": "topic:T10714", "name": "Software-Defined Networks and 5G", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T10715", "name": "Distributed and Parallel Computing Systems", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T10719", "name": "3D Shape Modeling and Analysis", "subfield": "Computer Graphics and Computer-Aided Design", "field": "Computer Science"}
+{"id": "topic:T10720", "name": "Complexity and Algorithms in Graphs", "subfield": "Computational Theory and Mathematics", "field": "Computer Science"}
+{"id": "topic:T10726", "name": "Career Development and Diversity", "subfield": "Applied Psychology", "field": "Psychology"}
+{"id": "topic:T10731", "name": "Educational Games and Gamification", "subfield": "Developmental and Educational Psychology", "field": "Psychology"}
+{"id": "topic:T10739", "name": "Electromagnetic Scattering and Analysis", "subfield": "Atomic and Molecular Physics, and Optics", "field": "Physics and Astronomy"}
+{"id": "topic:T10741", "name": "Video Coding and Compression Technologies", "subfield": "Signal Processing", "field": "Computer Science"}
+{"id": "topic:T10742", "name": "Peer-to-Peer Network Technologies", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T10743", "name": "Software Testing and Debugging Techniques", "subfield": "Software", "field": "Computer Science"}
+{"id": "topic:T10744", "name": "Astrophysical Phenomena and Observations", "subfield": "Astronomy and Astrophysics", "field": "Physics and Astronomy"}
+{"id": "topic:T10745", "name": "Heart Rate Variability and Autonomic Control", "subfield": "Cardiology and Cardiovascular Medicine", "field": "Medicine"}
+{"id": "topic:T10764", "name": "Privacy-Preserving Technologies in Data", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T10767", "name": "Advanced Photonic Communication Systems", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10768", "name": "Electric Vehicles and Infrastructure", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10772", "name": "Distributed systems and fault tolerance", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T10775", "name": "Generative Adversarial Networks and Image Synthesis", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T10780", "name": "Reliability and Maintenance Optimization", "subfield": "Safety, Risk, Reliability and Quality", "field": "Engineering"}
+{"id": "topic:T10781", "name": "Low-Pressure Plasma Processing and Diagnostics", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10789", "name": "Interactive and Immersive Displays", "subfield": "Human-Computer Interaction", "field": "Computer Science"}
+{"id": "topic:T10791", "name": "Advanced Control Systems Optimization", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T10792", "name": "Matrix Theory and Algorithms", "subfield": "Computational Theory and Mathematics", "field": "Computer Science"}
+{"id": "topic:T10796", "name": "Cooperative Communication and Network Coding", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T10799", "name": "Data Visualization and Analytics", "subfield": "Computer Graphics and Computer-Aided Design", "field": "Computer Science"}
+{"id": "topic:T10803", "name": "Innovative Human-Technology Interaction", "subfield": "Human-Computer Interaction", "field": "Computer Science"}
+{"id": "topic:T10818", "name": "Astrophysics and Cosmic Phenomena", "subfield": "Nuclear and High Energy Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T10821", "name": "Cardiovascular Function and Risk Factors", "subfield": "Cardiology and Cardiovascular Medicine", "field": "Medicine"}
+{"id": "topic:T10824", "name": "Image Retrieval and Classification Techniques", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T10828", "name": "Biometric Identification and Security", "subfield": "Signal Processing", "field": "Computer Science"}
+{"id": "topic:T10829", "name": "Interconnection Networks and Systems", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T10844", "name": "Radiation Dose and Imaging", "subfield": "Radiology, Nuclear Medicine and Imaging", "field": "Medicine"}
+{"id": "topic:T10845", "name": "Advanced Causal Inference Techniques", "subfield": "Statistics and Probability", "field": "Mathematics"}
+{"id": "topic:T10847", "name": "Advanced Optical Network Technologies", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10848", "name": "Advanced Multi-Objective Optimization Algorithms", "subfield": "Computational Theory and Mathematics", "field": "Computer Science"}
+{"id": "topic:T10851", "name": "Optical Wireless Communication Technologies", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10856", "name": "Intellectual Property and Patents", "subfield": "Management of Technology and Innovation", "field": "Business, Management and Accounting"}
+{"id": "topic:T10860", "name": "Speech and Audio Processing", "subfield": "Signal Processing", "field": "Computer Science"}
+{"id": "topic:T10868", "name": "Soft Robotics and Applications", "subfield": "Biomedical Engineering", "field": "Engineering"}
+{"id": "topic:T10876", "name": "Fault Detection and Control Systems", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T10883", "name": "Ethics and Social Impacts of AI", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T10888", "name": "Augmented Reality Applications", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T10891", "name": "Radar Systems and Signal Processing", "subfield": "Aerospace Engineering", "field": "Engineering"}
+{"id": "topic:T10894", "name": "Groundwater flow and contamination studies", "subfield": "Environmental Engineering", "field": "Environmental Science"}
+{"id": "topic:T10904", "name": "Embedded Systems Design Techniques", "subfield": "Hardware and Architecture", "field": "Computer Science"}
+{"id": "topic:T10914", "name": "Tactile and Sensory Interactions", "subfield": "Cognitive Neuroscience", "field": "Neuroscience"}
+{"id": "topic:T10917", "name": "Smart Grid Security and Resilience", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T10923", "name": "Force Microscopy Techniques and Applications", "subfield": "Atomic and Molecular Physics, and Optics", "field": "Physics and Astronomy"}
+{"id": "topic:T10927", "name": "Access Control and Trust", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T10928", "name": "Probabilistic and Robust Engineering Design", "subfield": "Computational Mechanics", "field": "Engineering"}
+{"id": "topic:T10931", "name": "Direction-of-Arrival Estimation Techniques", "subfield": "Signal Processing", "field": "Computer Science"}
+{"id": "topic:T10933", "name": "Real-Time Systems Scheduling", "subfield": "Hardware and Architecture", "field": "Computer Science"}
+{"id": "topic:T10936", "name": "Millimeter-Wave Propagation and Modeling", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10942", "name": "Sports, Gender, and Society", "subfield": "Gender Studies", "field": "Social Sciences"}
+{"id": "topic:T10948", "name": "Advanced Combinatorial Mathematics", "subfield": "Discrete Mathematics and Combinatorics", "field": "Mathematics"}
+{"id": "topic:T10951", "name": "Cryptographic Implementations and Security", "subfield": "Hardware and Architecture", "field": "Computer Science"}
+{"id": "topic:T10953", "name": "E-Government and Public Services", "subfield": "Political Science and International Relations", "field": "Social Sciences"}
+{"id": "topic:T10963", "name": "Advanced Optimization Algorithms Research", "subfield": "Numerical Analysis", "field": "Mathematics"}
+{"id": "topic:T10964", "name": "Wireless Communication Security Techniques", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T10972", "name": "Power Systems Fault Detection", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T10983", "name": "Aortic aneurysm repair treatments", "subfield": "Surgery", "field": "Medicine"}
+{"id": "topic:T10996", "name": "Computational Geometry and Mesh Generation", "subfield": "Computer Graphics and Computer-Aided Design", "field": "Computer Science"}
+{"id": "topic:T11003", "name": "Disability Rights and Representation", "subfield": "Sociology and Political Science", "field": "Social Sciences"}
+{"id": "topic:T11005", "name": "Radiation Effects in Electronics", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T11010", "name": "Logic, Reasoning, and Knowledge", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T11012", "name": "Gas Dynamics and Kinetic Theory", "subfield": "Applied Mathematics", "field": "Mathematics"}
+{"id": "topic:T11019", "name": "Image Enhancement Techniques", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T11021", "name": "ECG Monitoring and Analysis", "subfield": "Cardiology and Cardiovascular Medicine", "field": "Medicine"}
+{"id": "topic:T11030", "name": "Scoliosis diagnosis and treatment", "subfield": "Surgery", "field": "Medicine"}
+{"id": "topic:T11032", "name": "VLSI and Analog Circuit Testing", "subfield": "Hardware and Architecture", "field": "Computer Science"}
+{"id": "topic:T11052", "name": "Energy Load and Power Forecasting", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T11087", "name": "Solidification and crystal growth phenomena", "subfield": "Materials Chemistry", "field": "Materials Science"}
+{"id": "topic:T11091", "name": "Extraction and Separation Processes", "subfield": "Metals and Alloys", "field": "Materials Science"}
+{"id": "topic:T11099", "name": "Autonomous Vehicle Technology and Safety", "subfield": "Automotive Engineering", "field": "Engineering"}
+{"id": "topic:T11105", "name": "Advanced Image Processing Techniques", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T11106", "name": "Data Management and Algorithms", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T11115", "name": "Topology Optimization in Engineering", "subfield": "Civil and Structural Engineering", "field": "Engineering"}
+{"id": "topic:T11130", "name": "Coding theory and cryptography", "subfield": "Discrete Mathematics and Combinatorics", "field": "Mathematics"}
+{"id": "topic:T11133", "name": "UAV Applications and Optimization", "subfield": "Aerospace Engineering", "field": "Engineering"}
+{"id": "topic:T11147", "name": "Misinformation and Its Impacts", "subfield": "Sociology and Political Science", "field": "Social Sciences"}
+{"id": "topic:T11148", "name": "Language, Metaphor, and Cognition", "subfield": "Linguistics and Language", "field": "Social Sciences"}
+{"id": "topic:T11152", "name": "Stochastic processes and statistical mechanics", "subfield": "Mathematical Physics", "field": "Mathematics"}
+{"id": "topic:T11158", "name": "Wireless Networks and Protocols", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T11159", "name": "Manufacturing Process and Optimization", "subfield": "Industrial and Manufacturing Engineering", "field": "Engineering"}
+{"id": "topic:T11175", "name": "Gyrotron and Vacuum Electronics Research", "subfield": "Atomic and Molecular Physics, and Optics", "field": "Physics and Astronomy"}
+{"id": "topic:T11181", "name": "Advanced Data Storage Technologies", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T11185", "name": "Integrated Energy Systems Optimization", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T11191", "name": "Mathematical functions and polynomials", "subfield": "Applied Mathematics", "field": "Mathematics"}
+{"id": "topic:T11195", "name": "Simulation Techniques and Applications", "subfield": "Management Science and Operations Research", "field": "Decision Sciences"}
+{"id": "topic:T11196", "name": "Non-Invasive Vital Sign Monitoring", "subfield": "Biomedical Engineering", "field": "Engineering"}
+{"id": "topic:T11205", "name": "Numerical methods in inverse problems", "subfield": "Mathematical Physics", "field": "Mathematics"}
+{"id": "topic:T11206", "name": "Model Reduction and Neural Networks", "subfield": "Statistical and Nonlinear Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T11210", "name": "Mathematical Analysis and Transform Methods", "subfield": "Applied Mathematics", "field": "Mathematics"}
+{"id": "topic:T11217", "name": "Cardiac Arrhythmias and Treatments", "subfield": "Cardiology and Cardiovascular Medicine", "field": "Medicine"}
+{"id": "topic:T11229", "name": "Genetics and Plant Breeding", "subfield": "Plant Science", "field": "Agricultural and Biological Sciences"}
+{"id": "topic:T11239", "name": "Social Capital and Networks", "subfield": "Sociology and Political Science", "field": "Social Sciences"}
+{"id": "topic:T11241", "name": "Advanced Malware Detection Techniques", "subfield": "Software", "field": "Computer Science"}
+{"id": "topic:T11245", "name": "Advanced Numerical Analysis Techniques", "subfield": "Computational Mechanics", "field": "Engineering"}
+{"id": "topic:T11269", "name": "Algorithms and Data Compression", "subfield": "Theoretical Computer Science", "field": "Mathematics"}
+{"id": "topic:T11270", "name": "Complex Systems and Time Series Analysis", "subfield": "Economics and Econometrics", "field": "Economics, Econometrics and Finance"}
+{"id": "topic:T11272", "name": "Nanowire Synthesis and Applications", "subfield": "Electronic, Optical and Magnetic Materials", "field": "Materials Science"}
+{"id": "topic:T11273", "name": "Advanced Graph Neural Networks", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T11276", "name": "Solar Radiation and Photovoltaics", "subfield": "Renewable Energy, Sustainability and the Environment", "field": "Energy"}
+{"id": "topic:T11289", "name": "Single-cell and spatial transcriptomics", "subfield": "Molecular Biology", "field": "Biochemistry, Genetics and Molecular Biology"}
+{"id": "topic:T11299", "name": "Problem and Project Based Learning", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T11303", "name": "Bayesian Modeling and Causal Inference", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T11307", "name": "Domain Adaptation and Few-Shot Learning", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T11323", "name": "Gamma-ray bursts and supernovae", "subfield": "Astronomy and Astrophysics", "field": "Physics and Astronomy"}
+{"id": "topic:T11326", "name": "Stock Market Forecasting Methods", "subfield": "Management Science and Operations Research", "field": "Decision Sciences"}
+{"id": "topic:T11344", "name": "Traffic Prediction and Management Techniques", "subfield": "Transportation", "field": "Social Sciences"}
+{"id": "topic:T11349", "name": "Music Technology and Sound Studies", "subfield": "Music", "field": "Arts and Humanities"}
+{"id": "topic:T11366", "name": "Elasticity and Material Modeling", "subfield": "Biomedical Engineering", "field": "Engineering"}
+{"id": "topic:T11367", "name": "Particle accelerators and beam dynamics", "subfield": "Nuclear and High Energy Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T11392", "name": "Energy Harvesting in Wireless Networks", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T11394", "name": "Dynamics and Control of Mechanical Systems", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T11396", "name": "Artificial Intelligence in Healthcare", "subfield": "Health Information Management", "field": "Health Professions"}
+{"id": "topic:T11409", "name": "Advanced Wireless Network Optimization", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T11413", "name": "Risk and Portfolio Optimization", "subfield": "Management Science and Operations Research", "field": "Decision Sciences"}
+{"id": "topic:T11416", "name": "Numerical Solvers for Ordinary Differential Equations", "subfield": "Numerical Analysis", "field": "Mathematics"}
+{"id": "topic:T11417", "name": "Advancements in PLL and VCO Technologies", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T11424", "name": "Security and Verification in Computing", "subfield": "Hardware and Architecture", "field": "Computer Science"}
+{"id": "topic:T11435", "name": "Polynomial and algebraic computation", "subfield": "Computational Theory and Mathematics", "field": "Computer Science"}
+{"id": "topic:T11443", "name": "Advanced Statistical Process Monitoring", "subfield": "Statistics, Probability and Uncertainty", "field": "Decision Sciences"}
+{"id": "topic:T11450", "name": "Model-Driven Software Engineering Techniques", "subfield": "Software", "field": "Computer Science"}
+{"id": "topic:T11462", "name": "Museums and Cultural Heritage", "subfield": "Museology", "field": "Arts and Humanities"}
+{"id": "topic:T11468", "name": "Genetic Mapping and Diversity in Plants and Animals", "subfield": "Genetics", "field": "Biochemistry, Genetics and Molecular Biology"}
+{"id": "topic:T11478", "name": "Caching and Content Delivery", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T11484", "name": "Adaptive optics and wavefront sensing", "subfield": "Atomic and Molecular Physics, and Optics", "field": "Physics and Astronomy"}
+{"id": "topic:T11498", "name": "Security in Wireless Sensor Networks", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T11504", "name": "Advanced Authentication Protocols Security", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T11506", "name": "Children's Rights and Participation", "subfield": "Sociology and Political Science", "field": "Social Sciences"}
+{"id": "topic:T11512", "name": "Anomaly Detection Techniques and Applications", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T11513", "name": "stochastic dynamics and bifurcation", "subfield": "Statistical and Nonlinear Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T11514", "name": "Disability Education and Employment", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T11522", "name": "VLSI and FPGA Design Techniques", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T11526", "name": "Innovative Teaching Methods", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T11532", "name": "Chemokine receptors and signaling", "subfield": "Oncology", "field": "Medicine"}
+{"id": "topic:T11558", "name": "Composite Material Mechanics", "subfield": "Mechanics of Materials", "field": "Engineering"}
+{"id": "topic:T11567", "name": "semigroups and automata theory", "subfield": "Computational Theory and Mathematics", "field": "Computer Science"}
+{"id": "topic:T11574", "name": "Artificial Intelligence in Games", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T11596", "name": "Constraint Satisfaction and Optimization", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T11597", "name": "Neutrophil, Myeloperoxidase and Oxidative Mechanisms", "subfield": "Immunology", "field": "Immunology and Microbiology"}
+{"id": "topic:T11598", "name": "Internet Traffic Analysis and Secure E-voting", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T11601", "name": "Neuroscience and Neural Engineering", "subfield": "Cellular and Molecular Neuroscience", "field": "Neuroscience"}
+{"id": "topic:T11612", "name": "Stochastic Gradient Optimization Techniques", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T11614", "name": "Cloud Data Security Solutions", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T11630", "name": "Petroleum Processing and Analysis", "subfield": "Analytical Chemistry", "field": "Chemistry"}
+{"id": "topic:T11644", "name": "Spam and Phishing Detection", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T11657", "name": "Digital and Traditional Archives Management", "subfield": "Conservation", "field": "Arts and Humanities"}
+{"id": "topic:T11675", "name": "Open Source Software Innovations", "subfield": "Computer Science Applications", "field": "Computer Science"}
+{"id": "topic:T11689", "name": "Adversarial Robustness in Machine Learning", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T11693", "name": "Cryptography and Residue Arithmetic", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T11697", "name": "Numerical Methods and Algorithms", "subfield": "Computational Theory and Mathematics", "field": "Computer Science"}
+{"id": "topic:T11710", "name": "Biomedical Text Mining and Ontologies", "subfield": "Health Informatics", "field": "Medicine"}
+{"id": "topic:T11714", "name": "Multimodal Machine Learning Applications", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T11721", "name": "Blood properties and coagulation", "subfield": "Hematology", "field": "Medicine"}
+{"id": "topic:T11734", "name": "Decision Support System Applications", "subfield": "Management Information Systems", "field": "Business, Management and Accounting"}
+{"id": "topic:T11741", "name": "Flexible and Reconfigurable Manufacturing Systems", "subfield": "Industrial and Manufacturing Engineering", "field": "Engineering"}
+{"id": "topic:T11757", "name": "Seismic Waves and Analysis", "subfield": "Geophysics", "field": "Earth and Planetary Sciences"}
+{"id": "topic:T11779", "name": "Higher Education and Employability", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T11793", "name": "Recreation, Leisure, Wilderness Management", "subfield": "Tourism, Leisure and Hospitality Management", "field": "Business, Management and Accounting"}
+{"id": "topic:T11799", "name": "Adhesion, Friction, and Surface Interactions", "subfield": "Mechanics of Materials", "field": "Engineering"}
+{"id": "topic:T11800", "name": "User Authentication and Security Systems", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T11801", "name": "Reservoir Engineering and Simulation Methods", "subfield": "Fuel Technology", "field": "Energy"}
+{"id": "topic:T11804", "name": "Quantum many-body systems", "subfield": "Condensed Matter Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T11810", "name": "Complex Systems and Decision Making", "subfield": "Management Science and Operations Research", "field": "Decision Sciences"}
+{"id": "topic:T11829", "name": "Mathematical Biology Tumor Growth", "subfield": "Modeling and Simulation", "field": "Mathematics"}
+{"id": "topic:T11875", "name": "Statistics Education and Methodologies", "subfield": "Statistics and Probability", "field": "Mathematics"}
+{"id": "topic:T11896", "name": "Opportunistic and Delay-Tolerant Networks", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T11901", "name": "Bayesian Methods and Mixture Models", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T11902", "name": "Intelligent Tutoring Systems and Adaptive Learning", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T11911", "name": "Spatial and Panel Data Analysis", "subfield": "Economics and Econometrics", "field": "Economics, Econometrics and Finance"}
+{"id": "topic:T11918", "name": "Forecasting Techniques and Applications", "subfield": "Management Science and Operations Research", "field": "Decision Sciences"}
+{"id": "topic:T11932", "name": "Wireless Body Area Networks", "subfield": "Biomedical Engineering", "field": "Engineering"}
+{"id": "topic:T11941", "name": "Power System Reliability and Maintenance", "subfield": "Safety, Risk, Reliability and Quality", "field": "Engineering"}
+{"id": "topic:T11975", "name": "Evolutionary Algorithms and Applications", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T11980", "name": "Human Mobility and Location-Based Analysis", "subfield": "Transportation", "field": "Social Sciences"}
+{"id": "topic:T12000", "name": "Systems Engineering Methodologies and Applications", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T12002", "name": "Computability, Logic, AI Algorithms", "subfield": "Computational Theory and Mathematics", "field": "Computer Science"}
+{"id": "topic:T12011", "name": "Insurance, Mortality, Demography, Risk Management", "subfield": "Demography", "field": "Social Sciences"}
+{"id": "topic:T12017", "name": "Recycling and Waste Management Techniques", "subfield": "Waste Management and Disposal", "field": "Environmental Science"}
+{"id": "topic:T12026", "name": "Explainable Artificial Intelligence (XAI)", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T12031", "name": "Speech and dialogue systems", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T12034", "name": "Digital and Cyber Forensics", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T12050", "name": "Optical Polarization and Ellipsometry", "subfield": "Atomic and Molecular Physics, and Optics", "field": "Physics and Astronomy"}
+{"id": "topic:T12056", "name": "Markov Chains and Monte Carlo Methods", "subfield": "Statistics and Probability", "field": "Mathematics"}
+{"id": "topic:T12060", "name": "Child Development and Digital Technology", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T12062", "name": "Approximation Theory and Sequence Spaces", "subfield": "Applied Mathematics", "field": "Mathematics"}
+{"id": "topic:T12063", "name": "Heat and Mass Transfer in Porous Media", "subfield": "Computational Mechanics", "field": "Engineering"}
+{"id": "topic:T12072", "name": "Machine Learning and Algorithms", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T12079", "name": "IoT Networks and Protocols", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T12100", "name": "Advanced Mathematical Modeling in Engineering", "subfield": "Applied Mathematics", "field": "Mathematics"}
+{"id": "topic:T12119", "name": "Linguistics and Discourse Analysis", "subfield": "Linguistics and Language", "field": "Social Sciences"}
+{"id": "topic:T12120", "name": "Air Quality Monitoring and Forecasting", "subfield": "Environmental Engineering", "field": "Environmental Science"}
+{"id": "topic:T12122", "name": "Physical Unclonable Functions (PUFs) and Hardware Security", "subfield": "Hardware and Architecture", "field": "Computer Science"}
+{"id": "topic:T12124", "name": "Engineering Education and Curriculum Development", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T12127", "name": "Software System Performance and Reliability", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T12153", "name": "Advanced Optical Sensing Technologies", "subfield": "Instrumentation", "field": "Physics and Astronomy"}
+{"id": "topic:T12157", "name": "Geochemistry and Geologic Mapping", "subfield": "Geochemistry and Petrology", "field": "Earth and Planetary Sciences"}
+{"id": "topic:T12162", "name": "Cellular Automata and Applications", "subfield": "Computational Theory and Mathematics", "field": "Computer Science"}
+{"id": "topic:T12176", "name": "Optimization and Packing Problems", "subfield": "Industrial and Manufacturing Engineering", "field": "Engineering"}
+{"id": "topic:T12179", "name": "Art Education and Development", "subfield": "Visual Arts and Performing Arts", "field": "Arts and Humanities"}
+{"id": "topic:T12203", "name": "Mobile Agent-Based Network Management", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T12205", "name": "Time Series Analysis and Forecasting", "subfield": "Signal Processing", "field": "Computer Science"}
+{"id": "topic:T12207", "name": "Assistive Technology in Communication and Mobility", "subfield": "Occupational Therapy", "field": "Health Professions"}
+{"id": "topic:T12216", "name": "Network Time Synchronization Technologies", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T12222", "name": "IoT-based Smart Home Systems", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T12238", "name": "Green IT and Sustainability", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T12275", "name": "Gender and Feminist Studies", "subfield": "Gender Studies", "field": "Social Sciences"}
+{"id": "topic:T12286", "name": "Erythrocyte Function and Pathophysiology", "subfield": "Physiology (medical)", "field": "Medicine"}
+{"id": "topic:T12288", "name": "Optimization and Search Problems", "subfield": "Theoretical Computer Science", "field": "Mathematics"}
+{"id": "topic:T12290", "name": "Human Motion and Animation", "subfield": "Computer Graphics and Computer-Aided Design", "field": "Computer Science"}
+{"id": "topic:T12292", "name": "Graph Theory and Algorithms", "subfield": "Computational Theory and Mathematics", "field": "Computer Science"}
+{"id": "topic:T12303", "name": "Tensor decomposition and applications", "subfield": "Computational Mathematics", "field": "Mathematics"}
+{"id": "topic:T12304", "name": "Radiative Heat Transfer Studies", "subfield": "Computational Mechanics", "field": "Engineering"}
+{"id": "topic:T12326", "name": "Network Packet Processing and Optimization", "subfield": "Hardware and Architecture", "field": "Computer Science"}
+{"id": "topic:T12338", "name": "Digital literacy in education", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T12367", "name": "Dental Trauma and Treatments", "subfield": "General Dentistry", "field": "Dentistry"}
+{"id": "topic:T12380", "name": "Authorship Attribution and Profiling", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T12392", "name": "Sharing Economy and Platforms", "subfield": "Marketing", "field": "Business, Management and Accounting"}
+{"id": "topic:T12404", "name": "Mathematical Approximation and Integration", "subfield": "Numerical Analysis", "field": "Mathematics"}
+{"id": "topic:T12423", "name": "Software Reliability and Analysis Research", "subfield": "Software", "field": "Computer Science"}
+{"id": "topic:T12450", "name": "Radio Astronomy Observations and Technology", "subfield": "Astronomy and Astrophysics", "field": "Physics and Astronomy"}
+{"id": "topic:T12451", "name": "Smart Grid and Power Systems", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T12479", "name": "Web Application Security Vulnerabilities", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T12481", "name": "Digital Accessibility for Disabilities", "subfield": "Human Factors and Ergonomics", "field": "Social Sciences"}
+{"id": "topic:T12488", "name": "Mental Health via Writing", "subfield": "Social Psychology", "field": "Psychology"}
+{"id": "topic:T12504", "name": "Mathematics and Applications", "subfield": "Geometry and Topology", "field": "Mathematics"}
+{"id": "topic:T12515", "name": "Gender and Technology in Education", "subfield": "Gender Studies", "field": "Social Sciences"}
+{"id": "topic:T12535", "name": "Machine Learning and Data Classification", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T12536", "name": "Topological and Geometric Data Analysis", "subfield": "Computational Theory and Mathematics", "field": "Computer Science"}
+{"id": "topic:T12592", "name": "Opinion Dynamics and Social Influence", "subfield": "Statistical and Nonlinear Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T12611", "name": "Neural Networks and Reservoir Computing", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T12615", "name": "Climate Change and Geoengineering", "subfield": "Global and Planetary Change", "field": "Environmental Science"}
+{"id": "topic:T12661", "name": "Iterative Methods for Nonlinear Equations", "subfield": "Numerical Analysis", "field": "Mathematics"}
+{"id": "topic:T12678", "name": "Themes in Literature Analysis", "subfield": "Literature and Literary Theory", "field": "Arts and Humanities"}
+{"id": "topic:T12727", "name": "Singular Perturbation, Asymptotics and Difference Schemes", "subfield": "Numerical Analysis", "field": "Mathematics"}
+{"id": "topic:T12740", "name": "Gait Recognition and Analysis", "subfield": "Biomedical Engineering", "field": "Engineering"}
+{"id": "topic:T12761", "name": "Data Stream Mining Techniques", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T12784", "name": "Modular Robots and Swarm Intelligence", "subfield": "Mechanical Engineering", "field": "Engineering"}
+{"id": "topic:T12799", "name": "Mobile and Web Applications", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T12801", "name": "Bluetooth and Wireless Communication Technologies", "subfield": "Computer Networks and Communications", "field": "Computer Science"}
+{"id": "topic:T12809", "name": "Contact Mechanics and Variational Inequalities", "subfield": "Computational Mechanics", "field": "Engineering"}
+{"id": "topic:T12814", "name": "Gaussian Processes and Bayesian Inference", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T12859", "name": "Cell Image Analysis Techniques", "subfield": "Biophysics", "field": "Biochemistry, Genetics and Molecular Biology"}
+{"id": "topic:T12884", "name": "Educational Assessment and Pedagogy", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T12892", "name": "Social Power and Status Dynamics", "subfield": "Sociology and Political Science", "field": "Social Sciences"}
+{"id": "topic:T12917", "name": "Astronomy and Astrophysical Research", "subfield": "Instrumentation", "field": "Physics and Astronomy"}
+{"id": "topic:T12923", "name": "Digital Image Processing Techniques", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T12941", "name": "Embedded Systems and FPGA Design", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T12948", "name": "Inclusion and Disability in Education and Sport", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T13034", "name": "Information Systems Education and Curriculum Development", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T13052", "name": "Molecular Communication and Nanonetworks", "subfield": "Biomedical Engineering", "field": "Engineering"}
+{"id": "topic:T13063", "name": "Education and experiences of immigrants and refugees", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T13071", "name": "Digital Storytelling and Education", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T13081", "name": "Digital Education and Society", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T13083", "name": "Advanced Text Analysis Techniques", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T13141", "name": "Statistical Methods and Applications", "subfield": "Statistics and Probability", "field": "Mathematics"}
+{"id": "topic:T13155", "name": "Digital Communication and Language", "subfield": "Linguistics and Language", "field": "Social Sciences"}
+{"id": "topic:T13274", "name": "Expert finding and Q&A systems", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T13283", "name": "Mental Health Research Topics", "subfield": "Experimental and Cognitive Psychology", "field": "Psychology"}
+{"id": "topic:T13286", "name": "Modeling and Simulation Systems", "subfield": "Modeling and Simulation", "field": "Mathematics"}
+{"id": "topic:T13292", "name": "Embedded Systems and FPGA Applications", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T13293", "name": "Engineering and Test Systems", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T13295", "name": "Safety Systems Engineering in Autonomy", "subfield": "Safety, Risk, Reliability and Quality", "field": "Engineering"}
+{"id": "topic:T13324", "name": "Scientific and Engineering Research Topics", "subfield": "Periodontics", "field": "Dentistry"}
+{"id": "topic:T13364", "name": "Digitalization, Law, and Regulation", "subfield": "Law", "field": "Social Sciences"}
+{"id": "topic:T13380", "name": "Sound Studies and Aurality", "subfield": "Cultural Studies", "field": "Social Sciences"}
+{"id": "topic:T13398", "name": "Data Analysis with R", "subfield": "Statistics and Probability", "field": "Mathematics"}
+{"id": "topic:T13420", "name": "Arduino and IoT Applications", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T13535", "name": "Wireless Sensor Networks and IoT", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T13629", "name": "Text Readability and Simplification", "subfield": "Linguistics and Language", "field": "Social Sciences"}
+{"id": "topic:T13643", "name": "Artificial Intelligence in Law", "subfield": "Law", "field": "Social Sciences"}
+{"id": "topic:T13674", "name": "Computer Science and Engineering", "subfield": "Artificial Intelligence", "field": "Computer Science"}
+{"id": "topic:T13682", "name": "Engineering Education and Pedagogy", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T13769", "name": "Fusion and Plasma Physics Studies", "subfield": "Statistical and Nonlinear Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T13806", "name": "Mathematical and Computational Methods", "subfield": "Modeling and Simulation", "field": "Mathematics"}
+{"id": "topic:T13827", "name": "Mechatronics Education and Applications", "subfield": "Mechanical Engineering", "field": "Engineering"}
+{"id": "topic:T13855", "name": "Aerospace Engineering and Control Systems", "subfield": "Aerospace Engineering", "field": "Engineering"}
+{"id": "topic:T13874", "name": "Information Architecture and Usability", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T13910", "name": "Computational and Text Analysis Methods", "subfield": "General Social Sciences", "field": "Social Sciences"}
+{"id": "topic:T13913", "name": "Blockchain Technology in Education and Learning", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T13999", "name": "Digital Rights Management and Security", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T14002", "name": "Art, Technology, and Culture", "subfield": "Visual Arts and Performing Arts", "field": "Arts and Humanities"}
+{"id": "topic:T14025", "name": "Educational Technology and Assessment", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T14074", "name": "Persona Design and Applications", "subfield": "Human-Computer Interaction", "field": "Computer Science"}
+{"id": "topic:T14098", "name": "Energy Efficiency in Computing", "subfield": "Hardware and Architecture", "field": "Computer Science"}
+{"id": "topic:T14165", "name": "Inflammation biomarkers and pathways", "subfield": "Immunology", "field": "Immunology and Microbiology"}
+{"id": "topic:T14254", "name": "Digital Media and Visual Art", "subfield": "Computer Graphics and Computer-Aided Design", "field": "Computer Science"}
+{"id": "topic:T14260", "name": "Impact of AI and Big Data on Business and Society", "subfield": "Management Science and Operations Research", "field": "Decision Sciences"}
+{"id": "topic:T14270", "name": "Simulation and Modeling Applications", "subfield": "Control and Systems Engineering", "field": "Engineering"}
+{"id": "topic:T14276", "name": "Power Systems and Technologies", "subfield": "Electrical and Electronic Engineering", "field": "Engineering"}
+{"id": "topic:T14280", "name": "Big Data Technologies and Applications", "subfield": "Information Systems and Management", "field": "Decision Sciences"}
+{"id": "topic:T14299", "name": "Complex Systems and Dynamics", "subfield": "Statistical and Nonlinear Physics", "field": "Physics and Astronomy"}
+{"id": "topic:T14330", "name": "Library Science and Information Systems", "subfield": "Information Systems", "field": "Computer Science"}
+{"id": "topic:T14335", "name": "Educational Robotics and Engineering", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T14339", "name": "Image Processing and 3D Reconstruction", "subfield": "Computer Vision and Pattern Recognition", "field": "Computer Science"}
+{"id": "topic:T14414", "name": "Artificial Intelligence in Education", "subfield": "Education", "field": "Social Sciences"}
+{"id": "topic:T14481", "name": "Renewable Energy and Sustainability", "subfield": "Renewable Energy, Sustainability and the Environment", "field": "Energy"}
+{"id": "topic:T14496", "name": "Educational Technology and E-Learning", "subfield": "Information Systems", "field": "Computer Science"}

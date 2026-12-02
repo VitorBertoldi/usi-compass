@@ -1,0 +1,500 @@
+{"id": "inst:I100066346", "name": "University of Stuttgart", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I102322142", "name": "Rutgers, The State University of New Jersey", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I102335020", "name": "Karlsruhe Institute of Technology", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I103163165", "name": "Florida State University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I103635307", "name": "University of California, Riverside", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I107077323", "name": "Worcester Polytechnic Institute", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I107639228", "name": "University of Notre Dame", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I107766831", "name": "NSF National Center for Atmospheric Research", "country": "US", "type": "facility", "is_international": true}
+{"id": "inst:I108290504", "name": "University of Pisa", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I110026055", "name": "Iscte – Instituto Universitário de Lisboa", "country": "PT", "type": "education", "is_international": true}
+{"id": "inst:I110120368", "name": "National Agency for New Technologies, Energy and Sustainable Economic Development", "country": "IT", "type": "government", "is_international": true}
+{"id": "inst:I110200422", "name": "Universidade Federal de Minas Gerais", "country": "BR", "type": "education", "is_international": true}
+{"id": "inst:I111979921", "name": "Northwestern University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I112859197", "name": "Università di Camerino", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I114090438", "name": "Goethe University Frankfurt", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I114112103", "name": "Leibniz University Hannover", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I114457229", "name": "University of Geneva", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I115592961", "name": "Jiangsu University", "country": "CN", "type": "education", "is_international": true}
+{"id": "inst:I115752224", "name": "University of Insubria", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I116067653", "name": "University of Rome Tor Vergata", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I1174212", "name": "University of Southern California", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I118118575", "name": "New Jersey Institute of Technology", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I118347636", "name": "Australian National University", "country": "AU", "type": "education", "is_international": true}
+{"id": "inst:I118501908", "name": "National Research University Higher School of Economics", "country": "RU", "type": "education", "is_international": true}
+{"id": "inst:I118564535", "name": "University of Bern", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I119003972", "name": "Roma Tre University", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I119439378", "name": "University of Verona", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I120156002", "name": "Boise State University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I121345201", "name": "Instituto de Engenharia de Sistemas e Computadores Investigação e Desenvolvimento", "country": "PT", "type": "nonprofit", "is_international": true}
+{"id": "inst:I121797337", "name": "Leiden University", "country": "NL", "type": "education", "is_international": true}
+{"id": "inst:I121883995", "name": "Johannes Kepler University of Linz", "country": "AT", "type": "education", "is_international": true}
+{"id": "inst:I122346577", "name": "University of Modena and Reggio Emilia", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I123387679", "name": "Uppsala University", "country": "SE", "type": "education", "is_international": true}
+{"id": "inst:I123946342", "name": "Binghamton University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I124055696", "name": "University of Copenhagen", "country": "DK", "type": "education", "is_international": true}
+{"id": "inst:I12449238", "name": "Université d'Orléans", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I125989756", "name": "Skolkovo Institute of Science and Technology", "country": "RU", "type": "education", "is_international": true}
+{"id": "inst:I126231945", "name": "Queen's University Belfast", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I126460647", "name": "Universidade Federal do Rio Grande", "country": "BR", "type": "education", "is_international": true}
+{"id": "inst:I12708293", "name": "SIB Swiss Institute of Bioinformatics", "country": "CH", "type": "nonprofit", "is_international": false}
+{"id": "inst:I1280536761", "name": "Ames Research Center", "country": "US", "type": "facility", "is_international": true}
+{"id": "inst:I1281378812", "name": "Oak Ridge Associated Universities", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I1286498122", "name": "Hoover Institution", "country": "US", "type": "facility", "is_international": true}
+{"id": "inst:I1286704778", "name": "Rutherford Appleton Laboratory", "country": "GB", "type": "facility", "is_international": true}
+{"id": "inst:I1286959531", "name": "United Nations", "country": "US", "type": "government", "is_international": true}
+{"id": "inst:I1287521167", "name": "Lockheed Martin (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I1289243028", "name": "Oak Ridge National Laboratory", "country": "US", "type": "facility", "is_international": true}
+{"id": "inst:I1290206253", "name": "Microsoft (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I129043915", "name": "University of Udine", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I1291425158", "name": "Google (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I1292875679", "name": "Commonwealth Scientific and Industrial Research Organisation", "country": "AU", "type": "government", "is_international": true}
+{"id": "inst:I1294504835", "name": "Marshall Space Flight Center", "country": "US", "type": "facility", "is_international": true}
+{"id": "inst:I1294671590", "name": "Centre National de la Recherche Scientifique", "country": "FR", "type": "government", "is_international": true}
+{"id": "inst:I129627893", "name": "University of Molise", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I129774422", "name": "University of Vienna", "country": "AT", "type": "education", "is_international": true}
+{"id": "inst:I130238516", "name": "University of Minnesota", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I130442723", "name": "Universidade Federal do Rio Grande do Sul", "country": "BR", "type": "education", "is_international": true}
+{"id": "inst:I1307098950", "name": "Salk Institute for Biological Studies", "country": "US", "type": "nonprofit", "is_international": true}
+{"id": "inst:I1308126019", "name": "National Oceanic and Atmospheric Administration", "country": "US", "type": "government", "is_international": true}
+{"id": "inst:I130828816", "name": "University of Leeds", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I1313323035", "name": "Russian Academy of Sciences", "country": "RU", "type": "government", "is_international": true}
+{"id": "inst:I13134134", "name": "Universidad de Cantabria", "country": "ES", "type": "education", "is_international": true}
+{"id": "inst:I131729948", "name": "University of Salerno", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I131827901", "name": "STMicroelectronics (Switzerland)", "country": "CH", "type": "company", "is_international": false}
+{"id": "inst:I1319660883", "name": "Technological Educational Institute of Western Greece", "country": "GR", "type": "education", "is_international": true}
+{"id": "inst:I1326498283", "name": "Institut national de recherche en sciences et technologies du numérique", "country": "FR", "type": "government", "is_international": true}
+{"id": "inst:I1329765538", "name": "Universities Space Research Association", "country": "US", "type": "nonprofit", "is_international": true}
+{"id": "inst:I1340728805", "name": "Ifo Institute for Economic Research", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I1341412227", "name": "IBM (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I1341640284", "name": "Centrum Wiskunde & Informatica", "country": "NL", "type": "facility", "is_international": true}
+{"id": "inst:I1342911587", "name": "Oracle (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I1343180700", "name": "Intel (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I1343551460", "name": "The University of Texas MD Anderson Cancer Center", "country": "US", "type": "healthcare", "is_international": true}
+{"id": "inst:I1343871089", "name": "Los Alamos National Laboratory", "country": "US", "type": "facility", "is_international": true}
+{"id": "inst:I13469542", "name": "Vrije Universiteit Brussel", "country": "BE", "type": "education", "is_international": true}
+{"id": "inst:I134820265", "name": "Consejo Superior de Investigaciones Científicas", "country": "ES", "type": "government", "is_international": true}
+{"id": "inst:I135140700", "name": "University of Bonn", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I135310074", "name": "University of Wisconsin–Madison", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I135428043", "name": "Cisco Systems (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I135598925", "name": "Kyushu University", "country": "JP", "type": "education", "is_international": true}
+{"id": "inst:I136199984", "name": "Harvard University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I138689650", "name": "University of Padua", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I138801177", "name": "University of Ulster", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I138938424", "name": "Università degli Studi della Tuscia", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I140717209", "name": "Indian Institute of Astrophysics", "country": "IN", "type": "facility", "is_international": true}
+{"id": "inst:I141584323", "name": "University of Hertfordshire", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I141596103", "name": "University of Lisbon", "country": "PT", "type": "education", "is_international": true}
+{"id": "inst:I142208455", "name": "VSB - Technical University of Ostrava", "country": "CZ", "type": "education", "is_international": true}
+{"id": "inst:I142444530", "name": "University of Trieste", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I142606810", "name": "Pacific Northwest National Laboratory", "country": "US", "type": "facility", "is_international": true}
+{"id": "inst:I145311948", "name": "Johns Hopkins University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I145847075", "name": "TU Wien", "country": "AT", "type": "education", "is_international": true}
+{"id": "inst:I145872427", "name": "Radboud University Nijmegen", "country": "NL", "type": "education", "is_international": true}
+{"id": "inst:I146655781", "name": "University of Liverpool", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I148283060", "name": "Lawrence Berkeley National Laboratory", "country": "US", "type": "facility", "is_international": true}
+{"id": "inst:I148297040", "name": "Netherlands Organisation for Applied Scientific Research", "country": "NL", "type": "nonprofit", "is_international": true}
+{"id": "inst:I149213910", "name": "University of Antwerp", "country": "BE", "type": "education", "is_international": true}
+{"id": "inst:I149461666", "name": "Ca' Foscari University of Venice", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I149768937", "name": "University of Namur", "country": "BE", "type": "education", "is_international": true}
+{"id": "inst:I15057530", "name": "Université de Bordeaux", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I150729083", "name": "Universidade de Brasília", "country": "BR", "type": "education", "is_international": true}
+{"id": "inst:I153267046", "name": "University of Kaiserslautern", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I153976015", "name": "University of Ljubljana", "country": "SI", "type": "education", "is_international": true}
+{"id": "inst:I154130895", "name": "University of Auckland", "country": "NZ", "type": "education", "is_international": true}
+{"id": "inst:I154338468", "name": "University of Fribourg", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I154387261", "name": "Vita-Salute San Raffaele University", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I154481106", "name": "AMS (Austria)", "country": "AT", "type": "company", "is_international": true}
+{"id": "inst:I155125353", "name": "Università Campus Bio-Medico", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I157485424", "name": "Korea Advanced Institute of Science and Technology", "country": "KR", "type": "education", "is_international": true}
+{"id": "inst:I157536573", "name": "Institut Pasteur", "country": "FR", "type": "nonprofit", "is_international": true}
+{"id": "inst:I15766117", "name": "University of Graz", "country": "AT", "type": "education", "is_international": true}
+{"id": "inst:I157696592", "name": "Universiti Malaysia Terengganu", "country": "MY", "type": "education", "is_international": true}
+{"id": "inst:I157725225", "name": "University of Illinois Urbana-Champaign", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I158438070", "name": "Universidad de La Laguna", "country": "ES", "type": "education", "is_international": true}
+{"id": "inst:I159650629", "name": "University of Sassari", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I16097986", "name": "Universitat de València", "country": "ES", "type": "education", "is_international": true}
+{"id": "inst:I160993911", "name": "Queensland University of Technology", "country": "AU", "type": "education", "is_international": true}
+{"id": "inst:I161593684", "name": "Stockholm University", "country": "SE", "type": "education", "is_international": true}
+{"id": "inst:I161675122", "name": "Cooperative Institute for Research in Environmental Sciences", "country": "US", "type": "facility", "is_international": true}
+{"id": "inst:I161941770", "name": "University of Lucerne", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I162096671", "name": "Universidad de Los Andes", "country": "CO", "type": "education", "is_international": true}
+{"id": "inst:I162148367", "name": "Pontificia Universidad Católica de Chile", "country": "CL", "type": "education", "is_international": true}
+{"id": "inst:I16285277", "name": "William & Mary", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I16337185", "name": "University of Sannio", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I163902620", "name": "Mount Allison University", "country": "CA", "type": "education", "is_international": true}
+{"id": "inst:I16391192", "name": "Tel Aviv University", "country": "IL", "type": "education", "is_international": true}
+{"id": "inst:I165143802", "name": "The University of Queensland", "country": "AU", "type": "education", "is_international": true}
+{"id": "inst:I165556055", "name": "Loyola University Maryland", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I166337079", "name": "Queen Mary University of London", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I168864056", "name": "Bilkent University", "country": "TR", "type": "education", "is_international": true}
+{"id": "inst:I169045520", "name": "Universidade Federal da Paraíba", "country": "BR", "type": "education", "is_international": true}
+{"id": "inst:I169046204", "name": "Universidad Autónoma de Nuevo León", "country": "MX", "type": "education", "is_international": true}
+{"id": "inst:I169381384", "name": "University of Groningen", "country": "NL", "type": "education", "is_international": true}
+{"id": "inst:I169556180", "name": "GSI Helmholtz Centre for Heavy Ion Research", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I170201317", "name": "University of Pittsburgh", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I170726198", "name": "University of Novi Sad", "country": "RS", "type": "education", "is_international": true}
+{"id": "inst:I170897317", "name": "Duke University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I171892758", "name": "Forschungszentrum Jülich", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I172446870", "name": "University of Cagliari", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I172675005", "name": "Nanyang Technological University", "country": "SG", "type": "education", "is_international": true}
+{"id": "inst:I173212132", "name": "Vilnius University", "country": "LT", "type": "education", "is_international": true}
+{"id": "inst:I173911158", "name": "Iowa State University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I174306211", "name": "Technion – Israel Institute of Technology", "country": "IL", "type": "education", "is_international": true}
+{"id": "inst:I176453806", "name": "University of Potsdam", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I177477856", "name": "Politecnico di Torino", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I177969490", "name": "University of Southern Denmark", "country": "DK", "type": "education", "is_international": true}
+{"id": "inst:I17974374", "name": "Universidade de São Paulo", "country": "BR", "type": "education", "is_international": true}
+{"id": "inst:I180437899", "name": "University of Bremen", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I180923762", "name": "University of Cologne", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I181233156", "name": "University of Oregon", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I181369854", "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I181391015", "name": "Universidade Estadual de Campinas (UNICAMP)", "country": "BR", "type": "education", "is_international": true}
+{"id": "inst:I181647926", "name": "University of Strathclyde", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I182083151", "name": "Universidad Rey Juan Carlos", "country": "ES", "type": "education", "is_international": true}
+{"id": "inst:I182534213", "name": "Universidade do Porto", "country": "PT", "type": "education", "is_international": true}
+{"id": "inst:I183067930", "name": "Shanghai Jiao Tong University", "country": "CN", "type": "education", "is_international": true}
+{"id": "inst:I183935753", "name": "King's College London", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I184558857", "name": "Royal Holloway University of London", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I184942183", "name": "University of Oslo", "country": "NO", "type": "education", "is_international": true}
+{"id": "inst:I1850255", "name": "University of Basel", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I185261750", "name": "University of Toronto", "country": "CA", "type": "education", "is_international": true}
+{"id": "inst:I186143895", "name": "Lehigh University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I186903577", "name": "University of Luxembourg", "country": "LU", "type": "education", "is_international": true}
+{"id": "inst:I187400657", "name": "South China Normal University", "country": "CN", "type": "education", "is_international": true}
+{"id": "inst:I188538660", "name": "University of Colorado Boulder", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I189158943", "name": "University of Milan", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I190082696", "name": "Durham University", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I190249584", "name": "Universität Innsbruck", "country": "AT", "type": "education", "is_international": true}
+{"id": "inst:I1902872", "name": "EURECOM", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I190752583", "name": "ParisTech", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I192455969", "name": "York University", "country": "CA", "type": "education", "is_international": true}
+{"id": "inst:I193223587", "name": "University of Trento", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I194019607", "name": "University of Ioannina", "country": "GR", "type": "education", "is_international": true}
+{"id": "inst:I19514445", "name": "Victor Chang Cardiac Research Institute", "country": "AU", "type": "nonprofit", "is_international": true}
+{"id": "inst:I195893171", "name": "Zuse Institute Berlin", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I19630809", "name": "Mario Negri Institute for Pharmacological Research", "country": "IT", "type": "nonprofit", "is_international": true}
+{"id": "inst:I19700959", "name": "Florida International University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I197323543", "name": "Johannes Gutenberg University Mainz", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I197809005", "name": "University of Campania \"Luigi Vanvitelli\"", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I19820366", "name": "Chinese Academy of Sciences", "country": "CN", "type": "government", "is_international": true}
+{"id": "inst:I19880235", "name": "Lomonosov Moscow State University", "country": "RU", "type": "education", "is_international": true}
+{"id": "inst:I19894307", "name": "Université de Montpellier", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I199525922", "name": "National Institutes of Natural Sciences", "country": "JP", "type": "facility", "is_international": true}
+{"id": "inst:I200284239", "name": "Universidade de Santiago de Compostela", "country": "ES", "type": "education", "is_international": true}
+{"id": "inst:I200332995", "name": "TU Dortmund University", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I200475212", "name": "The Graduate University for Advanced Studies, SOKENDAI", "country": "JP", "type": "education", "is_international": true}
+{"id": "inst:I200777214", "name": "National and Kapodistrian University of Athens", "country": "GR", "type": "education", "is_international": true}
+{"id": "inst:I20089843", "name": "Princeton University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I20121455", "name": "Bielefeld University", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I201448701", "name": "University of Washington", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I202276237", "name": "Medical University of Graz", "country": "AT", "type": "education", "is_international": true}
+{"id": "inst:I20231570", "name": "Peking University", "country": "CN", "type": "education", "is_international": true}
+{"id": "inst:I202697423", "name": "University of Zurich", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I203238179", "name": "Rhodes University", "country": "ZA", "type": "education", "is_international": true}
+{"id": "inst:I203339264", "name": "Université de Lyon", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I204250578", "name": "University of California, Irvine", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I204337017", "name": "Aarhus University", "country": "DK", "type": "education", "is_international": true}
+{"id": "inst:I204730241", "name": "Université Paris Cité", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I204778367", "name": "Norwegian University of Science and Technology", "country": "NO", "type": "education", "is_international": true}
+{"id": "inst:I205783295", "name": "Cornell University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I206895457", "name": "University of Siegen", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I206945453", "name": "Paderborn University", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I212119943", "name": "University of Victoria", "country": "CA", "type": "education", "is_international": true}
+{"id": "inst:I21250087", "name": "Charles University", "country": "CZ", "type": "education", "is_international": true}
+{"id": "inst:I21370196", "name": "Aristotle University of Thessaloniki", "country": "GR", "type": "education", "is_international": true}
+{"id": "inst:I21491767", "name": "Aix-Marseille Université", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I219193219", "name": "Purdue University West Lafayette", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I223822909", "name": "Heidelberg University", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I2250955327", "name": "Huawei Technologies (China)", "country": "CN", "type": "company", "is_international": true}
+{"id": "inst:I2277624104", "name": "Fondazione Bruno Kessler", "country": "IT", "type": "facility", "is_international": true}
+{"id": "inst:I2279609970", "name": "Université de Lille", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I23923803", "name": "University of Exeter", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I241749", "name": "University of Cambridge", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I24603500", "name": "University of Massachusetts Amherst", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I25112270", "name": "Universidade Federal de Pernambuco", "country": "BR", "type": "education", "is_international": true}
+{"id": "inst:I25217355", "name": "University of Pavia", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I255234318", "name": "Universidad de Zaragoza", "country": "ES", "type": "education", "is_international": true}
+{"id": "inst:I25974101", "name": "University of Würzburg", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I2610724", "name": "Chemnitz University of Technology", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I2738703131", "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives", "country": "FR", "type": "government", "is_international": true}
+{"id": "inst:I2746051580", "name": "Université Paris Sciences et Lettres", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I27577105", "name": "University College Cork", "country": "IE", "type": "education", "is_international": true}
+{"id": "inst:I277688954", "name": "Université Paris-Saclay", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I27804330", "name": "Brown University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I2799337515", "name": "Toronto Western Hospital", "country": "CA", "type": "healthcare", "is_international": true}
+{"id": "inst:I2799391451", "name": "University Hospital Bonn", "country": "DE", "type": "healthcare", "is_international": true}
+{"id": "inst:I2799502024", "name": "Royal Observatory of Belgium", "country": "BE", "type": "facility", "is_international": true}
+{"id": "inst:I2799713863", "name": "Leibniz Institute for Astrophysics Potsdam", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I2799829267", "name": "Simula Research Laboratory", "country": "NO", "type": "facility", "is_international": true}
+{"id": "inst:I2799905109", "name": "Kharkiv Institute of Physics and Technology", "country": "UA", "type": "facility", "is_international": true}
+{"id": "inst:I2800004676", "name": "Observatoire de Paris", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I2800191616", "name": "Maastricht University Medical Centre", "country": "NL", "type": "healthcare", "is_international": true}
+{"id": "inst:I2800512976", "name": "Czech Academy of Sciences, Astronomical Institute", "country": "CZ", "type": "facility", "is_international": true}
+{"id": "inst:I2800676788", "name": "Korea Astronomy and Space Science Institute", "country": "KR", "type": "facility", "is_international": true}
+{"id": "inst:I2800865746", "name": "Japan Aerospace Exploration Agency", "country": "JP", "type": "facility", "is_international": true}
+{"id": "inst:I2801049591", "name": "Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul", "country": "BR", "type": "education", "is_international": true}
+{"id": "inst:I2801081054", "name": "The Francis Crick Institute", "country": "GB", "type": "facility", "is_international": true}
+{"id": "inst:I2801112126", "name": "University Hospital of Bern", "country": "CH", "type": "healthcare", "is_international": false}
+{"id": "inst:I2801333002", "name": "Purdue University System", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I2801360556", "name": "CEA Paris-Saclay - Etablissement de Saclay", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I2802015276", "name": "Daresbury Laboratory", "country": "GB", "type": "facility", "is_international": true}
+{"id": "inst:I2802148964", "name": "Istituto Nazionale di Alta Matematica Francesco Severi", "country": "IT", "type": "nonprofit", "is_international": true}
+{"id": "inst:I2802229882", "name": "Centre Hospitalier Universitaire Vaudois", "country": "CH", "type": "healthcare", "is_international": false}
+{"id": "inst:I2802229908", "name": "Paul Scherrer Institute", "country": "CH", "type": "facility", "is_international": false}
+{"id": "inst:I2802236040", "name": "University of Colorado System", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I2802499160", "name": "IMDEA Networks", "country": "ES", "type": "facility", "is_international": true}
+{"id": "inst:I2802659125", "name": "Institut für Sonnenphysik", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I2802782265", "name": "Fondazione \"Ugo Bordoni\"", "country": "IT", "type": "facility", "is_international": true}
+{"id": "inst:I2803209242", "name": "University of California System", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I2809107791", "name": "Spanish National Centre for Cardiovascular Research", "country": "ES", "type": "facility", "is_international": true}
+{"id": "inst:I28407311", "name": "University of Manchester", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I2898391981", "name": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I29078338", "name": "Istituto Nazionale di Geofisica e Vulcanologia", "country": "IT", "type": "facility", "is_international": true}
+{"id": "inst:I2972652528", "name": "FHNW University of Applied Sciences and Arts Northwestern Switzerland", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I29770179", "name": "Budapest University of Technology and Economics", "country": "HU", "type": "education", "is_international": true}
+{"id": "inst:I3006985408", "name": "Jožef Stefan Institute", "country": "SI", "type": "facility", "is_international": true}
+{"id": "inst:I3018323443", "name": "Centre Hospitalier Universitaire de Bordeaux", "country": "FR", "type": "healthcare", "is_international": true}
+{"id": "inst:I31512782", "name": "Technische Universität Darmstadt", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I32021983", "name": "Christian-Albrechts-Universität zu Kiel", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I32597200", "name": "Ghent University", "country": "BE", "type": "education", "is_international": true}
+{"id": "inst:I32923980", "name": "Xilinx (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I32971472", "name": "Yale University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I33849332", "name": "University of Malaya", "country": "MY", "type": "education", "is_international": true}
+{"id": "inst:I34352273", "name": "Maastricht University", "country": "NL", "type": "education", "is_international": true}
+{"id": "inst:I35440088", "name": "ETH Zurich", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I35928602", "name": "Kyung Hee University", "country": "KR", "type": "education", "is_international": true}
+{"id": "inst:I36234482", "name": "University of Bristol", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I36258959", "name": "University of California San Diego", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I36522303", "name": "Universität Greifswald", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I39343248", "name": "Humboldt-Universität zu Berlin", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I39555362", "name": "University of Warwick", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I39804081", "name": "Sorbonne Université", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I40120149", "name": "University of Oxford", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I40347166", "name": "University of Chicago", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I4068193", "name": "University of Belgrade", "country": "RS", "type": "education", "is_international": true}
+{"id": "inst:I4092182", "name": "Graz University of Technology", "country": "AT", "type": "education", "is_international": true}
+{"id": "inst:I41455075", "name": "Universidade Federal de Campina Grande", "country": "BR", "type": "education", "is_international": true}
+{"id": "inst:I42014448", "name": "Sardar Vallabhbhai National Institute of Technology Surat", "country": "IN", "type": "education", "is_international": true}
+{"id": "inst:I4210085861", "name": "Laboratoire d'Intégration des Systèmes et des Technologies", "country": "FR", "type": "government", "is_international": true}
+{"id": "inst:I4210086115", "name": "Electrophysiology and Heart Modeling Institute", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210086977", "name": "Astrophysique, Instrumentation et Modélisation", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210087773", "name": "Luigi Sacco Hospital", "country": "IT", "type": "healthcare", "is_international": true}
+{"id": "inst:I4210087849", "name": "University of Rwanda", "country": "RW", "type": "education", "is_international": true}
+{"id": "inst:I4210087915", "name": "Massachusetts General Hospital", "country": "US", "type": "healthcare", "is_international": true}
+{"id": "inst:I4210088762", "name": "National Solar Observatory", "country": "US", "type": "facility", "is_international": true}
+{"id": "inst:I4210089474", "name": "Centro Cardiologico Monzino", "country": "IT", "type": "healthcare", "is_international": true}
+{"id": "inst:I4210090411", "name": "Google DeepMind (United Kingdom)", "country": "GB", "type": "company", "is_international": true}
+{"id": "inst:I4210091780", "name": "Institut National de la Transfusion Sanguine", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210091942", "name": "Institut Langevin", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210092021", "name": "Weierstrass Institute for Applied Analysis and Stochastics", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I4210092978", "name": "Laboratory of Excellence GR-Ex", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210094059", "name": "Kavli Institute for Particle Astrophysics and Cosmology", "country": "US", "type": "facility", "is_international": true}
+{"id": "inst:I4210094062", "name": "University Medical Center of the Johannes Gutenberg University Mainz", "country": "DE", "type": "healthcare", "is_international": true}
+{"id": "inst:I4210097099", "name": "Institut des Sciences de la Terre de Paris", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210097150", "name": "National Centre for Nuclear Research", "country": "PL", "type": "government", "is_international": true}
+{"id": "inst:I4210101743", "name": "Laboratoire d'Informatique, de Robotique et de Microélectronique de Montpellier", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210103272", "name": "Institut d'Astrophysique Spatiale", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210103661", "name": "Max Planck Institute for Astrophysics", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I4210103826", "name": "St. Petersburg Institute for Informatics and Automation", "country": "RU", "type": "facility", "is_international": true}
+{"id": "inst:I4210104335", "name": "Institute for Basic Science", "country": "KR", "type": "facility", "is_international": true}
+{"id": "inst:I4210106263", "name": "Emteq (United Kingdom)", "country": "GB", "type": "company", "is_international": true}
+{"id": "inst:I4210106918", "name": "Institute of Nuclear Physics, Polish Academy of Sciences", "country": "PL", "type": "facility", "is_international": true}
+{"id": "inst:I4210107060", "name": "DELL (Ireland)", "country": "IE", "type": "company", "is_international": true}
+{"id": "inst:I4210107353", "name": "NEC (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I4210109712", "name": "Max Planck Institute for Informatics", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I4210110037", "name": "Laboratoire de Mécanique, Modélisation & Procédés Propres", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210110652", "name": "RIKEN", "country": "JP", "type": "facility", "is_international": true}
+{"id": "inst:I4210111736", "name": "Czech Academy of Sciences, Institute of Plasma Physics", "country": "CZ", "type": "facility", "is_international": true}
+{"id": "inst:I4210112894", "name": "Ernst & Young (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I4210113215", "name": "IRCCS Ospedale Galeazzi - Sant'Ambrogio", "country": "IT", "type": "healthcare", "is_international": true}
+{"id": "inst:I4210113375", "name": "International Laser Center", "country": "SK", "type": "facility", "is_international": true}
+{"id": "inst:I4210113529", "name": "Jožef Stefan International Postgraduate School", "country": "SI", "type": "education", "is_international": true}
+{"id": "inst:I4210114179", "name": "Sonova (Switzerland)", "country": "CH", "type": "company", "is_international": false}
+{"id": "inst:I4210114355", "name": "Carnegie Robotics (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I4210114444", "name": "Meta (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I4210114974", "name": "IMEC", "country": "BE", "type": "nonprofit", "is_international": true}
+{"id": "inst:I4210116419", "name": "Max Planck Institute for Solar System Research", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I4210116480", "name": "Flanders Make (Belgium)", "country": "BE", "type": "company", "is_international": true}
+{"id": "inst:I4210116940", "name": "Don Carlo Gnocchi Foundation", "country": "IT", "type": "nonprofit", "is_international": true}
+{"id": "inst:I4210117258", "name": "BioTechMed-Graz", "country": "AT", "type": "facility", "is_international": true}
+{"id": "inst:I4210120578", "name": "Laboratoire d’études spatiales et d’instrumentation en astrophysique", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210122452", "name": "International Center for Relativistic Astrophysics", "country": "IT", "type": "facility", "is_international": true}
+{"id": "inst:I4210123126", "name": "Silicon Austria Labs (Austria)", "country": "AT", "type": "company", "is_international": true}
+{"id": "inst:I4210123892", "name": "Physikalisch-Meteorologisches Observatorium Davos", "country": "CH", "type": "facility", "is_international": false}
+{"id": "inst:I4210126328", "name": "IBM Research - Zurich", "country": "CH", "type": "facility", "is_international": false}
+{"id": "inst:I4210128565", "name": "CEA Paris-Saclay", "country": "FR", "type": "government", "is_international": true}
+{"id": "inst:I4210128689", "name": "Laboratoire de Mécanique et d’Acoustique", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210130874", "name": "Hospital Del Mar", "country": "ES", "type": "healthcare", "is_international": true}
+{"id": "inst:I4210131140", "name": "Universidad Privada Boliviana", "country": "BO", "type": "education", "is_international": true}
+{"id": "inst:I4210132444", "name": "Systems, Applications & Products in Data Processing (Germany)", "country": "DE", "type": "company", "is_international": true}
+{"id": "inst:I4210133214", "name": "IRCCS Ospedale San Raffaele", "country": "IT", "type": "healthcare", "is_international": true}
+{"id": "inst:I4210133814", "name": "Gilardoni Vittorio (Italy)", "country": "IT", "type": "company", "is_international": true}
+{"id": "inst:I4210134521", "name": "UniDistance Suisse", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I4210134795", "name": "Fortiss", "country": "DE", "type": "nonprofit", "is_international": true}
+{"id": "inst:I4210135511", "name": "AlbaNova", "country": "SE", "type": "facility", "is_international": true}
+{"id": "inst:I4210136145", "name": "Municipal Institute for Medical Research", "country": "ES", "type": "healthcare", "is_international": true}
+{"id": "inst:I4210136150", "name": "L3S Research Center", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I4210138034", "name": "HW Communications (United Kingdom)", "country": "GB", "type": "company", "is_international": true}
+{"id": "inst:I4210139461", "name": "Laboratoire d'Informatique de l'École Polytechnique", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210139716", "name": "Max Planck Institute for Plasma Physics", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I4210140035", "name": "NXP (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I4210140880", "name": "Cefriel", "country": "IT", "type": "nonprofit", "is_international": true}
+{"id": "inst:I4210140930", "name": "Thales (France)", "country": "FR", "type": "company", "is_international": true}
+{"id": "inst:I4210142337", "name": "Institute of Plasma Physics and Laser Microfusion", "country": "PL", "type": "facility", "is_international": true}
+{"id": "inst:I4210142724", "name": "Centrale Méditerranée", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I4210143063", "name": "Maxeler Technologies (United Kingdom)", "country": "GB", "type": "company", "is_international": true}
+{"id": "inst:I4210143116", "name": "Électricité de France (France)", "country": "FR", "type": "company", "is_international": true}
+{"id": "inst:I4210143797", "name": "Sony (Japan)", "country": "JP", "type": "company", "is_international": true}
+{"id": "inst:I4210144566", "name": "Laboratoire de l'Informatique du Parallélisme", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210145102", "name": "Institut Polytechnique de Paris", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I4210145385", "name": "Capital Region of Denmark", "country": "DK", "type": "government", "is_international": true}
+{"id": "inst:I4210146414", "name": "Altran (Italy)", "country": "IT", "type": "company", "is_international": true}
+{"id": "inst:I4210147097", "name": "Dutch Institute for Fundamental Energy Research", "country": "NL", "type": "facility", "is_international": true}
+{"id": "inst:I4210149612", "name": "National Cooperative for the Disposal of Radioactive Waste (Switzerland)", "country": "CH", "type": "company", "is_international": false}
+{"id": "inst:I4210150763", "name": "Gran Sasso Science Institute", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I4210155236", "name": "National Research Council", "country": "IT", "type": "nonprofit", "is_international": true}
+{"id": "inst:I4210155633", "name": "Astronomical Observatory", "country": "RS", "type": "facility", "is_international": true}
+{"id": "inst:I4210156109", "name": "Hospital del Mar Research Institute", "country": "ES", "type": "healthcare", "is_international": true}
+{"id": "inst:I4210158291", "name": "Laboratoire Jacques-Louis Lions", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210160382", "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Pisa", "country": "IT", "type": "facility", "is_international": true}
+{"id": "inst:I4210164122", "name": "NEC (Germany)", "country": "DE", "type": "company", "is_international": true}
+{"id": "inst:I4210165258", "name": "Laboratoire d'informatique de Nantes Atlantique", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210165452", "name": "Institut de Recherche en Astrophysique et Planétologie", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210166017", "name": "Institut de Mathématiques de Bordeaux", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4210166615", "name": "INESC TEC", "country": "PT", "type": "nonprofit", "is_international": true}
+{"id": "inst:I4210167297", "name": "IBM Research - Haifa", "country": "IL", "type": "facility", "is_international": true}
+{"id": "inst:I4387154409", "name": "Laboratoire de Physique et Chimie de l’Environnement et de l’Espace", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4387156368", "name": "Centro Alti Studi per la Difesa (CASD)", "country": "IT", "type": "government", "is_international": true}
+{"id": "inst:I4388891890", "name": "Krembil Brain Institute", "country": "CA", "type": "facility", "is_international": true}
+{"id": "inst:I4396570546", "name": "Instituto Federal de Educação Ciência e Tecnologia do Mato Grosso do Sul", "country": "BR", "type": "education", "is_international": true}
+{"id": "inst:I4405258862", "name": "Université de Toulouse", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I4405260170", "name": "Bitergia (Spain)", "country": "ES", "type": "company", "is_international": true}
+{"id": "inst:I4405261008", "name": "CARMEN: Modélisation et calculs pour l'électrophysiologie cardiaque", "country": "FR", "type": "facility", "is_international": true}
+{"id": "inst:I4405265031", "name": "Novo Nordisk Foundation Center for Stem Cell Medicine", "country": "DK", "type": "education", "is_international": true}
+{"id": "inst:I4405267757", "name": "Istituto Cardiocentro Ticino", "country": "CH", "type": "healthcare", "is_international": false}
+{"id": "inst:I4405268458", "name": "ExtreMe Matter Institute EMMI", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I4405268836", "name": "Earthquake Research Institute, University of Tokyo", "country": "JP", "type": "facility", "is_international": true}
+{"id": "inst:I4405269544", "name": "Jülich Supercomputing Centre", "country": "DE", "type": "facility", "is_international": true}
+{"id": "inst:I4405269892", "name": "Ethereum Foundation", "country": "CH", "type": "nonprofit", "is_international": false}
+{"id": "inst:I4405277765", "name": "Temasek Laboratories", "country": "SG", "type": "facility", "is_international": true}
+{"id": "inst:I4405277871", "name": "Temasek Laboratories @ SUTD", "country": "SG", "type": "facility", "is_international": true}
+{"id": "inst:I4405277998", "name": "Temasek Laboratories@NTU", "country": "SG", "type": "facility", "is_international": true}
+{"id": "inst:I4405280660", "name": "Agensi Angkasa Malaysia", "country": "MY", "type": "government", "is_international": true}
+{"id": "inst:I4405280871", "name": "African Regional Centre for Space Science and Technology Education in English", "country": "NG", "type": "government", "is_international": true}
+{"id": "inst:I4405292983", "name": "Autism Spectrum Australia", "country": "AU", "type": "nonprofit", "is_international": true}
+{"id": "inst:I4405392", "name": "Boğaziçi University", "country": "TR", "type": "education", "is_international": true}
+{"id": "inst:I44260953", "name": "Heinrich Heine University Düsseldorf", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I45084792", "name": "University of Florence", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I45129253", "name": "University College London", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I45204951", "name": "University of Calabria", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I45643870", "name": "Pontifícia Universidade Católica do Rio Grande do Sul", "country": "BR", "type": "education", "is_international": true}
+{"id": "inst:I45711476", "name": "Obafemi Awolowo University", "country": "NG", "type": "education", "is_international": true}
+{"id": "inst:I46247651", "name": "University of Manitoba", "country": "CA", "type": "education", "is_international": true}
+{"id": "inst:I46597724", "name": "Poznań University of Technology", "country": "PL", "type": "education", "is_international": true}
+{"id": "inst:I47367911", "name": "United Kingdom Atomic Energy Authority", "country": "GB", "type": "government", "is_international": true}
+{"id": "inst:I47508984", "name": "Imperial College London", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I50357001", "name": "Universidad Carlos III de Madrid", "country": "ES", "type": "education", "is_international": true}
+{"id": "inst:I50702494", "name": "Milwaukee School of Engineering", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I50760025", "name": "Hangzhou Dianzi University", "country": "CN", "type": "education", "is_international": true}
+{"id": "inst:I51209816", "name": "Eskişehir Osmangazi University", "country": "TR", "type": "education", "is_international": true}
+{"id": "inst:I5124864", "name": "École Polytechnique Fédérale de Lausanne", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I51569856", "name": "Sultan Zainal Abidin University", "country": "MY", "type": "education", "is_international": true}
+{"id": "inst:I51601045", "name": "University of Bath", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I52099693", "name": "University of York", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I54157616", "name": "Swiss Finance Institute", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I55143463", "name": "University of Turin", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I55741626", "name": "Technical University of Crete", "country": "GR", "type": "education", "is_international": true}
+{"id": "inst:I56590836", "name": "Monash University", "country": "AU", "type": "education", "is_international": true}
+{"id": "inst:I57206974", "name": "New York University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I57664883", "name": "Ajou University", "country": "KR", "type": "education", "is_international": true}
+{"id": "inst:I57825437", "name": "University of Neuchâtel", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I57930482", "name": "Hiroshima City University", "country": "JP", "type": "education", "is_international": true}
+{"id": "inst:I58918642", "name": "Sofia University \"St. Kliment Ohridski\"", "country": "BG", "type": "education", "is_international": true}
+{"id": "inst:I59433898", "name": "Brunel University of London", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I60158472", "name": "Concordia University", "country": "CA", "type": "education", "is_international": true}
+{"id": "inst:I60668342", "name": "University of Regensburg", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I61641377", "name": "Universitatea Națională de Știință și Tehnologie Politehnica București", "country": "RO", "type": "education", "is_international": true}
+{"id": "inst:I61893789", "name": "TU Bergakademie Freiberg", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I62318514", "name": "University of Duisburg-Essen", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I62916508", "name": "Technical University of Munich", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I63772739", "name": "Florida Atlantic University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I63966007", "name": "Massachusetts Institute of Technology", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I66217453", "name": "Cadence Design Systems (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I66752286", "name": "University of Milano-Bicocca", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I66862912", "name": "Chalmers University of Technology", "country": "SE", "type": "education", "is_international": true}
+{"id": "inst:I66946132", "name": "University of Maryland, College Park", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I67031392", "name": "Carleton University", "country": "CA", "type": "education", "is_international": true}
+{"id": "inst:I70931966", "name": "Université de Montréal", "country": "CA", "type": "education", "is_international": true}
+{"id": "inst:I71267560", "name": "University of Naples Federico II", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I71920554", "name": "King Abdullah University of Science and Technology", "country": "SA", "type": "education", "is_international": true}
+{"id": "inst:I7454413", "name": "Centrale Lille Institut", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I74788687", "name": "Comenius University Bratislava", "country": "SK", "type": "education", "is_international": true}
+{"id": "inst:I74801974", "name": "The University of Tokyo", "country": "JP", "type": "education", "is_international": true}
+{"id": "inst:I74973139", "name": "Carnegie Mellon University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I75917431", "name": "Nara Institute of Science and Technology", "country": "JP", "type": "education", "is_international": true}
+{"id": "inst:I75951250", "name": "Freie Universität Berlin", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I76130692", "name": "Zhejiang University", "country": "CN", "type": "education", "is_international": true}
+{"id": "inst:I76245029", "name": "Ss. Cyril and Methodius University in Skopje", "country": "MK", "type": "education", "is_international": true}
+{"id": "inst:I76903346", "name": "University of Coimbra", "country": "PT", "type": "education", "is_international": true}
+{"id": "inst:I78037679", "name": "UiT The Arctic University of Norway", "country": "NO", "type": "education", "is_international": true}
+{"id": "inst:I78577930", "name": "Columbia University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I7876267", "name": "Open University of the Netherlands", "country": "NL", "type": "education", "is_international": true}
+{"id": "inst:I7882870", "name": "University of Glasgow", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I78978612", "name": "Yangzhou University", "country": "CN", "type": "education", "is_international": true}
+{"id": "inst:I79172759", "name": "Lantiq (Germany)", "country": "DE", "type": "company", "is_international": true}
+{"id": "inst:I79238269", "name": "Universidad de Sevilla", "country": "ES", "type": "education", "is_international": true}
+{"id": "inst:I79510175", "name": "Cardiff University", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I79576946", "name": "University of Pennsylvania", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I79891267", "name": "Singapore Management University", "country": "SG", "type": "education", "is_international": true}
+{"id": "inst:I80043", "name": "Institut Curie", "country": "FR", "type": "nonprofit", "is_international": true}
+{"id": "inst:I80606768", "name": "Universidad de Extremadura", "country": "ES", "type": "education", "is_international": true}
+{"id": "inst:I80849659", "name": "Instituto Nacional de Pesquisas Espaciais", "country": "BR", "type": "facility", "is_international": true}
+{"id": "inst:I80850581", "name": "Universidade Federal de Uberlândia", "country": "BR", "type": "education", "is_international": true}
+{"id": "inst:I8204097", "name": "Ludwig-Maximilians-Universität München", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I83019370", "name": "Eindhoven University of Technology", "country": "NL", "type": "education", "is_international": true}
+{"id": "inst:I83467386", "name": "IT University of Copenhagen", "country": "DK", "type": "education", "is_international": true}
+{"id": "inst:I83816512", "name": "University of Genoa", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I84218800", "name": "University of California, Davis", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I84884186", "name": "Newcastle University", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I858936495", "name": "ZHAW Zurich University of Applied Sciences", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I86519309", "name": "The University of Texas at Austin", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I865915315", "name": "Vrije Universiteit Amsterdam", "country": "NL", "type": "education", "is_international": true}
+{"id": "inst:I86897205", "name": "Athabasca University", "country": "CA", "type": "education", "is_international": true}
+{"id": "inst:I86987016", "name": "KTH Royal Institute of Technology", "country": "SE", "type": "education", "is_international": true}
+{"id": "inst:I875825670", "name": "National Institute for Astrophysics", "country": "IT", "type": "government", "is_international": true}
+{"id": "inst:I87653560", "name": "VTT Technical Research Centre of Finland", "country": "FI", "type": "nonprofit", "is_international": true}
+{"id": "inst:I885143765", "name": "ABB (Switzerland)", "country": "CH", "type": "company", "is_international": false}
+{"id": "inst:I887054487", "name": "MathWorks (United States)", "country": "US", "type": "company", "is_international": true}
+{"id": "inst:I887064364", "name": "University of Amsterdam", "country": "NL", "type": "education", "is_international": true}
+{"id": "inst:I887968799", "name": "RWTH Aachen University", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I8901234", "name": "Foundation for Research and Technology Hellas", "country": "GR", "type": "facility", "is_international": true}
+{"id": "inst:I8961855", "name": "Universidad Nacional Autónoma de México", "country": "MX", "type": "education", "is_international": true}
+{"id": "inst:I89864525", "name": "Universität Trier", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I904495901", "name": "Ruhr University Bochum", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I90671886", "name": "Epoka University", "country": "AL", "type": "education", "is_international": true}
+{"id": "inst:I909854389", "name": "London School of Economics and Political Science", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I91203450", "name": "University of Haifa", "country": "IL", "type": "education", "is_international": true}
+{"id": "inst:I91712215", "name": "Saarland University", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I921990950", "name": "University of Colorado Denver", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I922237871", "name": "Netherlands Institute for Radio Astronomy", "country": "NL", "type": "other", "is_international": true}
+{"id": "inst:I9360294", "name": "University of Bologna", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I93860229", "name": "Politecnico di Milano", "country": "IT", "type": "education", "is_international": true}
+{"id": "inst:I94509681", "name": "Technische Universität Braunschweig", "country": "DE", "type": "education", "is_international": true}
+{"id": "inst:I94624287", "name": "University of Twente", "country": "NL", "type": "education", "is_international": true}
+{"id": "inst:I95023434", "name": "University of KwaZulu-Natal", "country": "ZA", "type": "education", "is_international": true}
+{"id": "inst:I95457486", "name": "University of California, Berkeley", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I95674353", "name": "UCLouvain", "country": "BE", "type": "education", "is_international": true}
+{"id": "inst:I9617848", "name": "Universitat Politècnica de Catalunya", "country": "ES", "type": "education", "is_international": true}
+{"id": "inst:I96673099", "name": "Technical University of Denmark", "country": "DK", "type": "education", "is_international": true}
+{"id": "inst:I97018004", "name": "Stanford University", "country": "US", "type": "education", "is_international": true}
+{"id": "inst:I97188460", "name": "Nantes Université", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I9736820", "name": "École de Technologie Supérieure", "country": "CA", "type": "education", "is_international": true}
+{"id": "inst:I97565354", "name": "University of Lausanne", "country": "CH", "type": "education", "is_international": false}
+{"id": "inst:I98259816", "name": "Birkbeck, University of London", "country": "GB", "type": "education", "is_international": true}
+{"id": "inst:I98358874", "name": "Delft University of Technology", "country": "NL", "type": "education", "is_international": true}
+{"id": "inst:I98910050", "name": "ESPCI Paris", "country": "FR", "type": "education", "is_international": true}
+{"id": "inst:I99065089", "name": "Tsinghua University", "country": "CN", "type": "education", "is_international": true}
+{"id": "inst:I9927081", "name": "Aalto University", "country": "FI", "type": "education", "is_international": true}
+{"id": "inst:I99464096", "name": "KU Leuven", "country": "BE", "type": "education", "is_international": true}
+{"id": "inst:I99682543", "name": "University of Minho", "country": "PT", "type": "education", "is_international": true}

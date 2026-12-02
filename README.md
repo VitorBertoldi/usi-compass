@@ -55,6 +55,47 @@ Join an enrichment row or an authorship to its article with `pub_id`, and a fund
    and appear as non-USI; 13 matched articles have no recognised USI author; 8 articles have no year;
    a few partners may still be split across names.
 
+## Files ready for each database (`data/load/`)
+
+Built from `data/clean/` by `uv run python -m usi_compass.export.build_load_files`, following the data model of the proposal.
+**Each database owner only needs their own folder.**
+
+### `mongodb/`: the four collections
+
+| Collection | Docs | Content |
+| --- | --- | --- |
+| `departments` | 8 | `id, name, acronym, type, parent_id, description, website` |
+| `researchers` | 2,168 | 262 USI profiles (`person:…`) + 1,906 OpenAlex authors (`oa:…`): `full_name, is_usi, has_usi_profile, role, institute_id(s), affiliations, country, orcid, research_interests, biography, competence_areas, article_ids, article_count` |
+| `articles` | 1,279 | `title, year, type, venue, doi, abstract, keywords, topics[{id,name,field,score}]`, ordered `authors[{position, researcher_id, name, is_usi, partner_ids}]`, `institute_ids, partner_ids, partner_countries, has_openalex, cited_by_count, references, cited_by, author_count` |
+| `partner_institutions` | 500 | `id, name, country, type, ror, openalex_id, is_international` |
+
+`authors_source` says where an article's authors come from: `openalex` (with affiliations) or `usi_portal`
+(names only; `is_usi` is `null` for authors without a USI profile).
+
+### `neo4j/`: nodes and relationships
+
+| File | Rows | Becomes |
+| --- | --- | --- |
+| `nodes_departments`, `nodes_researchers`, `nodes_articles`, `nodes_partner_institutions`, `nodes_topics` | 8 / 2,168 / 1,279 / 500 / 445 | `(:Department)`, `(:Researcher)`, `(:Article)`, `(:PartnerInstitution)`, `(:Topic)` |
+| `rels_contains` | 7 | `(faculty)-[:CONTAINS]->(institute)` |
+| `rels_works_in` | 361 | `(researcher)-[:WORKS_IN {title}]->(department)` |
+| `rels_authored` | 4,982 | `(researcher)-[:AUTHORED {position, is_usi, partner_ids}]->(article)`: the affiliation *on that article* |
+| `rels_affiliated_with` | 1,851 | `(researcher)-[:AFFILIATED_WITH {article_ids, article_count}]->(institution)` |
+| `rels_cites` | 1,277 | `(article)-[:CITES]->(article)` |
+| `rels_about` | 3,060 | `(article)-[:ABOUT {score}]->(topic)` |
+
+### `elasticsearch/`: two indices
+
+| Index | Docs | Content |
+| --- | --- | --- |
+| `articles` | 1,279 | `title, abstract, keywords, topics, fields, year, type, venue, author_names, researcher_ids, usi_researcher_ids, institutes, partners, cited_by_count`, and `embedding_text` (title + abstract) to embed with `all-MiniLM-L6-v2` |
+| `researchers` | 2,168 | `full_name, is_usi, role, institutes, affiliations, research_interests, competence_areas, biography, article_titles` |
+
+Embeddings are not precomputed: WP3 generates them from `embedding_text` (785 articles have an abstract,
+the rest embed the title only).
+
+**Spark** can read the `mongodb/` files directly (`spark.read.json`) and save them as Parquet.
+
 ## Setup
 
 ```sh
