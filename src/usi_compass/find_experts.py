@@ -73,6 +73,38 @@ class ExportSources:
             key=lambda item: (-item[1], item[0]),
         )[:limit]
 
+    def related_articles(self, article_id: str, exclude_ids, limit: int = 5):
+        source = next(
+            (article for article in self.articles if article["id"] == article_id),
+            None,
+        )
+        if source is None:
+            return []
+
+        source_topics = set(source.get("topics") or [])
+        if not source_topics:
+            return []
+
+        excluded = set(exclude_ids) | {article_id}
+        matches = []
+
+        for article in self.articles:
+            if article["id"] in excluded:
+                continue
+
+            shared_topics = source_topics.intersection(article.get("topics") or [])
+            if shared_topics:
+                matches.append((article, sorted(shared_topics)))
+
+        matches.sort(
+            key=lambda match: (
+                -len(match[1]),
+                -(match[0].get("year") or 0),
+                match[0]["id"],
+            )
+        )
+        return matches[:limit]
+
 
 def find_experts(sources, topic: str, article_limit: int = 30):
     """Combine ranked articles, per-article USI authorships, and profiles."""

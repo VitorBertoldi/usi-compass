@@ -86,6 +86,33 @@ if page == "Researcher Profile":
         label = "publication" if shared_count == 1 else "publications"
         st.text(f"{name} · {shared_count} shared {label}")
 
+    st.subheader("Related articles")
+    publications_with_topics = [
+        article for article in publications if article.get("topics")
+    ]
+
+    if not publications_with_topics:
+        st.info("No publications with topic data are available for this researcher.")
+    else:
+        reference_id = st.selectbox(
+            "Find articles related to",
+            options=[article["id"] for article in publications_with_topics],
+            format_func=lambda article_id: articles_by_id[article_id]["title"],
+            key=f"related_article_{researcher_id}",
+        )
+        related = sources.related_articles(
+            reference_id,
+            exclude_ids=profile.get("article_ids") or [],
+        )
+
+        if not related:
+            st.info("No other articles share topics with this publication.")
+
+        for article, shared_topics in related:
+            year = article.get("year")
+            st.text(f"{article['title']} ({year})" if year else article["title"])
+            st.caption("Shared topics: " + ", ".join(shared_topics))
+
     st.stop()
 
 st.title("Find Experts")
