@@ -108,8 +108,13 @@ class ExportSources:
 
 def find_experts(sources, topic: str, article_limit: int = 30):
     """Combine ranked articles, per-article USI authorships, and profiles."""
+    return rank_experts(sources, sources.search_articles(topic, article_limit))
+
+
+def rank_experts(sources, articles):
+    """Rank USI authors by their contributions to the supplied articles."""
     matches = defaultdict(list)
-    for article in sources.search_articles(topic, article_limit):
+    for article in articles:
         for researcher_id in sources.usi_authors(article["id"]):
             matches[researcher_id].append(article)
 
