@@ -1,8 +1,11 @@
 """Fold duplicate portal entries of the same article into one record.
 
 The USI portal sometimes lists one article twice (e.g. once per USI author who registered it).
-Two entries are the same article when they share a DOI, or the same title in the same year.
-Same title in different years is kept apart: usually a conference paper and its journal version.
+Two entries are the same article when they share a DOI, or the same title in the same year,
+or the same title, type and authors at most one year apart with no conflicting venue
+(a book listed twice, or an article listed at its online date and again at its print date).
+Otherwise the same title is kept apart: usually a conference paper and its journal version,
+or the same work presented at two different venues.
 """
 
 import re
@@ -38,10 +41,36 @@ def _group_duplicates(publications: list[Publication]) -> list[list[Publication]
             else:
                 first_index_by_key[key] = index
 
+    indexes_by_title: dict[str, list[int]] = {}
+    for index, publication in enumerate(publications):
+        indexes_by_title.setdefault(normalize_title(publication.title), []).append(index)
+    for indexes in indexes_by_title.values():
+        for position, first in enumerate(indexes):
+            for second in indexes[position + 1 :]:
+                if _same_work_other_year(publications[first], publications[second]):
+                    parent[find(second)] = find(first)
+
     groups: dict[int, list[Publication]] = {}
     for index, publication in enumerate(publications):
         groups.setdefault(find(index), []).append(publication)
     return list(groups.values())
+
+
+def _same_work_other_year(first: Publication, second: Publication) -> bool:
+    """Same title already known; also require same type and authors, close years and no conflicting venue."""
+    if first.year is None or second.year is None or abs(first.year - second.year) > 1:
+        return False
+    venues_conflict = bool(first.venue and second.venue and first.venue != second.venue)
+    return (
+        first.publication_type == second.publication_type
+        and _author_surnames(first) == _author_surnames(second)
+        and not venues_conflict
+    )
+
+
+def _author_surnames(publication: Publication) -> list[str]:
+    """USI portal names look like "Pezzè M.": the first word is the surname."""
+    return sorted(normalize_title(author.name).split()[0] for author in publication.authors if author.name.strip())
 
 
 def _merge(group: list[Publication]) -> Publication:
