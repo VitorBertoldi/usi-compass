@@ -74,8 +74,20 @@ if page == "Researcher Profile":
         year = article.get("year")
         st.text(f"{article['title']} ({year})" if year else article["title"])
 
+    st.subheader("Top co-authors")
+    coauthors = sources.coauthors(researcher_id)
+
+    if not coauthors:
+        st.info("No identified co-authors in the current dataset.")
+
+    for coauthor_id, shared_count in coauthors:
+        coauthor = sources.researcher_profile(coauthor_id)
+        name = coauthor["full_name"] if coauthor else coauthor_id
+        label = "publication" if shared_count == 1 else "publications"
+        st.text(f"{name} · {shared_count} shared {label}")
+
     st.stop()
-    
+
 st.title("Find Experts")
 st.caption("Prototype using local database exports. Results use keyword matching.")
 with st.form("expert_search"):

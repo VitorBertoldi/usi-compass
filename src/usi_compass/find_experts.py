@@ -17,11 +17,20 @@ class ExportSources:
     def __init__(self, load_directory: Path):
         self.articles = read_jsonl(load_directory / "elasticsearch/articles.jsonl")
         self.authors_by_article = defaultdict(set)
+        self.all_authors_by_article = defaultdict(set)
+        self.articles_by_researcher = defaultdict(set)
+
         for authorship in read_jsonl(load_directory / "neo4j/rels_authored.jsonl"):
-            if authorship["is_usi"] is True and authorship["researcher_id"]:
-                self.authors_by_article[authorship["article_id"]].add(
-                    authorship["researcher_id"]
-                )
+            researcher_id = authorship["researcher_id"]
+            if not researcher_id:
+                continue
+
+            article_id = authorship["article_id"]
+            self.all_authors_by_article[article_id].add(researcher_id)
+            self.articles_by_researcher[researcher_id].add(article_id)
+
+            if authorship["is_usi"] is True:
+                self.authors_by_article[article_id].add(researcher_id)
         self.profiles = {
             row["id"]: row
             for row in read_jsonl(load_directory / "mongodb/researchers.jsonl")
@@ -50,6 +59,19 @@ class ExportSources:
 
     def researcher_profile(self, researcher_id: str):
         return self.profiles.get(researcher_id)
+
+    def coauthors(self, researcher_id: str, limit: int = 10):
+        shared_counts = defaultdict(int)
+
+        for article_id in self.articles_by_researcher.get(researcher_id, ()):
+            for coauthor_id in self.all_authors_by_article[article_id]:
+                if coauthor_id != researcher_id:
+                    shared_counts[coauthor_id] += 1
+
+        return sorted(
+            shared_counts.items(),
+            key=lambda item: (-item[1], item[0]),
+        )[:limit]
 
 
 def find_experts(sources, topic: str, article_limit: int = 30):
