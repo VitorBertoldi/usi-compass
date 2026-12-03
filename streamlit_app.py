@@ -4,15 +4,78 @@ from pathlib import Path
 
 import streamlit as st
 
-from usi_compass.find_experts import ExportSources, find_experts
+from usi_compass.find_experts import ExportSources, find_experts, read_jsonl
 
 
 @st.cache_resource
 def load_sources():
     return ExportSources(Path(__file__).resolve().parent / "data" / "load")
 
+@st.cache_data
+def load_profile_articles():
+    path = Path(__file__).resolve().parent / "data" / "load" / "mongodb" / "articles.jsonl"
+    return {article["id"]: article for article in read_jsonl(path)}
 
-st.set_page_config(page_title="Find Experts | USI Research Explorer")
+
+st.set_page_config(page_title="USI Research Explorer")
+page = st.sidebar.radio("Explore", ["Find Experts", "Researcher Profile"])
+
+if page == "Researcher Profile":
+    st.title("Researcher Profile")
+    st.caption("Prototype using local database exports.")
+
+    try:
+        sources = load_sources()
+        articles_by_id = load_profile_articles()
+    except (OSError, ValueError, KeyError):
+        st.error("Unable to read the database exports from data/load.")
+        st.stop()
+
+    profiles = sorted(
+        (profile for profile in sources.profiles.values() if profile.get("is_usi")),
+        key=lambda profile: (profile["full_name"].casefold(), profile["id"]),
+    )
+    researcher_id = st.selectbox(
+        "Researcher",
+        options=[profile["id"] for profile in profiles],
+        format_func=lambda researcher_id: sources.profiles[researcher_id]["full_name"],
+        index=None,
+        placeholder="Select a researcher",
+    )
+    if researcher_id is None:
+        st.stop()
+
+    profile = sources.researcher_profile(researcher_id)
+    st.subheader(profile["full_name"])
+
+    if profile.get("role"):
+        st.write(profile["role"])
+    if profile.get("affiliations"):
+        st.caption(" · ".join(profile["affiliations"]))
+    if profile.get("biography"):
+        st.write(profile["biography"])
+    if profile.get("research_interests"):
+        st.markdown("**Research interests**")
+        st.write(profile["research_interests"])
+
+    publications = [
+        articles_by_id[article_id]
+        for article_id in dict.fromkeys(profile.get("article_ids") or [])
+        if article_id in articles_by_id
+    ]
+    publications.sort(
+        key=lambda article: (-(article.get("year") or 0), article["title"].casefold())
+    )
+
+    st.subheader(f"Publications ({len(publications)})")
+    if not publications:
+        st.info("No publications available for this researcher.")
+    for article in publications:
+        year = article.get("year")
+        st.text(f"{article['title']} ({year})" if year else article["title"])
+
+    st.stop()
+    
 st.title("Find Experts")
 st.caption("Prototype using local database exports. Results use keyword matching.")
 with st.form("expert_search"):
