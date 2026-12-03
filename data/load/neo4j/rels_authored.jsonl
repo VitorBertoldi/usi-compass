@@ -1706,7 +1706,6 @@
 {"researcher_id": "person:c5986968ad24d64f08ec78ec087b31ba", "article_id": "pub:18026", "position": 2, "is_usi": true, "partner_ids": []}
 {"researcher_id": "oa:A5022989275", "article_id": "pub:18030", "position": 1, "is_usi": true, "partner_ids": []}
 {"researcher_id": "person:c5986968ad24d64f08ec78ec087b31ba", "article_id": "pub:18030", "position": 2, "is_usi": true, "partner_ids": []}
-{"researcher_id": "person:4fcdc3b7f6e5a58050ee5b3a2b530ad6", "article_id": "pub:18033", "position": 1, "is_usi": true, "partner_ids": []}
 {"researcher_id": "oa:A5022989275", "article_id": "pub:18037", "position": 1, "is_usi": true, "partner_ids": []}
 {"researcher_id": "oa:A5047113035", "article_id": "pub:18037", "position": 2, "is_usi": true, "partner_ids": []}
 {"researcher_id": "person:c5986968ad24d64f08ec78ec087b31ba", "article_id": "pub:18037", "position": 3, "is_usi": true, "partner_ids": []}
@@ -1842,12 +1841,10 @@
 {"researcher_id": "oa:A5019202832", "article_id": "pub:18709", "position": 2, "is_usi": false, "partner_ids": ["inst:I219193219"]}
 {"researcher_id": "oa:A5016419713", "article_id": "pub:18709", "position": 3, "is_usi": false, "partner_ids": []}
 {"researcher_id": "person:9a52a2fdb8d3d26ec16fb1569b590909", "article_id": "pub:18709", "position": 4, "is_usi": true, "partner_ids": []}
+{"researcher_id": "oa:A5023391278", "article_id": "pub:18711", "position": 1, "is_usi": false, "partner_ids": ["inst:I35440088"]}
+{"researcher_id": "oa:A5040521001", "article_id": "pub:18711", "position": 2, "is_usi": false, "partner_ids": ["inst:I1326498283"]}
 {"researcher_id": "person:385ec98e41e4068a2f61ba6cdbf33c9d", "article_id": "pub:18711", "position": 3, "is_usi": true, "partner_ids": []}
 {"researcher_id": "person:9a52a2fdb8d3d26ec16fb1569b590909", "article_id": "pub:18711", "position": 4, "is_usi": true, "partner_ids": []}
-{"researcher_id": "oa:A5023391278", "article_id": "pub:18712", "position": 1, "is_usi": false, "partner_ids": ["inst:I35440088"]}
-{"researcher_id": "oa:A5040521001", "article_id": "pub:18712", "position": 2, "is_usi": false, "partner_ids": ["inst:I1326498283"]}
-{"researcher_id": "person:385ec98e41e4068a2f61ba6cdbf33c9d", "article_id": "pub:18712", "position": 3, "is_usi": true, "partner_ids": []}
-{"researcher_id": "person:9a52a2fdb8d3d26ec16fb1569b590909", "article_id": "pub:18712", "position": 4, "is_usi": true, "partner_ids": []}
 {"researcher_id": "oa:A5090455803", "article_id": "pub:18713", "position": 1, "is_usi": false, "partner_ids": ["inst:I202697423"]}
 {"researcher_id": "oa:A5055978377", "article_id": "pub:18713", "position": 2, "is_usi": true, "partner_ids": []}
 {"researcher_id": "oa:A5102817803", "article_id": "pub:18713", "position": 3, "is_usi": false, "partner_ids": ["inst:I202697423"]}
@@ -2407,8 +2404,6 @@
 {"researcher_id": "oa:A5058718588", "article_id": "pub:21412", "position": 1, "is_usi": true, "partner_ids": []}
 {"researcher_id": "person:3223bc268e596ea6174a6240811c101b", "article_id": "pub:21412", "position": 2, "is_usi": true, "partner_ids": []}
 {"researcher_id": "person:709a474459e7fe33e2849d0032614da6", "article_id": "pub:21412", "position": 3, "is_usi": true, "partner_ids": []}
-{"researcher_id": "person:3223bc268e596ea6174a6240811c101b", "article_id": "pub:21413", "position": 2, "is_usi": true, "partner_ids": []}
-{"researcher_id": "person:709a474459e7fe33e2849d0032614da6", "article_id": "pub:21413", "position": 12, "is_usi": true, "partner_ids": []}
 {"researcher_id": "person:3223bc268e596ea6174a6240811c101b", "article_id": "pub:21414", "position": 2, "is_usi": true, "partner_ids": []}
 {"researcher_id": "person:709a474459e7fe33e2849d0032614da6", "article_id": "pub:21414", "position": 3, "is_usi": true, "partner_ids": []}
 {"researcher_id": "oa:A5042176660", "article_id": "pub:21415", "position": 1, "is_usi": false, "partner_ids": ["inst:I4210131140"]}
@@ -2857,8 +2852,6 @@
 {"researcher_id": "person:763f3327a043b68aa6f83604d9f576b1", "article_id": "pub:23901", "position": 2, "is_usi": true, "partner_ids": []}
 {"researcher_id": "oa:A5036254733", "article_id": "pub:23901", "position": 3, "is_usi": false, "partner_ids": ["inst:I78037679"]}
 {"researcher_id": "person:e45d870d6c9d9871b8cf6493e73c0558", "article_id": "pub:23901", "position": 4, "is_usi": true, "partner_ids": []}
-{"researcher_id": "person:763f3327a043b68aa6f83604d9f576b1", "article_id": "pub:23902", "position": 2, "is_usi": true, "partner_ids": []}
-{"researcher_id": "person:e45d870d6c9d9871b8cf6493e73c0558", "article_id": "pub:23902", "position": 4, "is_usi": true, "partner_ids": []}
 {"researcher_id": "person:8bf7a374acb3ccca3ab4c316b163c1e5", "article_id": "pub:23903", "position": 1, "is_usi": true, "partner_ids": []}
 {"researcher_id": "person:bf6487cb66e9881168dc6ea248a111cf", "article_id": "pub:23903", "position": 2, "is_usi": true, "partner_ids": []}
 {"researcher_id": "person:763f3327a043b68aa6f83604d9f576b1", "article_id": "pub:23903", "position": 3, "is_usi": true, "partner_ids": []}

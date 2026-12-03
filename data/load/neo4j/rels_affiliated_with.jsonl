@@ -389,7 +389,7 @@
 {"researcher_id": "oa:A5023210944", "institution_id": "inst:I160993911", "article_ids": ["pub:35983"], "article_count": 1}
 {"researcher_id": "oa:A5023280930", "institution_id": "inst:I47367911", "article_ids": ["pub:70719"], "article_count": 1}
 {"researcher_id": "oa:A5023315647", "institution_id": "inst:I5124864", "article_ids": ["pub:70787", "pub:70790"], "article_count": 2}
-{"researcher_id": "oa:A5023391278", "institution_id": "inst:I35440088", "article_ids": ["pub:18712", "pub:18875", "pub:19147"], "article_count": 3}
+{"researcher_id": "oa:A5023391278", "institution_id": "inst:I35440088", "article_ids": ["pub:18711", "pub:18875", "pub:19147"], "article_count": 3}
 {"researcher_id": "oa:A5023450636", "institution_id": "inst:I1294671590", "article_ids": ["pub:16233"], "article_count": 1}
 {"researcher_id": "oa:A5023508114", "institution_id": "inst:I5124864", "article_ids": ["pub:16110"], "article_count": 1}
 {"researcher_id": "oa:A5023510098", "institution_id": "inst:I28407311", "article_ids": ["pub:24087"], "article_count": 1}
@@ -707,7 +707,7 @@
 {"researcher_id": "oa:A5040323736", "institution_id": "inst:I1850255", "article_ids": ["pub:18717", "pub:18719", "pub:18744"], "article_count": 3}
 {"researcher_id": "oa:A5040346731", "institution_id": "inst:I56590836", "article_ids": ["pub:67804"], "article_count": 1}
 {"researcher_id": "oa:A5040485614", "institution_id": "inst:I93860229", "article_ids": ["pub:36609"], "article_count": 1}
-{"researcher_id": "oa:A5040521001", "institution_id": "inst:I1326498283", "article_ids": ["pub:18712"], "article_count": 1}
+{"researcher_id": "oa:A5040521001", "institution_id": "inst:I1326498283", "article_ids": ["pub:18711"], "article_count": 1}
 {"researcher_id": "oa:A5040530124", "institution_id": "inst:I204778367", "article_ids": ["pub:67878"], "article_count": 1}
 {"researcher_id": "oa:A5040537120", "institution_id": "inst:I17974374", "article_ids": ["pub:24087"], "article_count": 1}
 {"researcher_id": "oa:A5040616937", "institution_id": "inst:I35440088", "article_ids": ["pub:40391"], "article_count": 1}
