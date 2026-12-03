@@ -35,7 +35,7 @@ graph LR
 | --- | --- | --- |
 | `Department` | 8 | `id, name, acronym, type` (`faculty` or `institute`) |
 | `Researcher` | 2,168 | `id, full_name, is_usi, has_usi_profile, role, country, orcid` |
-| `Article` | 1,279 | `id, title, year, type, venue, doi, cited_by_count, author_count, has_openalex` |
+| `Article` | 1,275 | `id, title, year, type, venue, doi, cited_by_count, author_count, has_openalex` |
 | `PartnerInstitution` | 500 | `id, name, country, type, is_international` |
 | `Topic` | 445 | `id, name, subfield, field` |
 
@@ -43,7 +43,7 @@ graph LR
 | --- | --- | --- |
 | `CONTAINS` | 7 | The faculty contains its institutes |
 | `WORKS_IN` | 361 | A USI researcher has a role in a department (`title`) |
-| `AUTHORED` | 4,978 | A researcher wrote an article, at `position`, with their affiliation **on that article** |
+| `AUTHORED` | 4,971 | A researcher wrote an article, at `position`, with their affiliation **on that article** |
 | `AFFILIATED_WITH` | 1,851 | A researcher appeared with an institution, on the articles listed in `article_ids` |
 | `CITES` | 1,277 | An article cites another article of our dataset |
 | `ABOUT` | 3,060 | An article is about a topic (`score` = OpenAlex confidence) |
@@ -204,7 +204,7 @@ Input: Michele Lanza
 
 ## Limits to mention with the results
 
-- Authorships and partner institutions exist only for the **1,020 of 1,279** articles matched in OpenAlex;
+- Authorships and partner institutions exist only for the **1,020 of 1,275** articles matched in OpenAlex;
   the other articles have no `AUTHORED` edges from OpenAlex authors, only from USI profiles.
 - Department queries (N3, N4) see only researchers with an institute role: 769 of the 1,020 matched articles
   can be linked to an institute.
