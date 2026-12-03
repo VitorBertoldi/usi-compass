@@ -1,0 +1,179 @@
+{
+  "function": "experts_for_topic",
+  "parameters": {
+    "text": "reinforcement learning"
+  },
+  "results": [
+    {
+      "id": "person:22abb1f1a1578d98f0ed4255fa5ca66b",
+      "full_name": "Paolo Tonella",
+      "role": "Full Professor",
+      "institutes": [
+        "Software Institute"
+      ],
+      "matching_articles": 3,
+      "examples": [
+        {
+          "id": "pub:59961",
+          "title": "Testing of Deep Reinforcement Learning agents with surrogate models",
+          "year": 2024
+        },
+        {
+          "id": "pub:58904",
+          "title": "Reinforcement learning for online testing of autonomous driving systems : a replication and extension study",
+          "year": 2024
+        },
+        {
+          "id": "pub:58900",
+          "title": "PCLA : a framework for testing autonomous agents in the CARLA simulator",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "id": "person:073c566a9c73722f96c67c73e0278854",
+      "full_name": "Matteo Biagiola",
+      "role": "Researcher",
+      "institutes": [
+        "Software Institute"
+      ],
+      "matching_articles": 2,
+      "examples": [
+        {
+          "id": "pub:59961",
+          "title": "Testing of Deep Reinforcement Learning agents with surrogate models",
+          "year": 2024
+        },
+        {
+          "id": "pub:58904",
+          "title": "Reinforcement learning for online testing of autonomous driving systems : a replication and extension study",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "person:2edd5d5695e5cb3ce10f0ead0fe15133",
+      "full_name": "Luca Maria Gambardella",
+      "role": "Full Professor",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "matching_articles": 2,
+      "examples": [
+        {
+          "id": "pub:36246",
+          "title": "Proximal policy optimization-based reinforcement learning and hybrid approaches to explore the cross array task optimal solution",
+          "year": 2023
+        },
+        {
+          "id": "pub:20220",
+          "title": "Vision-based Control of a Quadrotor in User Proximity: Mediated vs End-to-End Learning Approaches",
+          "year": 2019
+        }
+      ]
+    },
+    {
+      "id": "person:4fcdc3b7f6e5a58050ee5b3a2b530ad6",
+      "full_name": "Mauro Pezzè",
+      "role": "Full Professor",
+      "institutes": [],
+      "matching_articles": 2,
+      "examples": [
+        {
+          "id": "pub:17653",
+          "title": "AutoBlackTest: Automatic Black-Box Testing of Interactive Applications",
+          "year": 2012
+        },
+        {
+          "id": "pub:17730",
+          "title": "AutoBlackTest: a tool for automatic black-box testing",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "id": "oa:A5003810719",
+      "full_name": "Asad Ali Shahid",
+      "role": null,
+      "institutes": [],
+      "matching_articles": 1,
+      "examples": [
+        {
+          "id": "pub:36609",
+          "title": "Decentralized multi-agent control of a manipulator in continuous task learning",
+          "year": 2021
+        }
+      ]
+    },
+    {
+      "id": "oa:A5024420075",
+      "full_name": "Patrick Th. Eugster",
+      "role": null,
+      "institutes": [],
+      "matching_articles": 1,
+      "examples": [
+        {
+          "id": "pub:34448",
+          "title": "Train Once Apply Anywhere: Effective Scheduling for Network Functi",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "oa:A5033247681",
+      "full_name": "Pavel Chuprikov",
+      "role": null,
+      "institutes": [],
+      "matching_articles": 1,
+      "examples": [
+        {
+          "id": "pub:34448",
+          "title": "Train Once Apply Anywhere: Effective Scheduling for Network Functi",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "oa:A5036431261",
+      "full_name": "Dario Mantegazza",
+      "role": null,
+      "institutes": [],
+      "matching_articles": 1,
+      "examples": [
+        {
+          "id": "pub:20220",
+          "title": "Vision-based Control of a Quadrotor in User Proximity: Mediated vs End-to-End Learning Approaches",
+          "year": 2019
+        }
+      ]
+    },
+    {
+      "id": "oa:A5046585507",
+      "full_name": "Dario Piga",
+      "role": null,
+      "institutes": [],
+      "matching_articles": 1,
+      "examples": [
+        {
+          "id": "pub:36609",
+          "title": "Decentralized multi-agent control of a manipulator in continuous task learning",
+          "year": 2021
+        }
+      ]
+    },
+    {
+      "id": "oa:A5070186899",
+      "full_name": "Masoud Jamshidiyan Tehrani",
+      "role": null,
+      "institutes": [],
+      "matching_articles": 1,
+      "examples": [
+        {
+          "id": "pub:58900",
+          "title": "PCLA : a framework for testing autonomous agents in the CARLA simulator",
+          "year": 2025
+        }
+      ]
+    }
+  ]
+}

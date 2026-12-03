@@ -1,0 +1,106 @@
+{
+  "function": "hybrid_search",
+  "parameters": {
+    "text": "testing software with machine learning"
+  },
+  "results": [
+    {
+      "id": "pub:17030",
+      "score": 33.491,
+      "title": "An Introduction to Software Testing",
+      "year": 2006,
+      "type": "Journal Article",
+      "institutes": [],
+      "cited_by_count": 118
+    },
+    {
+      "id": "pub:17999",
+      "score": 32.461,
+      "title": "Testing Object Oriented Software",
+      "year": 2008,
+      "type": "Book chapter",
+      "institutes": [],
+      "cited_by_count": null
+    },
+    {
+      "id": "pub:36263",
+      "score": 30.777,
+      "title": "An annotation-based approach for finding bugs in neural network programs",
+      "year": 2023,
+      "type": "Journal Article",
+      "institutes": [
+        "Software Institute"
+      ],
+      "cited_by_count": 7
+    },
+    {
+      "id": "pub:17511",
+      "score": 30.244,
+      "title": "On the integration of software testing and formal analysis",
+      "year": 2012,
+      "type": "Book chapter",
+      "institutes": [],
+      "cited_by_count": null
+    },
+    {
+      "id": "pub:59966",
+      "score": 29.538,
+      "title": "Generating and detecting true ambiguity : a forgotten danger in DNN supervision testing",
+      "year": 2023,
+      "type": "Journal Article",
+      "institutes": [
+        "Software Institute"
+      ],
+      "cited_by_count": 21
+    },
+    {
+      "id": "pub:17994",
+      "score": 29.0,
+      "title": "Software Testing and Analysis: Process, Principles and Techniques",
+      "year": 2008,
+      "type": "Book",
+      "institutes": [],
+      "cited_by_count": null
+    },
+    {
+      "id": "pub:18033",
+      "score": 29.0,
+      "title": "Software Testing and Analysis: Process, Principles and Techniques",
+      "year": 2007,
+      "type": "Book",
+      "institutes": [],
+      "cited_by_count": null
+    },
+    {
+      "id": "pub:59959",
+      "score": 28.918,
+      "title": "Focused test generation for autonomous driving systems",
+      "year": 2024,
+      "type": "Journal Article",
+      "institutes": [
+        "Software Institute"
+      ],
+      "cited_by_count": 19
+    },
+    {
+      "id": "pub:59961",
+      "score": 28.698,
+      "title": "Testing of Deep Reinforcement Learning agents with surrogate models",
+      "year": 2024,
+      "type": "Journal Article",
+      "institutes": [
+        "Software Institute"
+      ],
+      "cited_by_count": 60
+    },
+    {
+      "id": "pub:17083",
+      "score": 27.838,
+      "title": "Compatibility and Regression Testing of COTS-Component-Based Software",
+      "year": 2007,
+      "type": "Article in conference proceedings",
+      "institutes": [],
+      "cited_by_count": 74
+    }
+  ]
+}

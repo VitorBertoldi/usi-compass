@@ -1,0 +1,108 @@
+{
+  "function": "semantic_search",
+  "parameters": {
+    "question": "how can computers understand human language?"
+  },
+  "results": [
+    {
+      "id": "pub:35924",
+      "score": 0.77,
+      "title": "Human languages in HCI beyond user interface localization",
+      "year": 2023,
+      "type": "Article in conference proceedings",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "cited_by_count": 6
+    },
+    {
+      "id": "pub:35900",
+      "score": 0.682,
+      "title": "Patterns of reading assistance for software users with varying reading skills",
+      "year": 2023,
+      "type": "Article in conference proceedings",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "cited_by_count": 5
+    },
+    {
+      "id": "pub:35816",
+      "score": 0.682,
+      "title": "Virtual CAT a multi-interface educational platform for algorithmic thinking assessment",
+      "year": 2024,
+      "type": "Journal Article",
+      "institutes": [],
+      "cited_by_count": 14
+    },
+    {
+      "id": "pub:968",
+      "score": 0.678,
+      "title": "Associative Language Descriptions",
+      "year": 2002,
+      "type": "Journal Article",
+      "institutes": [],
+      "cited_by_count": null
+    },
+    {
+      "id": "pub:70518",
+      "score": 0.663,
+      "title": "Neuron-Anchored Rule Extraction for Large Language Models via Contrastive Hierarchical Ablation",
+      "year": 2026,
+      "type": "Article in conference proceedings",
+      "institutes": [
+        "Computer Systems Institute"
+      ],
+      "cited_by_count": 3
+    },
+    {
+      "id": "pub:36419",
+      "score": 0.663,
+      "title": "Modelling assessment rubrics through Bayesian networks a pragmatic approach",
+      "year": 2022,
+      "type": "Journal Article",
+      "institutes": [],
+      "cited_by_count": 8
+    },
+    {
+      "id": "pub:70911",
+      "score": 0.652,
+      "title": "Modelling analogies and analogical reasoning connecting cognitive science theory and NLP research",
+      "year": 2026,
+      "type": "Journal Article",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "cited_by_count": 3
+    },
+    {
+      "id": "pub:36125",
+      "score": 0.649,
+      "title": "Future speech interfaces with sensors and machine intelligence",
+      "year": 2023,
+      "type": "Journal Article",
+      "institutes": [],
+      "cited_by_count": 5
+    },
+    {
+      "id": "pub:36245",
+      "score": 0.639,
+      "title": "Rubric-based learner modelling via noisy gates Bayesian networks for computational thinking skills assessment",
+      "year": 2023,
+      "type": "Journal Article",
+      "institutes": [],
+      "cited_by_count": 6
+    },
+    {
+      "id": "pub:35810",
+      "score": 0.639,
+      "title": "Collaborative software exploration with multimedia note taking in virtual reality",
+      "year": 2024,
+      "type": "Article in conference proceedings",
+      "institutes": [
+        "Software Institute"
+      ],
+      "cited_by_count": 3
+    }
+  ]
+}

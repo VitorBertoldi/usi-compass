@@ -19,6 +19,9 @@ ARTICLES_FILE = DOCUMENTS_DIR / "articles.jsonl"
 RESEARCHERS_FILE = DOCUMENTS_DIR / "researchers.jsonl"
 EMBEDDINGS_FILE = PROJECT_ROOT / "data" / "search" / "embeddings.npz"
 
+# Saved outputs of the example searches.
+RESULTS_DIR = PROJECT_ROOT / "results" / "elasticsearch"
+
 # Embedding model and the size of the vectors it produces.
 # Changing the model may change the size: rebuild vectors and indices afterwards.
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"

@@ -1,0 +1,100 @@
+{
+  "function": "similar_articles",
+  "parameters": {
+    "article_id": "pub:16275"
+  },
+  "results": [
+    {
+      "id": "pub:16295",
+      "score": 0.968,
+      "title": "Design of Fault Tolerant Network Interfaces for NoCs",
+      "year": 2011,
+      "type": "Article in conference proceedings",
+      "institutes": [],
+      "cited_by_count": 17
+    },
+    {
+      "id": "pub:6509",
+      "score": 0.876,
+      "title": "Online Task Remapping Strategies for Fault-tolerant Network-on-Chip Multiprocessors",
+      "year": 2011,
+      "type": "Conference proceedings",
+      "institutes": [],
+      "cited_by_count": 79
+    },
+    {
+      "id": "pub:16132",
+      "score": 0.86,
+      "title": "Yield Enhancement by Robust Application-specific Mapping on Network-on-Chips",
+      "year": 2009,
+      "type": "Article in conference proceedings",
+      "institutes": [],
+      "cited_by_count": 13
+    },
+    {
+      "id": "pub:16193",
+      "score": 0.837,
+      "title": "System Adaptivity and Fault-tolerance in NoC-based MPSoCs: The MADNESS Project Approach",
+      "year": 2012,
+      "type": "Article in conference proceedings",
+      "institutes": [],
+      "cited_by_count": 36
+    },
+    {
+      "id": "pub:16296",
+      "score": 0.832,
+      "title": "A Middleware Approach to Achieving Fault-tolerance of Kahn Process Networks on Networks-on-Chips Selected Papers from the International Workshop on Reconfigurable Communication-centric Systems on Chips (ReCoSoC'' 2010)",
+      "year": 2011,
+      "type": "Journal Article",
+      "institutes": [],
+      "cited_by_count": 14
+    },
+    {
+      "id": "pub:16330",
+      "score": 0.8,
+      "title": "A Security Monitoring Service for NoCs",
+      "year": 2008,
+      "type": "Article in conference proceedings",
+      "institutes": [],
+      "cited_by_count": 87
+    },
+    {
+      "id": "pub:16299",
+      "score": 0.799,
+      "title": "Enhancing Network-on-Chip Components to Support Security of Processing Elements",
+      "year": 2010,
+      "type": "Article in conference proceedings",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "cited_by_count": 25
+    },
+    {
+      "id": "pub:16283",
+      "score": 0.797,
+      "title": "A Configurable Monitoring Infrastructure for NoC-Based Architectures",
+      "year": 2013,
+      "type": "Journal Article",
+      "institutes": [],
+      "cited_by_count": 5
+    },
+    {
+      "id": "pub:16206",
+      "score": 0.794,
+      "title": "A system-level approach to adaptivity and fault-tolerance in NoC-based MPSoCs: The MADNESS project.",
+      "year": 2013,
+      "type": "Journal Article",
+      "institutes": [],
+      "cited_by_count": 20
+    },
+    {
+      "id": "pub:16308",
+      "score": 0.792,
+      "title": "A Task-aware Middleware for Fault-tolerance and Adaptivity of Kahn Process Networks on Network-on-Chip",
+      "year": 2010,
+      "type": "Article in conference proceedings",
+      "institutes": [],
+      "cited_by_count": 2
+    }
+  ]
+}

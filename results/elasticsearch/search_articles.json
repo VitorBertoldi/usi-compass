@@ -1,0 +1,199 @@
+{
+  "function": "search_articles",
+  "parameters": {
+    "text": "neural networks",
+    "year_from": 2015,
+    "types": [
+      "Journal Article"
+    ]
+  },
+  "results": [
+    {
+      "id": "pub:23901",
+      "score": 25.973,
+      "title": "Understanding Pooling in Graph Neural Networks",
+      "year": 2024,
+      "type": "Journal Article",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "cited_by_count": 218,
+      "highlight": {
+        "title": [
+          "Understanding Pooling in Graph <em>Neural</em> <em>Networks</em>"
+        ]
+      }
+    },
+    {
+      "id": "pub:22273",
+      "score": 24.455,
+      "title": "Transferability of spectral graph convolutional neural networks",
+      "year": 2021,
+      "type": "Journal Article",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "cited_by_count": 189,
+      "highlight": {
+        "abstract": [
+          "This paper focuses on spectral graph convolutional <em>neural</em> <em>networks</em> (ConvNets), where filters are defined as elementwise multiplication in the frequency"
+        ],
+        "title": [
+          "Transferability of spectral graph convolutional <em>neural</em> <em>networks</em>"
+        ]
+      }
+    },
+    {
+      "id": "pub:36306",
+      "score": 23.104,
+      "title": "Seizure localisation with attention-based graph neural networks",
+      "year": 2022,
+      "type": "Journal Article",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "cited_by_count": 42,
+      "highlight": {
+        "abstract": [
+          "We represent brain states as functional <em>networks</em> obtained from intracranial electroencephalography recordings, using correlation and the phase-locking",
+          "Our method is based on graph <em>neural</em> <em>networks</em> (GNNs) and the attention mechanism, two of the most significant advances in artificial intelligence in recent",
+          "Specifically, we train a GNN to distinguish between functional <em>networks</em> associated with interictal and ictal phases."
+        ],
+        "title": [
+          "Seizure localisation with attention-based graph <em>neural</em> <em>networks</em>"
+        ]
+      }
+    },
+    {
+      "id": "pub:36263",
+      "score": 21.894,
+      "title": "An annotation-based approach for finding bugs in neural network programs",
+      "year": 2023,
+      "type": "Journal Article",
+      "institutes": [
+        "Software Institute"
+      ],
+      "cited_by_count": 7,
+      "highlight": {
+        "abstract": [
+          "As <em>neural</em> <em>networks</em> are increasingly included as core components of safety–critical systems, developing effective testing techniques specialized for them",
+          "that these <em>neural</em>-<em>network</em> programs often have bugs too.",
+          "This paper presents aNNoTest: an approach to generating test inputs for <em>neural</em>-<em>network</em> programs.",
+          "We evaluated aNNoTest on 19 <em>neural</em>-<em>network</em> programs from Islam et al’s survey.",
+          "These results suggest that aNNoTest can be a valuable approach to finding widespread bugs in real-world <em>neural</em>-<em>network</em> programs."
+        ],
+        "title": [
+          "An annotation-based approach for finding bugs in <em>neural</em> <em>network</em> programs"
+        ]
+      }
+    },
+    {
+      "id": "pub:59963",
+      "score": 21.894,
+      "title": "An empirical study of fault localisation techniques for deep neural networks",
+      "year": 2025,
+      "type": "Journal Article",
+      "institutes": [
+        "Software Institute"
+      ],
+      "cited_by_count": 6,
+      "highlight": {
+        "abstract": [
+          "With the increased popularity of Deep <em>Neural</em> <em>Networks</em> (DNNs), increases also the need for tools to assist developers in the DNN implementation, testing"
+        ],
+        "title": [
+          "An empirical study of fault localisation techniques for deep <em>neural</em> <em>networks</em>"
+        ]
+      }
+    },
+    {
+      "id": "pub:35984",
+      "score": 20.805,
+      "title": "Modeling non-linear effects with neural networks in Relational Event Models",
+      "year": 2024,
+      "type": "Journal Article",
+      "institutes": [
+        "Institute of Computing"
+      ],
+      "cited_by_count": 11,
+      "highlight": {
+        "abstract": [
+          "Dynamic <em>networks</em> offer an insight of how relational systems evolve.",
+          "However, modeling these <em>networks</em> efficiently remains a challenge, primarily due to computational constraints, especially as the number of observed events",
+          "DREAM relies on <em>Neural</em> Additive Models to model non-linear effects, allowing each effect to be captured by an independent <em>neural</em> <em>network</em> .",
+          "This approach demonstrates the capability of DREAM in modeling dynamic <em>networks</em> and scaling to larger <em>networks</em>.",
+          "The model potential is further demonstrated by an examination of the patent citation <em>network</em>, which contains nearly 8 million nodes and 100 million events"
+        ],
+        "title": [
+          "Modeling non-linear effects with <em>neural</em> <em>networks</em> in Relational Event Models"
+        ]
+      }
+    },
+    {
+      "id": "pub:36143",
+      "score": 12.318,
+      "title": "Dynamic latent space relational event model",
+      "year": 2023,
+      "type": "Journal Article",
+      "institutes": [
+        "Institute of Computing"
+      ],
+      "cited_by_count": 19,
+      "highlight": {
+        "abstract": [
+          "Dynamic relational processes, such as e-mail exchanges, bank loans, and scientific citations, are important examples of dynamic <em>networks</em>, in which the",
+          "There are contexts where the <em>network</em> might be considered a reflection of underlying dynamics in some latent space, whereby nodes are associated with dynamic",
+          "We extend its application to dynamic <em>networks</em> by filtering the signal from a sequence of adjacency matrices and recovering the hidden movements."
+        ]
+      }
+    },
+    {
+      "id": "pub:23904",
+      "score": 12.002,
+      "title": "Sparse Graph Learning from Spatiotemporal Time Series",
+      "year": 2023,
+      "type": "Journal Article",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "cited_by_count": 47,
+      "highlight": {
+        "abstract": [
+          "Outstanding achievements of graph <em>neural</em> <em>networks</em> for spatiotemporal time series analysis show that relational constraints introduce an effective inductive",
+          "bias into <em>neural</em> forecasting architectures."
+        ]
+      }
+    },
+    {
+      "id": "pub:24047",
+      "score": 11.954,
+      "title": "Object-Centric Relational Representations for Image Generation",
+      "year": 2024,
+      "type": "Journal Article",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "cited_by_count": 0,
+      "highlight": {
+        "abstract": [
+          "The proposed conditioning framework is implemented by means of a <em>neural</em> <em>network</em> that learns to generate a 2D, multi-channel, layout mask of the objects"
+        ]
+      }
+    },
+    {
+      "id": "pub:14429",
+      "score": 11.088,
+      "title": "Failure Analysis and Prediction for Big-Data Systems",
+      "year": 2017,
+      "type": "Journal Article",
+      "institutes": [],
+      "cited_by_count": 59,
+      "highlight": {
+        "abstract": [
+          "Furthermore, we develop three on-line prediction models that can classify jobs and events into four classes upon arrival time, using independent or nested <em>Neural</em>",
+          "<em>Networks</em>."
+        ]
+      }
+    }
+  ]
+}
