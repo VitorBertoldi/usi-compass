@@ -1,7 +1,7 @@
 """Create the search indices and load all documents into Elasticsearch.
 
-Every run deletes and recreates both indices, so the result is always the same
-and documents are never duplicated. Article vectors must exist first (embeddings module).
+Every run deletes and recreates both indices and computes the article vectors again,
+so the result always matches the current data and documents are never duplicated.
 
 Run from the project root:
     uv run python -m usi_compass.es_search.load
@@ -9,19 +9,19 @@ Run from the project root:
 
 from collections.abc import Iterator
 
-import numpy as np
 from elasticsearch import ConnectionError as ESConnectionError
 from elasticsearch import Elasticsearch, helpers
 
 from usi_compass.es_search.config import (
     ARTICLES_FILE,
     ARTICLES_INDEX,
-    EMBEDDINGS_FILE,
     ES_URL,
     RESEARCHERS_FILE,
     RESEARCHERS_INDEX,
+    VECTOR_SIZE,
 )
 from usi_compass.es_search.documents import read_jsonl
+from usi_compass.es_search.embeddings import embed, load_model
 from usi_compass.es_search.mappings import (
     ARTICLES_MAPPING,
     INDEX_SETTINGS,
@@ -29,25 +29,15 @@ from usi_compass.es_search.mappings import (
 )
 
 
-def read_vectors() -> dict[str, list[float]]:
-    """Return the saved vectors as {article id: vector}."""
-    with np.load(EMBEDDINGS_FILE) as saved:
-        return {
-            str(doc_id): vector.tolist()
-            for doc_id, vector in zip(saved["ids"], saved["vectors"])
-        }
-
-
 def add_vectors(articles: list[dict]) -> None:
-    """Attach its vector to every article; stop if any article has none."""
-    vectors = read_vectors()
-    missing = [article["id"] for article in articles if article["id"] not in vectors]
-    if missing:
-        raise SystemExit(
-            f"{len(missing)} articles have no vector: run the embeddings module again."
-        )
-    for article in articles:
-        article["embedding"] = vectors[article["id"]]
+    """Compute the meaning vector of every article from its `embedding_text`."""
+    vectors = embed(load_model(), [article["embedding_text"] for article in articles])
+    # One vector per article, of the size the index expects: otherwise stop clearly.
+    expected = (len(articles), VECTOR_SIZE)
+    if vectors.shape != expected:
+        raise SystemExit(f"Got vectors of shape {vectors.shape}, expected {expected}.")
+    for article, vector in zip(articles, vectors, strict=True):
+        article["embedding"] = vector.tolist()
 
 
 def recreate_index(es: Elasticsearch, name: str, mapping: dict) -> None:
@@ -89,9 +79,6 @@ def connect() -> Elasticsearch:
 
 
 def main() -> None:
-    if not EMBEDDINGS_FILE.exists():
-        raise SystemExit(f"Missing {EMBEDDINGS_FILE}: run the embeddings module first.")
-
     es = connect()
 
     articles = read_jsonl(ARTICLES_FILE)

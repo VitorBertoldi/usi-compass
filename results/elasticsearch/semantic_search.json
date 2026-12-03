@@ -17,7 +17,7 @@
     },
     {
       "id": "pub:35900",
-      "score": 0.682,
+      "score": 0.683,
       "title": "Patterns of reading assistance for software users with varying reading skills",
       "year": 2023,
       "type": "Article in conference proceedings",
@@ -37,7 +37,7 @@
     },
     {
       "id": "pub:968",
-      "score": 0.678,
+      "score": 0.679,
       "title": "Associative Language Descriptions",
       "year": 2002,
       "type": "Journal Article",
@@ -66,7 +66,7 @@
     },
     {
       "id": "pub:70911",
-      "score": 0.652,
+      "score": 0.653,
       "title": "Modelling analogies and analogical reasoning connecting cognitive science theory and NLP research",
       "year": 2026,
       "type": "Journal Article",
@@ -77,12 +77,23 @@
     },
     {
       "id": "pub:36125",
-      "score": 0.649,
+      "score": 0.65,
       "title": "Future speech interfaces with sensors and machine intelligence",
       "year": 2023,
       "type": "Journal Article",
       "institutes": [],
       "cited_by_count": 5
+    },
+    {
+      "id": "pub:35810",
+      "score": 0.64,
+      "title": "Collaborative software exploration with multimedia note taking in virtual reality",
+      "year": 2024,
+      "type": "Article in conference proceedings",
+      "institutes": [
+        "Software Institute"
+      ],
+      "cited_by_count": 3
     },
     {
       "id": "pub:36245",
@@ -92,17 +103,6 @@
       "type": "Journal Article",
       "institutes": [],
       "cited_by_count": 6
-    },
-    {
-      "id": "pub:35810",
-      "score": 0.639,
-      "title": "Collaborative software exploration with multimedia note taking in virtual reality",
-      "year": 2024,
-      "type": "Article in conference proceedings",
-      "institutes": [
-        "Software Institute"
-      ],
-      "cited_by_count": 3
     }
   ]
 }

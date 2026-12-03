@@ -33,7 +33,7 @@
     },
     {
       "id": "pub:16193",
-      "score": 0.837,
+      "score": 0.836,
       "title": "System Adaptivity and Fault-tolerance in NoC-based MPSoCs: The MADNESS Project Approach",
       "year": 2012,
       "type": "Article in conference proceedings",
@@ -60,7 +60,7 @@
     },
     {
       "id": "pub:16299",
-      "score": 0.799,
+      "score": 0.798,
       "title": "Enhancing Network-on-Chip Components to Support Security of Processing Elements",
       "year": 2010,
       "type": "Article in conference proceedings",
@@ -89,7 +89,7 @@
     },
     {
       "id": "pub:16308",
-      "score": 0.792,
+      "score": 0.793,
       "title": "A Task-aware Middleware for Fault-tolerance and Adaptivity of Kahn Process Networks on Network-on-Chip",
       "year": 2010,
       "type": "Article in conference proceedings",

@@ -10,7 +10,7 @@
   "results": [
     {
       "id": "pub:23901",
-      "score": 25.973,
+      "score": 25.952,
       "title": "Understanding Pooling in Graph Neural Networks",
       "year": 2024,
       "type": "Journal Article",
@@ -26,7 +26,7 @@
     },
     {
       "id": "pub:22273",
-      "score": 24.455,
+      "score": 24.435,
       "title": "Transferability of spectral graph convolutional neural networks",
       "year": 2021,
       "type": "Journal Article",
@@ -45,7 +45,7 @@
     },
     {
       "id": "pub:36306",
-      "score": 23.104,
+      "score": 23.085,
       "title": "Seizure localisation with attention-based graph neural networks",
       "year": 2022,
       "type": "Journal Article",
@@ -66,7 +66,7 @@
     },
     {
       "id": "pub:36263",
-      "score": 21.894,
+      "score": 21.876,
       "title": "An annotation-based approach for finding bugs in neural network programs",
       "year": 2023,
       "type": "Journal Article",
@@ -89,7 +89,7 @@
     },
     {
       "id": "pub:59963",
-      "score": 21.894,
+      "score": 21.876,
       "title": "An empirical study of fault localisation techniques for deep neural networks",
       "year": 2025,
       "type": "Journal Article",
@@ -108,7 +108,7 @@
     },
     {
       "id": "pub:35984",
-      "score": 20.805,
+      "score": 20.788,
       "title": "Modeling non-linear effects with neural networks in Relational Event Models",
       "year": 2024,
       "type": "Journal Article",
