@@ -13,7 +13,7 @@ The record shapes are defined in `src/usi_compass/ingest/models.py`.
 | --- | --- | --- |
 | `departments.jsonl` | 8 (Faculty of Informatics + 7 institutes) | search.usi.ch |
 | `people.jsonl` | 262 USI researchers: 227 from the Informatics listing + 35 USI profiles linked from our articles (`faculty_role` = "Not listed in the Faculty of Informatics") | search.usi.ch |
-| `publications.jsonl` | 1,279 articles (81 duplicate portal entries merged; their IDs are kept in `merged_ids`) | search.usi.ch |
+| `publications.jsonl` | 1,275 articles (85 duplicate portal entries merged; their IDs are kept in `merged_ids`) | search.usi.ch |
 | `publication_enrichment.jsonl` | 1,020 articles matched in OpenAlex (690 by DOI, 330 by exact title): abstract (785), keywords, topics, citation count, author count | OpenAlex |
 | `topics.jsonl` | 445 topics | OpenAlex |
 | `citations.jsonl` | 1,277 citations between our articles | OpenAlex |
@@ -27,8 +27,10 @@ Join an enrichment row or an authorship to its article with `pub_id`, and a fund
 
 ### How the data was cleaned
 
-- **Duplicates:** two portal entries are one article when they share a DOI, or the same title in the same year.
-  Same title in different years stays separate (usually a conference paper and its journal version).
+- **Duplicates:** two portal entries are one article when they share a DOI, or the same title in the same year,
+  or the same title, type and authors at most one year apart with no conflicting venue (a book listed twice,
+  an article at its online and print date). Otherwise the same title stays separate (usually a conference
+  paper and its journal version, or one work presented at two venues).
   Each OpenAlex work is attached to one article only.
 - **USI's side:** USI, IDSIA, IRSOL, SUPSI and anything under USI in OpenAlex (e.g. the Institute for Research
   in Biomedicine) are never partners. A USI author's other affiliations are not partners either:
@@ -39,7 +41,7 @@ Join an enrichment row or an authorship to its article with `pub_id`, and a fund
 ### Shared rules for queries (everyone counts the same way)
 
 1. **Coverage:** authorships and partners exist only for the 1,020 articles matched in OpenAlex.
-   The other 259 are *unknown*, not "no external collaboration": use the 1,020 as denominator and say so.
+   The other 255 are *unknown*, not "no external collaboration": use the 1,020 as denominator and say so.
 2. **Departments:** an article belongs to an institute through its USI authors' institute roles.
    769 of the 1,020 matched articles can be linked to one of our 7 institutes (many PhD students have no institute role).
    Mention this coverage in department results (M3, M5, M7, N4).
@@ -70,7 +72,7 @@ Built from `data/clean/` by `uv run python -m usi_compass.export.build_load_file
 | --- | --- | --- |
 | `departments` | 8 | `id, name, acronym, type, parent_id, description, website` |
 | `researchers` | 2,168 | 262 USI profiles (`person:…`) + 1,906 OpenAlex authors (`oa:…`): `full_name, is_usi, has_usi_profile, role, institute_id(s), affiliations, country, orcid, research_interests, biography, competence_areas, article_ids, article_count` |
-| `articles` | 1,279 | `title, year, type, venue, doi, abstract, keywords, topics[{id,name,field,score}]`, ordered `authors[{position, researcher_id, name, is_usi, partner_ids}]`, `institute_ids, partner_ids, partner_countries, has_openalex, cited_by_count, references, cited_by, author_count` |
+| `articles` | 1,275 | `title, year, type, venue, doi, abstract, keywords, topics[{id,name,field,score}]`, ordered `authors[{position, researcher_id, name, is_usi, partner_ids}]`, `institute_ids, partner_ids, partner_countries, has_openalex, cited_by_count, references, cited_by, author_count` |
 | `partner_institutions` | 500 | `id, name, country, type, ror, openalex_id, is_international` |
 
 `authors_source` says where an article's authors come from: `openalex` (with affiliations) or `usi_portal`
@@ -80,10 +82,10 @@ Built from `data/clean/` by `uv run python -m usi_compass.export.build_load_file
 
 | File | Rows | Becomes |
 | --- | --- | --- |
-| `nodes_departments`, `nodes_researchers`, `nodes_articles`, `nodes_partner_institutions`, `nodes_topics` | 8 / 2,168 / 1,279 / 500 / 445 | `(:Department)`, `(:Researcher)`, `(:Article)`, `(:PartnerInstitution)`, `(:Topic)` |
+| `nodes_departments`, `nodes_researchers`, `nodes_articles`, `nodes_partner_institutions`, `nodes_topics` | 8 / 2,168 / 1,275 / 500 / 445 | `(:Department)`, `(:Researcher)`, `(:Article)`, `(:PartnerInstitution)`, `(:Topic)` |
 | `rels_contains` | 7 | `(faculty)-[:CONTAINS]->(institute)` |
 | `rels_works_in` | 361 | `(researcher)-[:WORKS_IN {title}]->(department)` |
-| `rels_authored` | 4,978 | `(researcher)-[:AUTHORED {position, is_usi, partner_ids}]->(article)`: the affiliation *on that article* |
+| `rels_authored` | 4,971 | `(researcher)-[:AUTHORED {position, is_usi, partner_ids}]->(article)`: the affiliation *on that article* |
 | `rels_affiliated_with` | 1,851 | `(researcher)-[:AFFILIATED_WITH {article_ids, article_count}]->(institution)` |
 | `rels_cites` | 1,277 | `(article)-[:CITES]->(article)` |
 | `rels_about` | 3,060 | `(article)-[:ABOUT {score}]->(topic)` |
@@ -92,7 +94,7 @@ Built from `data/clean/` by `uv run python -m usi_compass.export.build_load_file
 
 | Index | Docs | Content |
 | --- | --- | --- |
-| `articles` | 1,279 | `title, abstract, keywords, topics, fields, year, type, venue, author_names, researcher_ids, usi_researcher_ids, institutes, partners, cited_by_count`, and `embedding_text` (title + abstract) to embed with `all-MiniLM-L6-v2` |
+| `articles` | 1,275 | `title, abstract, keywords, topics, fields, year, type, venue, author_names, researcher_ids, usi_researcher_ids, institutes, partners, cited_by_count`, and `embedding_text` (title + abstract) to embed with `all-MiniLM-L6-v2` |
 | `researchers` | 2,168 | `full_name, is_usi, role, institutes, affiliations, research_interests, competence_areas, biography, article_titles` |
 
 Embeddings are not precomputed: WP3 generates them from `embedding_text` (785 articles have an abstract,
