@@ -1,6 +1,9 @@
 """Run with: uv run --with streamlit streamlit run streamlit_app.py"""
 
+import csv
 from collections import Counter
+from io import StringIO
+from html import escape
 from pathlib import Path
 
 import streamlit as st
@@ -29,6 +32,21 @@ def load_topic_catalogue():
     return catalogue
 
 
+def render_publication_table(rows, dimension):
+    st.table(rows)
+    output = StringIO()
+    writer = csv.DictWriter(output, fieldnames=[dimension, "Publications"])
+    writer.writeheader()
+    writer.writerows(rows)
+    st.download_button(
+        "Download CSV",
+        data=output.getvalue(),
+        file_name=f"publications-by-{dimension.lower()}.csv",
+        mime="text/csv",
+        icon=":material/download:",
+    )
+
+
 def open_profile(researcher_id):
     st.session_state["explore_page"] = "Researcher Profile"
     st.session_state["selected_researcher"] = researcher_id
@@ -50,68 +68,145 @@ st.markdown(
         max-width: 118rem;
         padding: 3rem clamp(1rem, 3vw, 3rem) 2rem;
     }
+    [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
+        background: #f4f6fa;
+    }
     .st-key-site_header {
-        border-bottom: 1px solid #b8beb2;
-        padding-bottom: .65rem;
+        border-bottom: 1px solid #cad4e5;
+        padding: .35rem 0 .85rem;
     }
     .st-key-site_header h1 {
-        font-size: clamp(1.15rem, 2vw, 1.45rem);
+        color: #172137;
+        font-size: clamp(1.65rem, 3vw, 2.6rem);
+        text-align: center;
+        font-weight: 700;
         letter-spacing: -.045em;
+        line-height: 1.08;
         padding: 0;
     }
+    .st-key-site_navigation {
+        width: fit-content;
+        max-width: 100%;
+        align-self: center;
+        margin-inline: auto;
+    }
     .st-key-site_header [data-testid="stButtonGroup"] {
-        justify-content: flex-end;
-        margin-left: auto;
+        justify-content: center;
+        margin-inline: auto;
         width: fit-content;
         max-width: 100%;
     }
-    .st-key-expert_detail h3,
-    .st-key-home_masthead h2 {
-        font-family: Georgia, "Times New Roman", serif;
-        font-weight: 400;
-        letter-spacing: -.045em;
+    .st-key-site_header [data-testid="stButtonGroup"] button[aria-pressed="true"] {
+        color: #253e96;
+        background: #e3eafe;
+        border-color: #aabce9;
     }
-    .st-key-home_masthead h2 {
-        color: #122729;
-        font-size: clamp(1.35rem, 2.2vw, 2.35rem);
-        padding: .15rem 0;
+    .st-key-profile_dashboard [class*="st-key-profile_panel_"] {
+        background: #fff;
+        border: 1px solid #cad4e5;
+        border-radius: .75rem;
+        padding: clamp(.85rem, 2vw, 1.5rem);
+        gap: .65rem;
     }
-    .st-key-search_panel {
-        padding: .15rem 0;
+    .st-key-profile_dashboard h2,
+    .st-key-profile_dashboard h3 {
+        padding-top: 0;
+    }
+    .st-key-profile_dashboard .profile-publication {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: baseline;
+        gap: .65rem;
+        border-top: 1px solid #e3e9f3;
+        padding-top: .6rem;
+    }
+    .profile-coauthor-count {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+        color: #34415b;
+    }
+    .st-key-profile_panel_coauthors button {
+        text-align: left;
+        justify-content: flex-start;
+    }
+    .st-key-profile_publication_actions {
+        margin-top: .8rem;
+        padding-top: .8rem;
+        border-top: 1px solid #e3e9f3;
+    }
+    .st-key-profile_dashboard .profile-publication time {
+        color: #4b586e;
+        font-size: .85rem;
+    }
+    .topic-chart-legend {
+        display: grid;
+        gap: .35rem;
+        padding: 0;
+        margin: .4rem 0;
+        list-style: none;
+    }
+    .topic-chart-legend li {
+        display: grid;
+        grid-template-columns: .55rem minmax(0, 1fr) auto;
+        align-items: baseline;
+        gap: .5rem;
+        font-size: .85rem;
+        color: #34415b;
+    }
+    .topic-chart-legend span:first-child {
+        width: .55rem;
+        height: .55rem;
+        border-radius: 50%;
+    }
+    .topic-chart-legend strong {
+        font-variant-numeric: tabular-nums;
+    }
+    .st-key-expert_detail h3 {
+        letter-spacing: -.035em;
     }
     .st-key-recent_publications {
         padding: .9rem 1rem;
-        border-top: 1px solid #b9c9bb;
-        background: #f7f7f2;
-        border-radius: .45rem;
+        border: 1px solid #cad4e5;
+        background: #fff;
+        border-radius: .6rem;
+        gap: .5rem;
+    }
+    .recent-publication-row {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: baseline;
+        gap: .75rem;
+        padding-top: .55rem;
+        border-top: 1px solid #e3e9f3;
+        font-size: .9rem;
+        line-height: 1.45;
+    }
+    .recent-publication-row time {
+        color: #4b586e;
+        font-size: .8rem;
+        font-variant-numeric: tabular-nums;
     }
     .st-key-recent_publications h3 {
         padding-top: 0;
     }
     .st-key-recent_publications a {
-        color: #183634;
-        text-decoration-color: #a5b7ad;
+        color: #243956;
+        text-decoration-color: #a3b5df;
         text-underline-offset: .2em;
     }
     .st-key-recent_publications a:hover,
     .st-key-recent_publications a:focus-visible {
-        text-decoration-color: #14766d;
-    }
-    .st-key-topic_picker {
-        padding: .7rem .85rem;
-        border: 1px solid #cad5ca;
-        border-radius: .5rem;
-        background: #f4f6f0;
+        text-decoration-color: #3156d4;
     }
     .st-key-expert_index,
     .st-key-expert_detail {
         padding: 1rem;
-        border-color: #abbab0;
+        border-color: #cad4e5;
         border-radius: .2rem;
     }
     .st-key-expert_index [data-testid="stRadio"] label:has(input:checked) {
-        background: #cbe7d2;
-        color: #122729;
+        background: #dce6ff;
+        color: #172137;
     }
     .st-key-expert_index [role="radiogroup"],
     .st-key-expert_index [data-testid="stRadio"] label:has(input) {
@@ -121,36 +216,15 @@ st.markdown(
     .st-key-expert_index [data-testid="stRadio"] label:has(input) {
         margin: 0;
         padding: .55rem;
-        border-bottom: 1px solid #abbab0;
+        border-bottom: 1px solid #cad4e5;
     }
     .st-key-expert_detail h3 {
         font-size: clamp(1.8rem, 3vw, 2.45rem);
         padding: 0;
     }
-    .st-key-topic_grid h3 {
-        padding-top: 0;
-    }
-    .st-key-topic_grid button {
-        position: relative;
-        overflow: hidden;
-        justify-content: flex-start;
-        align-items: center;
-        text-align: left;
-        min-height: 3rem;
-        padding: .55rem clamp(.65rem, 1.4vw, 1.1rem);
-        border-radius: .85rem;
-        border: 1px solid #aeb9ad;
-        color: #122729;
-        background: #eef0ea;
-        transition: border-color .18s, box-shadow .18s;
-    }
-    .st-key-topic_grid button [data-testid="stIconMaterial"] {
-        color: #14766d;
-        font-size: 1.55rem;
-    }
     .st-key-topic_preview {
-        background: #fbfaf6;
-        border: 1px solid #b9c9bb;
+        background: #ffffff;
+        border: 1px solid #cad4e5;
         border-radius: .85rem;
         padding: clamp(1rem, 2.2vw, 2rem);
     }
@@ -161,86 +235,79 @@ st.markdown(
         letter-spacing: -.045em;
         padding-top: 0;
     }
-    .st-key-topic_grid button[kind="primary"] {
-        background: #123a37;
-        border-color: #123a37;
-        color: #fffcf4;
-    }
-    .st-key-topic_grid button[kind="primary"] [data-testid="stIconMaterial"] {
-        color: #cbe7d2;
-    }
-    .st-key-topic_grid button[kind="primary"]:hover {
-        background: #245249;
-        color: #fffcf4;
-    }
     .st-key-catalog_summary {
-        padding: .55rem 1rem;
-        background: #eef0ea;
-        border-top: 1px solid #b9c9bb;
-        border-bottom: 1px solid #b9c9bb;
-        border-radius: .5rem;
+        padding: .1rem 0 .55rem;
     }
-    .st-key-catalog_summary [data-testid="stMetricValue"] {
-        font-size: 1.2rem;
+    .st-key-catalog_summary p {
+        font-size: .85rem;
+        margin: 0;
+        color: #4b586e;
+        line-height: 1.5;
     }
-    .st-key-catalog_summary [data-testid="stMetric"] {
-        display: flex;
-        flex-direction: row-reverse;
-        justify-content: flex-end;
-        align-items: center;
-        gap: .65rem;
+    .catalog-summary-label {
+        color: #253e96;
+        font-weight: 700;
+        margin-right: .7rem;
     }
-    .st-key-topic_grid button:hover,
-    .st-key-topic_grid button:focus-visible {
-        color: #123a37;
-        border-color: #437465;
-        box-shadow: inset 0 0 0 1px #437465;
+    .st-key-catalog_summary strong {
+        color: #172137;
+        font-size: .95rem;
+        font-variant-numeric: tabular-nums;
+        margin-right: .28em;
     }
-    .st-key-home_masthead {
-        background: transparent;
-        border: 0;
-        border-radius: 0;
-        border-bottom: 1px solid #b9c9bb;
-        padding: .65rem 0 1.15rem;
+    .st-key-catalog_search {
+        max-width: 40rem;
+        width: 100%;
+        align-self: center;
+        margin-inline: auto;
     }
     .st-key-catalog_search [data-testid="stHorizontalBlock"] {
-        gap: .35rem;
-        padding: .25rem;
-        background: #fcfcf8;
-        border: 1px solid #a9bbae;
-        border-radius: .75rem;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: .3rem;
+        padding: .15rem .25rem;
+        border: 1px solid #cad4e5;
+        background: #f4f6fa;
+        border-radius: .5rem;
+    }
+    .st-key-catalog_search [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+        width: auto;
+        min-width: 0;
+    }
+    .st-key-catalog_search [data-testid="stHorizontalBlock"]:focus-within {
+        border-color: #3156d4;
     }
     .st-key-catalog_search [data-testid="stTextInput"] [data-baseweb="input"] {
         background: transparent;
         border-color: transparent;
         box-shadow: none;
     }
-    .st-key-catalog_search [data-testid="stTextInput"] [data-baseweb="input"]:focus-within {
-        border-color: #14766d;
-    }
     .st-key-catalog_search input {
         background: transparent;
-        font-size: 1rem;
     }
     .st-key-catalog_search button {
-        color: #123a37;
-        background: #e0eee5;
+        color: #253e96;
+        background: #e3eafe;
         border-color: transparent;
-        border-radius: .35rem;
     }
     .st-key-researcher_list {
-        border-top: 3px solid #14766d;
-        padding-top: .55rem;
+        border: 1px solid #cad4e5;
+        border-radius: .6rem;
+        background: #fff;
+        padding: .8rem 1rem;
         gap: .5rem;
+    }
+    .st-key-researcher_list h3 {
+        padding-top: 0;
     }
     .st-key-researcher_list button {
         padding: .1rem 0;
         min-height: 1.85rem;
-        color: #122729;
+        color: #172137;
     }
     .st-key-researcher_list button:hover,
     .st-key-researcher_list button:focus-visible {
-        color: #14766d;
+        color: #3156d4;
     }
     .st-key-researcher_list button strong {
         font-size: clamp(1.02rem, 1.28vw, 1.32rem);
@@ -249,56 +316,159 @@ st.markdown(
     .st-key-researcher_list [data-testid="stCaptionContainer"] {
         margin-top: -.25rem;
     }
-    .st-key-topic_grid [data-testid="stButton"] button {
-        display: grid !important;
-        grid-template-columns: minmax(0, 1fr);
-        justify-items: stretch !important;
-        align-content: center;
-        min-height: 4.35rem;
-        padding: .65rem .85rem;
-        text-align: left !important;
+    /* Shared visual system: ink for hierarchy, blue for interaction. */
+    [data-testid="stAppViewContainer"] {
+        --paper: #f3f5f7;
+        --surface: #ffffff;
+        --ink: #16263a;
+        --muted: #495970;
+        --accent: #274fa5;
+        --tint: #e8effb;
+        --edge: #d7e0eb;
+        --display: Georgia, "Times New Roman", serif;
+        --body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: var(--paper);
+        color: var(--ink);
     }
-    .st-key-topic_grid [data-testid="stButton"] button > * {
-        width: 100% !important;
-        min-width: 0;
-        margin-inline: 0 !important;
-        justify-content: flex-start !important;
-        justify-self: stretch !important;
+    [data-testid="stHeader"] { background: #f3f5f7; }
+    [data-testid="stMainBlockContainer"] {
+        max-width: 112rem;
+        padding-top: 3.35rem;
+        font-family: var(--body);
     }
-    .st-key-topic_grid button [data-testid="stMarkdownContainer"] {
-        width: 100% !important;
-        text-align: left !important;
+    [data-testid="stMainBlockContainer"] :is(p, label, input, button) {
+        font-family: var(--body);
     }
-    .st-key-topic_grid button p {
-        text-align: left !important;
-        line-height: 1.25;
-        margin: 0;
+    [data-testid="stMainBlockContainer"] h3 {
+        color: var(--ink);
+        font-size: clamp(1.15rem, 1.55vw, 1.45rem);
+        line-height: 1.2;
+        letter-spacing: -.027em;
     }
-    .st-key-topic_grid button p + p {
-        margin-top: .26rem;
-        font-size: .83rem;
+    .st-key-site_header {
+        border-color: var(--edge);
+        padding: .4rem 0 1.15rem;
+        gap: .8rem;
     }
-    .st-key-topic_grid button strong {
-        font-size: clamp(.88rem, 1.1vw, 1.06rem);
-        letter-spacing: -.02em;
+    .st-key-site_header h1 {
+        color: var(--ink);
+        font-family: var(--display);
+        font-size: clamp(2rem, 4vw, 3.55rem);
+        font-weight: 400;
+        line-height: 1.04;
+        letter-spacing: -.065em;
     }
-    .st-key-topic_grid button[kind="primary"]:focus-visible {
-        color: #fffcf4;
+    [data-testid="stMainBlockContainer"] .st-key-topic_preview h3,
+    .st-key-profile_dashboard .st-key-profile_panel_identity :is(h2, h3) {
+        font-family: var(--display);
+        color: var(--ink);
+        font-size: clamp(1.75rem, 3vw, 2.65rem);
+        font-weight: 400;
+        line-height: 1.12;
+        letter-spacing: -.047em;
     }
-    .st-key-expert_publications {
-        border-top: 1px solid #abbab0;
-        padding-top: .7rem;
+    .st-key-profile_dashboard .st-key-profile_panel_identity {
+        background: #eaf0f8;
+        border-color: var(--edge);
+        border-left: 4px solid var(--accent);
+        padding: clamp(1.05rem, 2.4vw, 1.85rem);
+    }
+    .st-key-topic_preview,
+    .st-key-researcher_list,
+    .st-key-recent_publications,
+    .st-key-profile_dashboard [class*="st-key-profile_panel_"]:not(.st-key-profile_panel_identity) {
+        background: var(--surface);
+        border-color: var(--edge);
+        border-radius: .8rem;
+    }
+    .st-key-topic_preview,
+    .st-key-profile_panel_work {
+        box-shadow: 0 2px 5px #16263a0b;
+    }
+    .st-key-recent_publications,
+    .st-key-researcher_list,
+    .st-key-profile_dashboard .st-key-profile_panel_coauthors {
+        padding: 1rem clamp(.9rem, 1.45vw, 1.35rem);
+    }
+    .st-key-profile_dashboard .profile-publication,
+    .recent-publication-row,
+    .st-key-profile_publication_actions {
+        border-color: var(--edge);
+    }
+    .st-key-profile_dashboard .profile-publication,
+    .recent-publication-row {
+        padding-block: .6rem .15rem;
+        line-height: 1.5;
+    }
+    .st-key-catalog_search [data-testid="stHorizontalBlock"] {
+        background: var(--surface);
+        border-color: var(--edge);
+        border-radius: .65rem;
+    }
+    .st-key-catalog_search button {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #fff;
+    }
+    .st-key-catalog_search button:hover,
+    .st-key-catalog_search button:focus-visible {
+        background: #1e427f;
+        color: #fff;
+    }
+    [data-testid="stButtonGroup"] button[aria-pressed="true"],
+    .st-key-site_header [data-testid="stButtonGroup"] button[aria-pressed="true"] {
+        background: var(--tint);
+        border-color: #8ea7ce;
+        color: #1e427f;
+    }
+    .catalog-summary-label,
+    .st-key-profile_dashboard a,
+    .st-key-recent_publications a {
+        color: var(--accent);
+        text-decoration-color: #8ea7ce;
+    }
+    .st-key-profile_dashboard [data-testid="stCaptionContainer"] p,
+    .st-key-topic_preview [data-testid="stCaptionContainer"] p {
+        color: var(--muted);
+    }
+    .st-key-site_navigation {
+        margin-top: .85rem;
+    }
+    .st-key-profile_dashboard .st-key-profile_panel_identity {
+        background: var(--surface);
+        box-shadow: inset 0 3px 0 #e8effb;
+    }
+    .st-key-profile_panel_identity [data-testid="stCaptionContainer"] {
+        color: var(--muted);
+    }
+    .st-key-expert_index,
+    .st-key-expert_detail {
+        background: var(--surface);
+        border: 1px solid var(--edge);
+        border-radius: .8rem;
+    }
+    .expert-publication-row {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: .8rem;
+        border-bottom: 1px solid var(--edge);
+        padding: .35rem 0 .6rem;
+        line-height: 1.45;
+    }
+    .expert-publication-row time {
+        color: var(--muted);
+        font-size: .85rem;
     }
     </style>
     """,
     unsafe_allow_html=True,
 )
 
+saved_query = st.session_state.get("submitted_topic", "")
 with st.container(key="site_header"):
-    brand, navigation = st.columns([3, 2], vertical_alignment="center")
-    with brand:
-        st.title("USI Research Explorer")
-    with navigation:
+    st.markdown("<h1>USI Research Explorer</h1>", unsafe_allow_html=True)
+    search_slot = st.container()
+    with st.container(key="site_navigation"):
         page = st.segmented_control(
             "Page",
             ["Find Experts", "Researcher Profile"],
@@ -308,10 +478,23 @@ with st.container(key="site_header"):
             key="explore_page",
         )
 
-if page == "Researcher Profile":
-    st.header("Researcher Profile")
-    st.caption("Prototype using local database exports.")
+    if page == "Find Experts":
+        with search_slot, st.container(key="catalog_search"), st.form("expert_search", border=False):
+            search_col, action_col = st.columns([4, 1.25], vertical_alignment="center")
+            with search_col:
+                topic = st.text_input(
+                    "Research topic",
+                    value=saved_query,
+                    placeholder="Find experts by topic — e.g. machine learning",
+                    label_visibility="collapsed",
+                    key="expert_topic",
+                )
+            with action_col:
+                submitted = st.form_submit_button(
+                    "Search", icon=":material/arrow_forward:", icon_position="right", type="secondary", width="content"
+                )
 
+if page == "Researcher Profile":
     try:
         sources = load_sources()
         articles_by_id = load_profile_articles()
@@ -323,109 +506,225 @@ if page == "Researcher Profile":
         (profile for profile in sources.profiles.values() if profile.get("is_usi")),
         key=lambda profile: (profile["full_name"].casefold(), profile["id"]),
     )
-    researcher_id = st.selectbox(
-        "Researcher",
-        options=[profile["id"] for profile in profiles],
-        format_func=lambda researcher_id: sources.profiles[researcher_id]["full_name"],
-        index=None,
-        placeholder="Select a researcher",
-        key="selected_researcher",
-    )
-    if researcher_id is None:
-        st.stop()
+    with st.container(key="profile_dashboard"):
+        with st.container(key="profile_panel_identity"):
+            identity_col, picker_col = st.columns([3, 2], vertical_alignment="center")
+            with picker_col:
+                researcher_picker, sort_picker = st.columns([3, 2])
+                with sort_picker:
+                    order = st.selectbox(
+                        "Sort researchers",
+                        ["Name A–Z", "Name Z–A", "Most publications", "Fewest publications"],
+                        key="researcher_sort",
+                    )
+                counts = {
+                    profile["id"]: sum(
+                        article_id in articles_by_id
+                        for article_id in set(profile.get("article_ids") or [])
+                    )
+                    for profile in profiles
+                }
+                if order == "Name Z–A":
+                    profiles.reverse()
+                elif order in {"Most publications", "Fewest publications"}:
+                    profiles.sort(
+                        key=lambda profile: counts[profile["id"]],
+                        reverse=order == "Most publications",
+                    )
+                with researcher_picker:
+                    researcher_id = st.selectbox(
+                        "Researcher",
+                        options=[profile["id"] for profile in profiles],
+                        format_func=lambda researcher_id: (
+                            f"{sources.profiles[researcher_id]['full_name']} · {counts[researcher_id]:,}"
+                            if order in {"Most publications", "Fewest publications"}
+                            else sources.profiles[researcher_id]["full_name"]
+                        ),
+                        index=None,
+                        placeholder="Select a researcher",
+                        key="selected_researcher",
+                    )
+            if researcher_id is None:
+                with identity_col:
+                    st.header("Researcher Profile")
+                    st.caption("Choose a USI researcher to see their work and collaborations.")
+                st.stop()
 
-    profile = sources.researcher_profile(researcher_id)
-    st.subheader(profile["full_name"])
+            profile = sources.researcher_profile(researcher_id)
+            publications = [
+                articles_by_id[article_id]
+                for article_id in dict.fromkeys(profile.get("article_ids") or [])
+                if article_id in articles_by_id
+            ]
+            publications.sort(
+                key=lambda article: (-(article.get("year") or 0), article["title"].casefold())
+            )
 
-    if profile.get("role"):
-        st.write(profile["role"])
-    if profile.get("affiliations"):
-        st.caption(" · ".join(profile["affiliations"]))
-    if profile.get("biography"):
-        st.write(profile["biography"])
-    if profile.get("research_interests"):
-        st.markdown("**Research interests**")
-        st.write(profile["research_interests"])
+            coauthors = sources.coauthors(researcher_id)
 
-    publications = [
-        articles_by_id[article_id]
-        for article_id in dict.fromkeys(profile.get("article_ids") or [])
-        if article_id in articles_by_id
-    ]
-    publications.sort(
-        key=lambda article: (-(article.get("year") or 0), article["title"].casefold())
-    )
+            with identity_col:
+                st.caption("Researcher overview")
+                st.subheader(profile["full_name"])
+                identity = [profile.get("role"), " · ".join(profile.get("affiliations") or [])]
+                if any(identity):
+                    st.caption(" · ".join(value for value in identity if value))
+                st.markdown(f"**{len(publications):,}** publications in the catalogue")
 
-    st.subheader(f"Publications ({len(publications)})")
-    if not publications:
-        st.info("No publications available for this researcher.")
-    for article in publications:
-        year = article.get("year")
-        st.text(f"{article['title']} ({year})" if year else article["title"])
+            if profile.get("biography") or profile.get("research_interests"):
+                with st.expander(
+                    "Biography and research interests", key=f"profile_bio_{researcher_id}"
+                ):
+                    if profile.get("biography"):
+                        st.write(profile["biography"])
+                    if profile.get("research_interests"):
+                        st.markdown("**Research interests**")
+                        st.write(profile["research_interests"])
 
-    st.subheader("Top co-authors")
-    coauthors = sources.coauthors(researcher_id)
+        main, sidebar = st.columns([2, 1])
+        with main, st.container(key="profile_panel_work"):
+            work_tab, related_tab = st.tabs(["Publications", "Related articles"])
+            with work_tab:
+                limit_key = f"profile_publication_limit_{researcher_id}"
+                title_key = f"profile_title_{researcher_id}"
+                year_key = f"profile_year_{researcher_id}"
+                can_reset = False
+                if publications:
+                    filter_col, year_col = st.columns([3, 1])
+                    with filter_col:
+                        title_filter = st.text_input(
+                            "Filter by title", placeholder="Type part of a title",
+                            key=title_key,
+                            on_change=st.session_state.pop, args=(limit_key, None),
+                        ).strip().casefold()
+                    with year_col:
+                        years = sorted({article["year"] for article in publications if article.get("year")}, reverse=True)
+                        year_filter = st.selectbox(
+                            "Year", [None, *years],
+                            format_func=lambda year: "All years" if year is None else str(year),
+                            key=year_key,
+                            on_change=st.session_state.pop, args=(limit_key, None),
+                        )
+                    matching = [
+                        article for article in publications
+                        if title_filter in article["title"].casefold()
+                        and (year_filter is None or article.get("year") == year_filter)
+                    ]
+                    limit = st.session_state.get(limit_key, 10)
+                    visible = matching[:limit]
+                    can_reset = bool(st.session_state[title_key]) or year_filter is not None or limit > 10
+                    if matching:
+                        st.caption(f"Showing {len(visible)} of {len(matching)} · Newest first")
+                    else:
+                        st.info("No publications match these filters.")
+                else:
+                    matching = visible = []
+                    st.info("No publications available for this researcher.")
+                for article in visible:
+                    title = escape(article["title"])
+                    url = article.get("url") or ""
+                    if url.startswith("https://search.usi.ch/"):
+                        title = f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{title}</a>'
+                    year = article.get("year")
+                    date = f'<time datetime="{int(year)}">{int(year)}</time>' if year else ""
+                    st.markdown(
+                        f'<div class="profile-publication"><span>{title}</span>{date}</div>',
+                        unsafe_allow_html=True,
+                    )
+                remaining = len(matching) - len(visible)
+                if remaining or can_reset:
+                    with st.container(key="profile_publication_actions", horizontal=True):
+                        if remaining:
+                            step = min(10, remaining)
+                            st.button(
+                                f"Show {step} more",
+                                key=f"{limit_key}_more",
+                                on_click=st.session_state.update,
+                                args=({limit_key: len(visible) + step},),
+                            )
+                            st.button(
+                                "Show all matches",
+                                key=f"{limit_key}_all",
+                                on_click=st.session_state.update,
+                                args=({limit_key: len(matching)},),
+                            )
+                        if can_reset:
+                            st.button(
+                                "Reset publications",
+                                key=f"{limit_key}_reset",
+                                type="tertiary",
+                                on_click=st.session_state.update,
+                                args=({limit_key: 10, title_key: "", year_key: None},),
+                            )
+            with related_tab:
+                publications_with_topics = [
+                    article for article in publications if article.get("topics")
+                ]
 
-    if not coauthors:
-        st.info("No identified co-authors in the current dataset.")
+                if not publications_with_topics:
+                    st.info("No publications with topic data are available for this researcher.")
+                else:
+                    reference_id = st.selectbox(
+                        "Find articles related to",
+                        options=[article["id"] for article in publications_with_topics],
+                        format_func=lambda article_id: articles_by_id[article_id]["title"],
+                        key=f"related_article_{researcher_id}",
+                    )
+                    related = sources.related_articles(
+                        reference_id,
+                        exclude_ids=profile.get("article_ids") or [],
+                    )
 
-    for coauthor_id, shared_count in coauthors:
-        coauthor = sources.researcher_profile(coauthor_id)
-        name = coauthor["full_name"] if coauthor else coauthor_id
-        label = "publication" if shared_count == 1 else "publications"
-        st.text(f"{name} · {shared_count} shared {label}")
+                    if not related:
+                        st.info("No other articles share topics with this publication.")
 
-    st.subheader("Related articles")
-    publications_with_topics = [
-        article for article in publications if article.get("topics")
-    ]
+                    for article, shared_topics in related:
+                        year = article.get("year")
+                        st.text(f"{article['title']} ({year})" if year else article["title"])
+                        st.caption("Shared topics: " + ", ".join(shared_topics))
 
-    if not publications_with_topics:
-        st.info("No publications with topic data are available for this researcher.")
-    else:
-        reference_id = st.selectbox(
-            "Find articles related to",
-            options=[article["id"] for article in publications_with_topics],
-            format_func=lambda article_id: articles_by_id[article_id]["title"],
-            key=f"related_article_{researcher_id}",
-        )
-        related = sources.related_articles(
-            reference_id,
-            exclude_ids=profile.get("article_ids") or [],
-        )
+        with sidebar:
+            with st.container(key="profile_panel_coauthors"):
+                st.subheader("Top co-authors")
+                st.caption("Ranked by shared publications")
+                if not coauthors:
+                    st.info("No identified co-authors in the current dataset.")
+                def show_coauthor(coauthor_id, shared_count):
+                    coauthor = sources.researcher_profile(coauthor_id)
+                    name = coauthor["full_name"] if coauthor else coauthor_id
+                    label = "publication" if shared_count == 1 else "publications"
+                    name_col, count_col = st.columns([3, 1], vertical_alignment="center")
+                    with name_col:
+                        if coauthor and coauthor.get("is_usi"):
+                            st.button(
+                                f"{name} ↗",
+                                key=f"profile_coauthor_{researcher_id}_{coauthor_id}",
+                                type="tertiary",
+                                on_click=open_profile,
+                                args=(coauthor_id,),
+                            )
+                        else:
+                            st.write(name)
+                    with count_col:
+                        st.markdown(
+                            f'<div class="profile-coauthor-count" aria-label="{shared_count} shared {label}">'
+                            f'{shared_count}</div>',
+                            unsafe_allow_html=True,
+                        )
 
-        if not related:
-            st.info("No other articles share topics with this publication.")
-
-        for article, shared_topics in related:
-            year = article.get("year")
-            st.text(f"{article['title']} ({year})" if year else article["title"])
-            st.caption("Shared topics: " + ", ".join(shared_topics))
+                expanded_key = f"profile_coauthors_expanded_{researcher_id}"
+                expanded = st.session_state.get(expanded_key, False)
+                for coauthor_id, shared_count in (coauthors if expanded else coauthors[:3]):
+                    show_coauthor(coauthor_id, shared_count)
+                if len(coauthors) > 3:
+                    st.button(
+                        "Show fewer co-authors" if expanded else f"Show {len(coauthors) - 3} more co-authors",
+                        key=f"{expanded_key}_toggle",
+                        type="tertiary",
+                        on_click=st.session_state.update,
+                        args=({expanded_key: not expanded},),
+                    )
 
     st.stop()
-
-saved_query = st.session_state.get("submitted_topic", "")
-with st.container(key="search_panel" if saved_query else "home_masthead"):
-    if not saved_query:
-        heading_col, form_col, _ = st.columns([1, 2, 1], vertical_alignment="center")
-        heading_col.header("Explore research at USI")
-    else:
-        form_col = st.container()
-
-    with form_col, st.container(key="catalog_search"), st.form("expert_search", border=False):
-        search_col, action_col = st.columns([4, 1], vertical_alignment="bottom")
-        with search_col:
-            topic = st.text_input(
-                "Research topic",
-                value=saved_query,
-                placeholder="e.g. machine learning",
-                label_visibility="collapsed",
-                key="expert_topic",
-            )
-        with action_col:
-            submitted = st.form_submit_button(
-                "Search", icon=":material/search:", type="primary", width="stretch"
-            )
 
 if submitted:
     st.session_state["submitted_topic"] = topic.strip()
@@ -442,65 +741,59 @@ if not query:
         articles_by_id = {}
         topic_catalogue = {}
 
-    topic_order = sorted(
-        topic_catalogue,
-        key=lambda key: (
-            -len(topic_catalogue[key][1]),
-            topic_catalogue[key][0].casefold(),
-            key,
-        ),
-    )
-
     if articles_by_id:
+        counts = [("Publications", len(articles_by_id))]
+        try:
+            profiles = load_sources().profiles.values()
+        except (OSError, ValueError, KeyError):
+            pass
+        else:
+            usi_count = sum(profile.get("is_usi") is True for profile in profiles)
+            counts.append(("USI researchers", usi_count))
+        counts.append(("Indexed topics", len(topic_catalogue)))
         with st.container(key="catalog_summary"):
-            publications_col, researchers_col, topics_col = st.columns(3)
-            publications_col.metric("Publications", f"{len(articles_by_id):,}")
-            try:
-                profiles = load_sources().profiles.values()
-            except (OSError, ValueError, KeyError):
-                researchers_col.caption("USI researcher count unavailable.")
-            else:
-                usi_count = sum(profile.get("is_usi") is True for profile in profiles)
-                researchers_col.metric("USI researchers", f"{usi_count:,}")
-            topics_col.metric("Indexed research topics", f"{len(topic_catalogue):,}")
+            metrics = " &nbsp;·&nbsp; ".join(f"<strong>{count:,}</strong> {label}" for label, count in counts)
+            st.markdown(
+                f'<p><span class="catalog-summary-label">Catalogue overview</span>{metrics}</p>',
+                unsafe_allow_html=True,
+            )
 
-    if not topic_order:
+    if not topic_catalogue:
         st.info("No research topics are available in the catalogue.")
         st.stop()
 
-    if st.session_state.get("browse_topic_id") not in topic_catalogue:
-        st.session_state["browse_topic_id"] = topic_order[0]
-    active_id = st.session_state["browse_topic_id"]
-
-    with st.container(key="topic_grid"):
-        st.caption("Most represented topics · ranked by number of publications")
-        featured = topic_order[:4]
-        for column, topic_id in zip(st.columns(len(featured)), featured):
-            label, articles = topic_catalogue[topic_id]
-            with column:
-                st.button(
-                    f"**{label}**\n\n{len(articles)} publications",
-                    key=f"topic_{topic_id}",
-                    on_click=st.session_state.update,
-                    args=({"browse_topic_id": topic_id},),
-                    type="primary" if topic_id == active_id else "secondary",
-                    width="stretch",
-                    wrap=True,
-                    help=f"{len(articles)} publications tagged with {label}",
-                )
-
-    preview_area, discovery_area = st.columns([3, 2])
-    with discovery_area, st.container(key="topic_picker"):
-        active_id = st.selectbox(
-            "Browse all topics",
-            options=topic_order,
-            format_func=lambda key: f"{topic_catalogue[key][0]} · {len(topic_catalogue[key][1])} publications",
-            key="browse_topic_id",
-        )
-    active_topic, topic_articles = topic_catalogue[active_id]
-
+    preview_area, discovery_area = st.columns([2, 1])
     experts = None
     with preview_area, st.container(key="topic_preview"):
+        picker, ordering = st.columns([3, 2])
+        with ordering:
+            order = st.selectbox(
+                "Sort topics",
+                ["Most publications", "Fewest publications", "Name A–Z", "Name Z–A", "Latest publication year"],
+                key="topic_sort",
+                on_change=st.session_state.pop,
+                args=("browse_topic_id", None),
+            )
+        topic_order = sorted(topic_catalogue, key=lambda key: (topic_catalogue[key][0].casefold(), key))
+        if order == "Name Z–A":
+            topic_order.reverse()
+        elif order in {"Most publications", "Fewest publications"}:
+            topic_order.sort(key=lambda key: len(topic_catalogue[key][1]), reverse=order == "Most publications")
+        elif order == "Latest publication year":
+            topic_order.sort(
+                key=lambda key: max((article.get("year") or 0 for article in topic_catalogue[key][1].values()), default=0),
+                reverse=True,
+            )
+        if st.session_state.get("browse_topic_id") not in topic_catalogue:
+            st.session_state["browse_topic_id"] = topic_order[0]
+        with picker:
+            active_id = st.selectbox(
+                "Explore topics",
+                options=topic_order,
+                format_func=lambda key: f"{topic_catalogue[key][0]} · {len(topic_catalogue[key][1])}",
+                key="browse_topic_id",
+            )
+        active_topic, topic_articles = topic_catalogue[active_id]
         st.subheader(active_topic)
         try:
             sources = load_sources()
@@ -513,23 +806,122 @@ if not query:
             st.info("The topic preview is unavailable.")
         else:
             by_year = Counter(article["year"] for article in matched_articles if article.get("year"))
-            date_range = range(min(by_year), max(by_year) + 1) if by_year else ()
-            st.markdown("**Publications by year**")
-            if by_year:
-                st.bar_chart(
-                    [
-                        {"Year": str(year), "Publications": by_year[year]}
-                        for year in date_range
-                    ],
-                    x="Year",
-                    y="Publications",
-                    x_label="",
-                    y_label="",
-                    color="#14766D",
-                    height=170,
+            by_type = Counter(article.get("type") or "Unknown" for article in matched_articles)
+            sparse = len(matched_articles) <= 2
+            chart_label, chart_control = st.columns([3, 2], vertical_alignment="center")
+            view = "Table"
+            if not sparse:
+                with chart_control:
+                    view = st.segmented_control(
+                        "Publication view",
+                        ["Bars", "Line", "Donut", "Table"],
+                        default="Bars",
+                        required=True,
+                        label_visibility="collapsed",
+                        key="topic_chart_view",
+                    )
+
+            if view == "Table":
+                chart_label.markdown("**Publication counts**")
+                dimension = st.radio("Group by", ["Year", "Type"], horizontal=True)
+                counts = sorted(by_year.items()) if dimension == "Year" else by_type.most_common()
+                rows = [{dimension: str(value), "Publications": count} for value, count in counts]
+                missing_years = len(matched_articles) - sum(by_year.values())
+                if dimension == "Year" and missing_years:
+                    rows.append({"Year": "Unknown", "Publications": missing_years})
+                render_publication_table(rows, dimension)
+            elif view == "Donut":
+                chart_label.markdown("**Publications by type**")
+                type_counts = by_type.most_common()
+                palette = (
+                    "#274fa5", "#427879", "#8b659a", "#a65b29",
+                    "#658039", "#b54c68", "#496b9c", "#827053",
+                    "#5556a6", "#087c9b", "#825966", "#43556b",
                 )
+                chart_spec = {
+                    "background": "transparent",
+                    "config": {"view": {"stroke": None}},
+                    "data": {"values": [
+                        {"Type": kind, "Publications": count}
+                        for kind, count in type_counts
+                    ]},
+                    "mark": {"type": "arc", "innerRadius": 46, "outerRadius": 72},
+                    "encoding": {
+                        "theta": {"field": "Publications", "type": "quantitative"},
+                        "color": {
+                            "field": "Type",
+                            "type": "nominal",
+                            "scale": {
+                                "domain": [kind for kind, _ in type_counts],
+                                "range": list(palette),
+                            },
+                            "legend": None,
+                        },
+                        "tooltip": [
+                            {"field": "Type", "type": "nominal"},
+                            {"field": "Publications", "type": "quantitative"},
+                        ],
+                    },
+                    "height": 182,
+                }
+                donut_col, legend_col = st.columns(2, vertical_alignment="center")
+                with donut_col:
+                    st.vega_lite_chart(chart_spec, width="stretch", theme=None)
+                with legend_col:
+                    legend = "".join(
+                        f'<li><span aria-hidden="true" style="background:{palette[index % len(palette)]}"></span>'
+                        f'<span>{escape(kind)}</span><strong>{count}</strong></li>'
+                        for index, (kind, count) in enumerate(type_counts)
+                    )
+                    st.markdown(
+                        f'<ul class="topic-chart-legend" aria-label="Publication types">{legend}</ul>',
+                        unsafe_allow_html=True,
+                    )
             else:
-                st.caption("No dated matches.")
+                chart_label.markdown("**Publications by year**")
+                if by_year:
+                    chart_spec = {
+                        "background": "transparent",
+                        "config": {
+                            "view": {"stroke": None},
+                            "axis": {
+                                "gridColor": "#e2e9f2",
+                                "labelColor": "#4b586e",
+                                "domainColor": "#cad4e5",
+                                "tickColor": "#cad4e5",
+                            },
+                        },
+                        "data": {"values": [
+                            {"Year": year, "Publications": by_year[year]}
+                            for year in range(min(by_year), max(by_year) + 1)
+                        ]},
+                        "mark": (
+                            {"type": "bar", "cornerRadiusTopLeft": 3, "cornerRadiusTopRight": 3}
+                            if view == "Bars"
+                            else {"type": "line", "point": True, "strokeWidth": 2.5}
+                        ),
+                        "encoding": {
+                            "x": {
+                                "field": "Year",
+                                "type": "ordinal",
+                                "axis": {"title": None, "labelAngle": 0, "labelOverlap": True},
+                            },
+                            "y": {
+                                "field": "Publications",
+                                "type": "quantitative",
+                                "axis": {"title": None, "tickMinStep": 1},
+                            },
+                            "color": {"value": "#274fa5"},
+                            "tooltip": [
+                                {"field": "Year", "type": "ordinal"},
+                                {"field": "Publications", "type": "quantitative"},
+                            ],
+                        },
+                        "height": 170,
+                    }
+                    st.vega_lite_chart(chart_spec, width="stretch", theme=None)
+                else:
+                    st.caption("No dated matches.")
 
             if matched_articles:
                 st.markdown("**Matching publications**")
@@ -545,27 +937,24 @@ if not query:
 
     with discovery_area, st.container(key="researcher_list"):
         if experts is not None:
-            st.subheader("Researchers to explore")
+            st.subheader("USI authors on this topic")
+            st.caption("Ranked by publications on this topic")
             if not experts:
                 st.caption("No USI profiles found for this topic.")
             for researcher_id, profile, publications in experts:
                 name = profile["full_name"] if profile else researcher_id
                 publication_label = "publication" if len(publications) == 1 else "publications"
                 st.button(
-                    f"**{name}** →",
+                    f"**{name}** · {len(publications)} {publication_label} →",
                     key=f"preview_profile_{researcher_id}",
                     on_click=open_profile,
                     args=(researcher_id,),
                     type="tertiary",
                     disabled=not (profile and profile.get("is_usi")),
-                    help=f"View profile: {name}",
                 )
-                role = (profile or {}).get("role")
-                details = f"{len(publications)} matching {publication_label}"
-                st.caption(f"{role} · {details}" if role else details)
 
-    with st.container(key="recent_publications"):
-        st.subheader("Recent publications")
+    with discovery_area, st.container(key="recent_publications"):
+        st.subheader("Recent publications across USI")
         recent = sorted(
             (
                 article for article in articles_by_id.values()
@@ -576,12 +965,15 @@ if not query:
         )[:4]
         if not recent:
             st.info("Recent publications are unavailable.")
-        if recent:
-            for column, article in zip(st.columns(len(recent)), recent):
-                with column:
-                    title = article["title"].replace("[", "(").replace("]", ")")
-                    st.markdown(f"[{title}]({article['url']})")
-                    st.caption(str(article["year"]))
+        for article in recent:
+            title = escape(article["title"])
+            url = escape(article["url"], quote=True)
+            year = int(article["year"])
+            st.markdown(
+                f'<div class="recent-publication-row"><a href="{url}" target="_blank" '
+                f'rel="noopener noreferrer">{title}</a><time datetime="{year}">{year}</time></div>',
+                unsafe_allow_html=True,
+            )
 
     st.stop()
 
@@ -614,9 +1006,11 @@ results_by_id = {
 index_col, detail_col = st.columns([1, 2])
 
 with index_col:
-    with st.container(key="expert_index", border=True, height=420):
-        selected_id = st.radio(
-            "Researchers",
+    with st.container(key="expert_index", border=True):
+        st.subheader("Researchers")
+        st.caption("Ordered by matching publications")
+        selected_id = st.selectbox(
+            "Select a researcher",
             options=list(results_by_id),
             format_func=lambda researcher_id: (
                 f"{(results_by_id[researcher_id][0] or {}).get('full_name') or researcher_id}"
@@ -644,7 +1038,21 @@ with detail_col:
 
         with st.container(key="expert_publications"):
             st.markdown(f"**Matching publications ({len(articles)})**")
-            for article in articles:
-                title = article["title"]
+            def show_matching_article(article):
+                title = escape(article["title"])
+                url = article.get("url") or ""
+                if url.startswith("https://search.usi.ch/"):
+                    title = f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{title}</a>'
                 year = article.get("year")
-                st.text(f"{title} ({year})" if year else title)
+                date = f'<time datetime="{int(year)}">{int(year)}</time>' if year else ""
+                st.markdown(
+                    f'<div class="expert-publication-row"><span>{title}</span>{date}</div>',
+                    unsafe_allow_html=True,
+                )
+
+            for article in articles[:5]:
+                show_matching_article(article)
+            if len(articles) > 5:
+                with st.expander(f"Show {len(articles) - 5} more matching publications", key=f"expert_more_{selected_id}"):
+                    for article in articles[5:]:
+                        show_matching_article(article)
