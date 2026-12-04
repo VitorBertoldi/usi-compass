@@ -57,6 +57,7 @@ def submit_search(topic, topic_id=None):
     st.session_state["expert_topic"] = topic
     st.session_state["submitted_topic_id"] = topic_id
     st.session_state.pop("expert_result", None)
+    st.session_state.pop("expert_publication_limit", None)
 
 
 st.set_page_config(page_title="USI Research Explorer", layout="wide")
@@ -129,6 +130,7 @@ st.markdown(
         text-align: left;
         justify-content: flex-start;
     }
+    .st-key-expert_publication_actions,
     .st-key-profile_publication_actions {
         margin-top: .8rem;
         padding-top: .8rem;
@@ -392,6 +394,7 @@ st.markdown(
     }
     .st-key-profile_dashboard .profile-publication,
     .recent-publication-row,
+    .st-key-expert_publication_actions,
     .st-key-profile_publication_actions {
         border-color: var(--edge);
     }
@@ -730,6 +733,7 @@ if submitted:
     st.session_state["submitted_topic"] = topic.strip()
     st.session_state.pop("submitted_topic_id", None)
     st.session_state.pop("expert_result", None)
+    st.session_state.pop("expert_publication_limit", None)
     st.rerun()
 
 query = st.session_state.get("submitted_topic", "")
@@ -1017,6 +1021,8 @@ with index_col:
                 f" · {len(results_by_id[researcher_id][1])} matching"
             ),
             key="expert_result",
+            on_change=st.session_state.pop,
+            args=("expert_publication_limit", None),
         )
 
 with detail_col:
@@ -1050,9 +1056,31 @@ with detail_col:
                     unsafe_allow_html=True,
                 )
 
-            for article in articles[:5]:
+            limit_key = "expert_publication_limit"
+            limit = st.session_state.get(limit_key, 10)
+            visible = articles[:limit]
+            remaining = len(articles) - len(visible)
+            st.caption(f"Showing {len(visible)} of {len(articles)}")
+            for article in visible:
                 show_matching_article(article)
-            if len(articles) > 5:
-                with st.expander(f"Show {len(articles) - 5} more matching publications", key=f"expert_more_{selected_id}"):
-                    for article in articles[5:]:
-                        show_matching_article(article)
+            if remaining or limit > 10:
+                with st.container(key="expert_publication_actions", horizontal=True):
+                    if remaining:
+                        step = min(10, remaining)
+                        st.button(
+                            f"Show {step} more",
+                            on_click=st.session_state.update,
+                            args=({limit_key: len(visible) + step},),
+                        )
+                        st.button(
+                            "Show all matches",
+                            on_click=st.session_state.update,
+                            args=({limit_key: len(articles)},),
+                        )
+                    if limit > 10:
+                        st.button(
+                            "Reset publications",
+                            type="tertiary",
+                            on_click=st.session_state.pop,
+                            args=(limit_key, None),
+                        )
