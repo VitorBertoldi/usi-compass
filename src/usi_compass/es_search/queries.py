@@ -3,6 +3,11 @@
 Every function takes plain parameters and returns a list of dicts, ready to show
 in the app or save as JSON. Article results never include the vector, only the
 fields needed for display.
+
+No results (including an empty search text) gives an empty list.
+Problems are raised as errors instead, so the caller can tell them apart:
+elasticsearch.ConnectionError if the server is not running,
+elasticsearch.NotFoundError if an index has not been loaded.
 """
 
 from functools import cache
@@ -50,6 +55,13 @@ def text_vector(text: str) -> list[float]:
     return embed(model(), [text])[0].tolist()
 
 
+def _knn_candidates(size: int) -> int:
+    """Choose enough candidates for the requested kNN result count."""
+    if not 1 <= size <= 10_000:
+        raise ValueError("size must be between 1 and 10,000 for kNN search.")
+    return max(CANDIDATES, size)
+
+
 def hit_result(hit: dict) -> dict:
     """Turn one search hit into a flat result: id, score and the returned fields."""
     result = {"id": hit["_id"], "score": round(hit["_score"], 3)}
@@ -82,6 +94,8 @@ def search_articles(
     Filters (years, publication types) only include or exclude articles; they do not
     change the score. Matching words are returned highlighted between <em> tags.
     """
+    if not text.strip():
+        return []
     filters = []
     if year_from is not None:
         filters.append({"range": {"year": {"gte": year_from}}})
@@ -111,6 +125,8 @@ def find_researchers(text: str, usi_only: bool = True, size: int = 10) -> list[d
     Fuzzy matching accepts a few wrong letters, more for longer words
     (for example "lerning" still finds "learning").
     """
+    if not text.strip():
+        return []
     filters = [{"term": {"is_usi": True}}] if usi_only else []
     response = client().search(
         index=RESEARCHERS_INDEX,
@@ -137,12 +153,16 @@ def similar_articles(article_id: str, size: int = 10) -> list[dict]:
 
     Returns an empty list if the article does not exist.
     """
+    num_candidates = _knn_candidates(size)
     try:
         article = client().get(
             index=ARTICLES_INDEX, id=article_id, source_includes=["embedding"]
         )
-    except NotFoundError:
-        return []
+    except NotFoundError as error:
+        # Unknown article: no results. Missing index: a real problem, raise it.
+        if error.body.get("found") is False:
+            return []
+        raise
 
     response = client().search(
         index=ARTICLES_INDEX,
@@ -150,7 +170,7 @@ def similar_articles(article_id: str, size: int = 10) -> list[dict]:
             "field": "embedding",
             "query_vector": article["_source"]["embedding"],
             "k": size,
-            "num_candidates": CANDIDATES,
+            "num_candidates": num_candidates,
             # The article itself would be the closest result: leave it out.
             "filter": {"bool": {"must_not": {"ids": {"values": [article_id]}}}},
         },
@@ -165,13 +185,16 @@ def semantic_search(question: str, size: int = 10) -> list[dict]:
 
     The score goes from 0 to 1: higher means more similar.
     """
+    if not question.strip():
+        return []
+    num_candidates = _knn_candidates(size)
     response = client().search(
         index=ARTICLES_INDEX,
         knn={
             "field": "embedding",
             "query_vector": text_vector(question),
             "k": size,
-            "num_candidates": CANDIDATES,
+            "num_candidates": num_candidates,
         },
         source_includes=ARTICLE_DISPLAY_FIELDS,
         size=size,
@@ -190,6 +213,8 @@ def hybrid_search(
     so the meaning score needs a larger boost to count.
     The default boosts were chosen by comparing results on example searches.
     """
+    if not text.strip():
+        return []
     response = client().search(
         index=ARTICLES_INDEX,
         query={
@@ -219,6 +244,8 @@ def experts_for_topic(text: str, size: int = 10, examples: int = 3) -> list[dict
 
     Finds the articles matching the topic, groups them by USI author and counts them.
     """
+    if not text.strip():
+        return []
     response = client().search(
         index=ARTICLES_INDEX,
         query=topic_query(text),
@@ -266,6 +293,8 @@ def topic_trend(text: str, top_institutes: int = 3) -> list[dict]:
     Years between the first and the last match appear even with zero articles.
     Articles without a year are not counted.
     """
+    if not text.strip():
+        return []
     response = client().search(
         index=ARTICLES_INDEX,
         query=topic_query(text),

@@ -31,6 +31,9 @@ from usi_compass.es_search.mappings import (
 
 def add_vectors(articles: list[dict]) -> None:
     """Compute the meaning vector of every article from its `embedding_text`."""
+    if not articles:
+        raise SystemExit(f"No articles found in {ARTICLES_FILE.name}.")
+
     vectors = embed(load_model(), [article["embedding_text"] for article in articles])
     # One vector per article, of the size the index expects: otherwise stop clearly.
     expected = (len(articles), VECTOR_SIZE)
