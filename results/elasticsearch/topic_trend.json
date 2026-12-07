@@ -1,0 +1,71 @@
+{
+  "function": "topic_trend",
+  "parameters": {
+    "text": "deep learning"
+  },
+  "results": [
+    {
+      "year": 2016,
+      "articles": 1,
+      "institutes": {}
+    },
+    {
+      "year": 2017,
+      "articles": 0,
+      "institutes": {}
+    },
+    {
+      "year": 2018,
+      "articles": 1,
+      "institutes": {
+        "Dalle Molle Institute for Artificial Intelligence": 1
+      }
+    },
+    {
+      "year": 2019,
+      "articles": 0,
+      "institutes": {}
+    },
+    {
+      "year": 2020,
+      "articles": 0,
+      "institutes": {}
+    },
+    {
+      "year": 2021,
+      "articles": 0,
+      "institutes": {}
+    },
+    {
+      "year": 2022,
+      "articles": 5,
+      "institutes": {
+        "Dalle Molle Institute for Artificial Intelligence": 2,
+        "Computer Systems Institute": 1,
+        "Software Institute": 1
+      }
+    },
+    {
+      "year": 2023,
+      "articles": 2,
+      "institutes": {
+        "Computer Systems Institute": 2
+      }
+    },
+    {
+      "year": 2024,
+      "articles": 5,
+      "institutes": {
+        "Software Institute": 3,
+        "Dalle Molle Institute for Artificial Intelligence": 2
+      }
+    },
+    {
+      "year": 2025,
+      "articles": 1,
+      "institutes": {
+        "Software Institute": 1
+      }
+    }
+  ]
+}

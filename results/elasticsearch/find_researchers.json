@@ -1,0 +1,112 @@
+{
+  "function": "find_researchers",
+  "parameters": {
+    "text": "machne lerning"
+  },
+  "results": [
+    {
+      "id": "person:f4896675c089edd7ae2a44565f16dcea",
+      "score": 7.215,
+      "full_name": "Alberto Ferrante",
+      "is_usi": true,
+      "role": "Lecturer and researcher",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "article_count": 49
+    },
+    {
+      "id": "person:7e101e934d2afa14a86f8c44516972cd",
+      "score": 6.527,
+      "full_name": "Martin Gjoreski",
+      "is_usi": true,
+      "role": "Researcher",
+      "institutes": [],
+      "article_count": 5
+    },
+    {
+      "id": "person:855dfcba3eaf6e94156db5ff991ba300",
+      "score": 6.318,
+      "full_name": "Juergen Schmidhuber",
+      "is_usi": true,
+      "role": "Adjunct Professor",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "article_count": 0
+    },
+    {
+      "id": "person:8bf7a374acb3ccca3ab4c316b163c1e5",
+      "score": 6.062,
+      "full_name": "Andrea Cini",
+      "is_usi": true,
+      "role": "External post-doctoral student",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "article_count": 4
+    },
+    {
+      "id": "person:763f3327a043b68aa6f83604d9f576b1",
+      "score": 5.897,
+      "full_name": "Daniele Zambon",
+      "is_usi": true,
+      "role": "Lecturer",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "article_count": 16
+    },
+    {
+      "id": "person:c65be7d65ac6bed2bead0c608c34a3e9",
+      "score": 5.897,
+      "full_name": "Tommaso Marzi",
+      "is_usi": true,
+      "role": "Ph.D. Student",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "article_count": 1
+    },
+    {
+      "id": "person:61a4edae71f115ed3ba1ddc9684c21ef",
+      "score": 5.881,
+      "full_name": "Leonardo Alchieri",
+      "is_usi": true,
+      "role": "Ph.D. Student",
+      "institutes": [],
+      "article_count": 0
+    },
+    {
+      "id": "person:fb88f4aa1cd131e7c83edde165ffe03e",
+      "score": 5.703,
+      "full_name": "Luca Butera",
+      "is_usi": true,
+      "role": "Ph.D. Student",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "article_count": 4
+    },
+    {
+      "id": "person:039e5ca2f8033df65d97d837747769b6",
+      "score": 5.703,
+      "full_name": "Alessandro Manenti",
+      "is_usi": true,
+      "role": "Ph.D. Student",
+      "institutes": [
+        "Dalle Molle Institute for Artificial Intelligence"
+      ],
+      "article_count": 0
+    },
+    {
+      "id": "oa:A5011740656",
+      "score": 5.512,
+      "full_name": "Gianvito Grasso",
+      "is_usi": true,
+      "role": null,
+      "institutes": [],
+      "article_count": 1
+    }
+  ]
+}
