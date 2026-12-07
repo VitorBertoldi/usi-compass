@@ -5,6 +5,7 @@ from collections import Counter
 from io import StringIO
 from html import escape
 from pathlib import Path
+from urllib.parse import urlencode
 
 import streamlit as st
 
@@ -32,8 +33,11 @@ def load_topic_catalogue():
     return catalogue
 
 
-def render_publication_table(rows, dimension):
-    st.table(rows)
+def render_publication_table(rows, dimension, key):
+    selection = st.dataframe(
+        rows, hide_index=True, width="stretch", key=key,
+        on_select="rerun", selection_mode="single-row",
+    ).selection.rows
     output = StringIO()
     writer = csv.DictWriter(output, fieldnames=[dimension, "Publications"])
     writer.writeheader()
@@ -46,10 +50,207 @@ def render_publication_table(rows, dimension):
         icon=":material/download:",
     )
 
+    return rows[selection[0]][dimension] if selection else None
+
+
+def select_publication_bucket(spec, dimension, key, *, line=False):
+    if line:
+        # Select actual points, not the connecting segments or zero-count years.
+        encoding = spec.pop("encoding")
+        spec["layer"] = [
+            {"mark": spec.pop("mark"), "encoding": {k: v for k, v in encoding.items() if k != "tooltip"}},
+            {
+                "transform": [{"filter": "datum.Publications > 0"}],
+                "mark": {"type": "circle", "size": 70, "cursor": "pointer"},
+                "encoding": encoding,
+            },
+        ]
+    mark_spec = spec["layer"][-1] if line else spec
+    mark_spec["mark"]["cursor"] = "pointer"
+    mark_spec["params"] = [{
+        "name": "publication_bucket",
+        "select": {"type": "point", "fields": [dimension], "toggle": False},
+    }]
+    selection = st.vega_lite_chart(
+        spec, width="stretch", theme=None, key=key, on_select="rerun",
+        selection_mode="publication_bucket",
+    ).selection.get("publication_bucket", [])
+    return selection[0].get(dimension) if selection else None
+
+
+def publication_bucket(article, dimension):
+    if dimension == "Year":
+        return str(article.get("year") or "Unknown")
+    return article.get("type") or "Unknown"
+
+
+def clear_publication_bucket():
+    st.session_state["publication_bucket_revision"] = st.session_state.get("publication_bucket_revision", 0) + 1
+
+
+def render_preview_publication(article):
+    title = escape(article["title"])
+    url = article.get("url") or ""
+    if url.startswith("https://search.usi.ch/"):
+        title = f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{title}</a>'
+    year = article.get("year")
+    date = f'<time datetime="{int(year)}">{int(year)}</time>' if year else ""
+    st.markdown(
+        f'<div class="recent-publication-row"><span>{title}</span>{date}</div>',
+        unsafe_allow_html=True,
+    )
+
+
+def sync_navigation():
+    if st.session_state.get("explore_page") == "Researcher Profile":
+        researcher_id = st.session_state.get("last_researcher")
+        params = {"researcher": researcher_id} if researcher_id else {"view": "profile"}
+        params.update(st.session_state.get("expert_return_context", {}))
+    elif st.session_state.get("submitted_topic_id"):
+        params = {"topic": st.session_state["submitted_topic_id"]}
+    elif st.session_state.get("submitted_topic"):
+        params = {"q": st.session_state["submitted_topic"]}
+    else:
+        params = st.session_state.get("expert_return_context", {})
+    if st.query_params.to_dict() != params:
+        st.query_params.from_dict(params)
+
+
+def remember_researcher():
+    st.session_state["last_researcher"] = st.session_state.get("selected_researcher")
+    sync_navigation()
+
+
+def render_coauthor_graph(sources, researcher, coauthors, selected_id, chart_key, on_select):
+    """Show only observed direct collaborations, not inferred links between co-authors."""
+    center_x = 0.05
+    edges = []
+    for index, (coauthor_id, count) in enumerate(coauthors):
+        profile = sources.researcher_profile(coauthor_id)
+        edges.append({
+            "Coauthor ID": coauthor_id,
+            "Name": profile["full_name"] if profile else coauthor_id,
+            "Shared publications": count,
+            "Label": f"{profile['full_name'] if profile else coauthor_id} · {count}",
+            "Selected": coauthor_id == selected_id,
+            "x": 0.63,
+            "y": index,
+            "center_x": center_x,
+            "center_y": (len(coauthors) - 1) / 2,
+        })
+    x_scale = {"domain": [0, 1]}
+    y_scale = {"domain": [-0.5, max(len(edges) - 0.5, 0.5)], "reverse": True}
+    position = {
+        "x": {"field": "x", "type": "quantitative", "scale": x_scale, "axis": None},
+        "y": {"field": "y", "type": "quantitative", "scale": y_scale, "axis": None},
+    }
+    tooltip = [
+        {"field": "Name", "type": "nominal"},
+        {"field": "Shared publications", "type": "quantitative"},
+    ]
+    st.vega_lite_chart(
+        {
+            "background": "transparent",
+            "config": {"view": {"stroke": None}},
+            "height": max(200, len(edges) * 44),
+            "data": {"values": edges},
+            "layer": [
+                {
+                    "params": [{
+                        "name": "collaboration",
+                        "select": {"type": "point", "fields": ["Coauthor ID"],
+                                   "on": "click", "clear": False, "toggle": False},
+                    }],
+                    "mark": {"type": "rule", "opacity": 0.8, "cursor": "pointer"},
+                    "encoding": {
+                        **position, "x2": {"field": "center_x"}, "y2": {"field": "center_y"},
+                        "size": {"field": "Shared publications", "type": "quantitative",
+                                 "scale": {"zero": True, "range": [1, 6]}, "legend": None},
+                        "color": {
+                            "condition": {"test": "datum.Selected", "value": "#274fa5"},
+                            "value": "#b1bfd6",
+                        },
+                        "tooltip": tooltip,
+                    },
+                },
+                {
+                    "mark": {"type": "circle", "size": 120, "color": "#274fa5", "opacity": 1},
+                    "encoding": {**position, "tooltip": tooltip},
+                },
+                {
+                    "mark": {"type": "text", "align": "left", "dx": 11, "fontSize": 14, "limit": 210, "color": "#16263a"},
+                    "encoding": {**position, "text": {"field": "Label"}, "tooltip": tooltip},
+                },
+                {
+                    "data": {"values": [{"x": center_x, "y": edges[0]["center_y"], "Name": researcher}]},
+                    "mark": {"type": "circle", "size": 230, "color": "#16263a", "opacity": 1},
+                    "encoding": {**position, "tooltip": [{"field": "Name", "type": "nominal"}]},
+                },
+            ],
+        },
+        width="stretch",
+        theme=None,
+        key=chart_key,
+        on_select=on_select,
+        selection_mode="collaboration",
+    )
+
+
+@st.dialog("Collaboration explorer", width="large")
+def explore_collaborations(sources, articles_by_id, researcher_id, researcher, coauthors):
+    st.subheader(researcher)
+    st.caption(
+        f"Top {len(coauthors)} direct co-authors · Click a line to see shared publications."
+    )
+    names = {
+        author_id: (sources.researcher_profile(author_id) or {}).get("full_name") or author_id
+        for author_id, _ in coauthors
+    }
+    chart_key = f"collaboration_graph_{researcher_id}"
+    picker_key = f"collaboration_picker_{researcher_id}"
+
+    def select_from_graph():
+        points = st.session_state[chart_key]["selection"].get("collaboration", [])
+        coauthor_id = points[0].get("Coauthor ID") if points else None
+        if coauthor_id in names:
+            st.session_state[picker_key] = coauthor_id
+
+    chart, details = st.columns([3, 2], gap="medium")
+    with details:
+        selected = st.selectbox(
+            "Explore a collaboration", list(names), format_func=names.__getitem__, key=picker_key,
+        )
+    with chart:
+        render_coauthor_graph(sources, researcher, coauthors, selected, chart_key, select_from_graph)
+    with details:
+        st.markdown(f"**{names[selected]}**")
+        shared = sources.articles_by_researcher.get(researcher_id, set()) & sources.articles_by_researcher.get(selected, set())
+        st.caption(f"{len(shared)} shared publications in the authorship data")
+        rows = sorted(
+            (articles_by_id[article_id] for article_id in shared if article_id in articles_by_id),
+            key=lambda article: (-(article.get("year") or 0), article["title"].casefold()),
+        )
+        if len(rows) < len(shared):
+            st.caption(f"Title and year available for {len(rows)} of {len(shared)} publications.")
+        if rows:
+            with st.container(height=270):
+                for article in rows:
+                    year = article.get("year")
+                    title = escape(article["title"])
+                    url = article.get("url") or ""
+                    if url.startswith("https://search.usi.ch/"):
+                        title = f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{title}</a>'
+                    date = f'<time datetime="{int(year)}">{int(year)}</time>' if year else ""
+                    st.markdown(
+                        f'<div class="recent-publication-row"><span>{title}</span>{date}</div>',
+                        unsafe_allow_html=True,
+                    )
+
 
 def open_profile(researcher_id):
     st.session_state["explore_page"] = "Researcher Profile"
     st.session_state["selected_researcher"] = researcher_id
+    remember_researcher()
 
 
 def submit_search(topic, topic_id=None):
@@ -58,6 +259,25 @@ def submit_search(topic, topic_id=None):
     st.session_state["submitted_topic_id"] = topic_id
     st.session_state.pop("expert_result", None)
     st.session_state.pop("expert_publication_limit", None)
+    sync_navigation()
+
+
+def reset_profile_view():
+    researcher_id = st.session_state.get("selected_researcher")
+    if researcher_id:
+        for prefix in ("profile_title", "profile_year", "profile_publication_limit", "profile_coauthors_expanded"):
+            st.session_state.pop(f"{prefix}_{researcher_id}", None)
+    st.session_state["selected_researcher"] = None
+    st.session_state.pop("researcher_sort", None)
+    remember_researcher()
+
+
+def reset_topic_view():
+    clear_publication_bucket()
+    st.session_state.pop("expert_return_context", None)
+    for key in ("browse_topic_id", "topic_sort", "topic_chart_view", "topic_table_group"):
+        st.session_state.pop(key, None)
+    submit_search("")
 
 
 st.set_page_config(page_title="USI Research Explorer", layout="wide")
@@ -462,10 +682,69 @@ st.markdown(
         color: var(--muted);
         font-size: .85rem;
     }
+    .st-key-home_publications {
+        padding: clamp(1rem, 1.8vw, 1.75rem);
+        background: var(--surface);
+        border: 1px solid var(--edge);
+        border-radius: .8rem;
+    }
+    [data-testid="stMainBlockContainer"] .st-key-home_publications h3 {
+        padding-top: 0;
+        font-size: clamp(1.05rem, 1.45vw, 1.35rem);
+    }
+    .st-key-home_publications .recent-publication-row {
+        padding-block: .4rem .2rem;
+    }
+    .st-key-home_publications .home-route { margin-top: .35rem; }
+    .home-route {
+        display: inline-block;
+        color: var(--accent, #274fa5);
+        text-underline-offset: .18em;
+        line-height: 1.4;
+    }
+    .st-key-topic_preview { padding: clamp(.9rem, 1.6vw, 1.5rem); }
+    .st-key-site_header { padding-bottom: .75rem; }
+    .st-key-researcher_list .home-route { padding-block: .2rem; }
+    .recent-publication-row { padding-block: .45rem .25rem; }
     </style>
     """,
     unsafe_allow_html=True,
 )
+
+# Links between views do a real navigation, so the browser records them.
+if "initial_route_loaded" not in st.session_state:
+    st.session_state["initial_route_loaded"] = True
+    try:
+        browse_id = st.query_params.get("browse")
+        if browse_id and browse_id in load_topic_catalogue():
+            st.session_state["browse_topic_id"] = browse_id
+            context = {"browse": browse_id}
+            for param, key, choices in (
+                ("sort", "topic_sort", {"Most publications", "Fewest publications", "Name A–Z", "Name Z–A", "Latest publication year"}),
+                ("chart", "topic_chart_view", {"Bars", "Line", "Donut", "Table"}),
+                ("group", "topic_table_group", {"Year", "Type"}),
+            ):
+                value = st.query_params.get(param)
+                if value in choices:
+                    st.session_state[key] = value
+                    context[param] = value
+            st.session_state["expert_return_context"] = context
+        profile_id = st.query_params.get("researcher")
+        topic_id = st.query_params.get("topic")
+        if profile_id:
+            profile = load_sources().researcher_profile(profile_id)
+            if profile and profile.get("is_usi"):
+                open_profile(profile_id)
+        elif st.query_params.get("view") == "profile":
+            st.session_state["explore_page"] = "Researcher Profile"
+        elif topic_id:
+            entry = load_topic_catalogue().get(topic_id)
+            if entry:
+                submit_search(entry[0], topic_id)
+        elif st.query_params.get("q"):
+            submit_search(st.query_params["q"])
+    except (OSError, ValueError, KeyError):
+        pass  # The destination view handles unavailable exports.
 
 saved_query = st.session_state.get("submitted_topic", "")
 with st.container(key="site_header"):
@@ -479,6 +758,7 @@ with st.container(key="site_header"):
             required=True,
             label_visibility="collapsed",
             key="explore_page",
+            on_change=sync_navigation,
         )
 
     if page == "Find Experts":
@@ -487,7 +767,7 @@ with st.container(key="site_header"):
             with search_col:
                 topic = st.text_input(
                     "Research topic",
-                    value=saved_query,
+                    value=None if "expert_topic" in st.session_state else saved_query,
                     placeholder="Find experts by topic — e.g. machine learning",
                     label_visibility="collapsed",
                     key="expert_topic",
@@ -511,41 +791,50 @@ if page == "Researcher Profile":
     )
     with st.container(key="profile_dashboard"):
         with st.container(key="profile_panel_identity"):
-            identity_col, picker_col = st.columns([3, 2], vertical_alignment="center")
-            with picker_col:
-                researcher_picker, sort_picker = st.columns([3, 2])
-                with sort_picker:
-                    order = st.selectbox(
-                        "Sort researchers",
-                        ["Name A–Z", "Name Z–A", "Most publications", "Fewest publications"],
-                        key="researcher_sort",
-                    )
-                counts = {
-                    profile["id"]: sum(
-                        article_id in articles_by_id
-                        for article_id in set(profile.get("article_ids") or [])
-                    )
-                    for profile in profiles
-                }
-                if order == "Name Z–A":
-                    profiles.reverse()
-                elif order in {"Most publications", "Fewest publications"}:
-                    profiles.sort(
-                        key=lambda profile: counts[profile["id"]],
-                        reverse=order == "Most publications",
-                    )
-                with researcher_picker:
-                    researcher_id = st.selectbox(
-                        "Researcher",
-                        options=[profile["id"] for profile in profiles],
-                        format_func=lambda researcher_id: (
-                            f"{sources.profiles[researcher_id]['full_name']} · {counts[researcher_id]:,}"
-                            if order in {"Most publications", "Fewest publications"}
-                            else sources.profiles[researcher_id]["full_name"]
-                        ),
-                        index=None,
-                        placeholder="Select a researcher",
-                        key="selected_researcher",
+            identity_col = st.container()
+            researcher_picker, sort_picker, reset_picker = st.columns(
+                [5, 3, 1.8], vertical_alignment="bottom"
+            )
+            with sort_picker:
+                order = st.selectbox(
+                    "Sort researchers",
+                    ["Name A–Z", "Name Z–A", "Most publications", "Fewest publications"],
+                    key="researcher_sort",
+                )
+            counts = {
+                profile["id"]: sum(
+                    article_id in articles_by_id
+                    for article_id in set(profile.get("article_ids") or [])
+                )
+                for profile in profiles
+            }
+            if order == "Name Z–A":
+                profiles.reverse()
+            elif order in {"Most publications", "Fewest publications"}:
+                profiles.sort(
+                    key=lambda profile: counts[profile["id"]],
+                    reverse=order == "Most publications",
+                )
+            with researcher_picker:
+                if "selected_researcher" not in st.session_state and st.session_state.get("last_researcher"):
+                    st.session_state["selected_researcher"] = st.session_state["last_researcher"]
+                researcher_id = st.selectbox(
+                    "Researcher",
+                    options=[profile["id"] for profile in profiles],
+                    format_func=lambda researcher_id: (
+                        f"{sources.profiles[researcher_id]['full_name']} · {counts[researcher_id]:,}"
+                        if order in {"Most publications", "Fewest publications"}
+                        else sources.profiles[researcher_id]["full_name"]
+                    ),
+                    index=None,
+                    placeholder="Select a researcher",
+                    key="selected_researcher",
+                    on_change=remember_researcher,
+                )
+            with reset_picker:
+                if researcher_id is not None or order != "Name A–Z":
+                    st.button(
+                        "Reset profile", icon=":material/restart_alt:", on_click=reset_profile_view
                     )
             if researcher_id is None:
                 with identity_col:
@@ -691,49 +980,56 @@ if page == "Researcher Profile":
                 st.caption("Ranked by shared publications")
                 if not coauthors:
                     st.info("No identified co-authors in the current dataset.")
-                def show_coauthor(coauthor_id, shared_count):
-                    coauthor = sources.researcher_profile(coauthor_id)
-                    name = coauthor["full_name"] if coauthor else coauthor_id
-                    label = "publication" if shared_count == 1 else "publications"
-                    name_col, count_col = st.columns([3, 1], vertical_alignment="center")
-                    with name_col:
-                        if coauthor and coauthor.get("is_usi"):
-                            st.button(
-                                f"{name} ↗",
-                                key=f"profile_coauthor_{researcher_id}_{coauthor_id}",
-                                type="tertiary",
-                                on_click=open_profile,
-                                args=(coauthor_id,),
-                            )
-                        else:
-                            st.write(name)
-                    with count_col:
-                        st.markdown(
-                            f'<div class="profile-coauthor-count" aria-label="{shared_count} shared {label}">'
-                            f'{shared_count}</div>',
-                            unsafe_allow_html=True,
+                if coauthors:
+                    if st.button("Explore collaboration network", icon=":material/hub:"):
+                        explore_collaborations(
+                            sources, articles_by_id, researcher_id, profile["full_name"], coauthors
                         )
+                    def show_coauthor(coauthor_id, shared_count):
+                        coauthor = sources.researcher_profile(coauthor_id)
+                        name = coauthor["full_name"] if coauthor else coauthor_id
+                        label = "publication" if shared_count == 1 else "publications"
+                        name_col, count_col = st.columns([3, 1], vertical_alignment="center")
+                        with name_col:
+                            if coauthor and coauthor.get("is_usi"):
+                                st.button(
+                                    f"{name} ↗",
+                                    key=f"profile_coauthor_{researcher_id}_{coauthor_id}",
+                                    type="tertiary",
+                                    on_click=open_profile,
+                                    args=(coauthor_id,),
+                                )
+                            else:
+                                st.write(name)
+                        with count_col:
+                            st.markdown(
+                                f'<div class="profile-coauthor-count" aria-label="{shared_count} shared {label}">'
+                                f'{shared_count}</div>',
+                                unsafe_allow_html=True,
+                            )
 
-                expanded_key = f"profile_coauthors_expanded_{researcher_id}"
-                expanded = st.session_state.get(expanded_key, False)
-                for coauthor_id, shared_count in (coauthors if expanded else coauthors[:3]):
-                    show_coauthor(coauthor_id, shared_count)
-                if len(coauthors) > 3:
-                    st.button(
-                        "Show fewer co-authors" if expanded else f"Show {len(coauthors) - 3} more co-authors",
-                        key=f"{expanded_key}_toggle",
-                        type="tertiary",
-                        on_click=st.session_state.update,
-                        args=({expanded_key: not expanded},),
-                    )
+                    expanded_key = f"profile_coauthors_expanded_{researcher_id}"
+                    expanded = st.session_state.get(expanded_key, False)
+                    for coauthor_id, shared_count in (coauthors if expanded else coauthors[:3]):
+                        show_coauthor(coauthor_id, shared_count)
+                    if len(coauthors) > 3:
+                        st.button(
+                            "Show fewer co-authors" if expanded else f"Show {len(coauthors) - 3} more co-authors",
+                            key=f"{expanded_key}_toggle",
+                            type="tertiary",
+                            on_click=st.session_state.update,
+                            args=({expanded_key: not expanded},),
+                        )
 
     st.stop()
 
 if submitted:
-    st.session_state["submitted_topic"] = topic.strip()
+    query_text = topic.strip()
+    st.session_state["submitted_topic"] = query_text
     st.session_state.pop("submitted_topic_id", None)
     st.session_state.pop("expert_result", None)
     st.session_state.pop("expert_publication_limit", None)
+    sync_navigation()
     st.rerun()
 
 query = st.session_state.get("submitted_topic", "")
@@ -766,10 +1062,10 @@ if not query:
         st.info("No research topics are available in the catalogue.")
         st.stop()
 
-    preview_area, discovery_area = st.columns([2, 1])
     experts = None
-    with preview_area, st.container(key="topic_preview"):
-        picker, ordering = st.columns([3, 2])
+    matched_articles = []
+    with st.container(key="topic_preview"):
+        picker, ordering, reset_col = st.columns([5, 3, 1.6], vertical_alignment="bottom")
         with ordering:
             order = st.selectbox(
                 "Sort topics",
@@ -825,17 +1121,23 @@ if not query:
                         key="topic_chart_view",
                     )
 
+            selection_key = f"publication_bucket_{active_id}_{view}_{st.session_state.get('publication_bucket_revision', 0)}"
+            selected_bucket = None
+            dimension = "Year"
             if view == "Table":
+                st.caption("Select a row to see its publications.")
                 chart_label.markdown("**Publication counts**")
-                dimension = st.radio("Group by", ["Year", "Type"], horizontal=True)
+                dimension = st.radio("Group by", ["Year", "Type"], horizontal=True, key="topic_table_group")
                 counts = sorted(by_year.items()) if dimension == "Year" else by_type.most_common()
                 rows = [{dimension: str(value), "Publications": count} for value, count in counts]
                 missing_years = len(matched_articles) - sum(by_year.values())
                 if dimension == "Year" and missing_years:
                     rows.append({"Year": "Unknown", "Publications": missing_years})
-                render_publication_table(rows, dimension)
+                selected_bucket = render_publication_table(rows, dimension, f"{selection_key}_{dimension}")
             elif view == "Donut":
+                dimension = "Type"
                 chart_label.markdown("**Publications by type**")
+                st.caption("Select a slice to see its publications.")
                 type_counts = by_type.most_common()
                 palette = (
                     "#274fa5", "#427879", "#8b659a", "#a65b29",
@@ -870,7 +1172,7 @@ if not query:
                 }
                 donut_col, legend_col = st.columns(2, vertical_alignment="center")
                 with donut_col:
-                    st.vega_lite_chart(chart_spec, width="stretch", theme=None)
+                    selected_bucket = select_publication_bucket(chart_spec, dimension, selection_key)
                 with legend_col:
                     legend = "".join(
                         f'<li><span aria-hidden="true" style="background:{palette[index % len(palette)]}"></span>'
@@ -884,6 +1186,7 @@ if not query:
             else:
                 chart_label.markdown("**Publications by year**")
                 if by_year:
+                    st.caption("Select a point to see its publications." if view == "Line" else "Select a bar to see its publications.")
                     chart_spec = {
                         "background": "transparent",
                         "config": {
@@ -902,7 +1205,7 @@ if not query:
                         "mark": (
                             {"type": "bar", "cornerRadiusTopLeft": 3, "cornerRadiusTopRight": 3}
                             if view == "Bars"
-                            else {"type": "line", "point": True, "strokeWidth": 2.5}
+                            else {"type": "line", "strokeWidth": 2.5}
                         ),
                         "encoding": {
                             "x": {
@@ -921,63 +1224,97 @@ if not query:
                                 {"field": "Publications", "type": "quantitative"},
                             ],
                         },
-                        "height": 170,
+                        "height": 235,
                     }
-                    st.vega_lite_chart(chart_spec, width="stretch", theme=None)
+                    selected_bucket = select_publication_bucket(
+                        chart_spec, dimension, selection_key, line=view == "Line",
+                    )
                 else:
                     st.caption("No dated matches.")
 
-            if matched_articles:
-                st.markdown("**Matching publications**")
-                for article in matched_articles[:2]:
-                    st.text(article["title"])
-            st.button(
-                "See search results",
-                icon=":material/arrow_forward:",
-                icon_position="right",
-                on_click=submit_search,
-                args=(active_topic, active_id),
-            )
+            if selected_bucket is not None:
+                selected_articles = [
+                    article for article in matched_articles
+                    if publication_bucket(article, dimension) == str(selected_bucket)
+                ]
+                if selected_articles:
+                    heading, action = st.columns([4, 1], vertical_alignment="center")
+                    heading.markdown(f"**{len(selected_articles)} publications · {escape(str(selected_bucket))}**")
+                    action.button("Clear selection", on_click=clear_publication_bucket)
+                    with st.container(height=min(360, len(selected_articles) * 46 + 34), border=True):
+                        for article in selected_articles:
+                            render_preview_publication(article)
 
-    with discovery_area, st.container(key="researcher_list"):
-        if experts is not None:
-            st.subheader("USI authors on this topic")
-            st.caption("Ranked by publications on this topic")
-            if not experts:
-                st.caption("No USI profiles found for this topic.")
-            for researcher_id, profile, publications in experts:
-                name = profile["full_name"] if profile else researcher_id
-                publication_label = "publication" if len(publications) == 1 else "publications"
-                st.button(
-                    f"**{name}** · {len(publications)} {publication_label} →",
-                    key=f"preview_profile_{researcher_id}",
-                    on_click=open_profile,
-                    args=(researcher_id,),
-                    type="tertiary",
-                    disabled=not (profile and profile.get("is_usi")),
-                )
+    default_topic = min(
+        topic_catalogue,
+        key=lambda key: (-len(topic_catalogue[key][1]), topic_catalogue[key][0].casefold(), key),
+    )
+    chart = st.session_state.get("topic_chart_view", "Bars")
+    group = st.session_state.get("topic_table_group", "Year")
+    browse_context = {}
+    if active_id != default_topic or order != "Most publications" or chart != "Bars" or group != "Year":
+        browse_context = {"browse": active_id, "sort": order, "chart": chart, "group": group}
+    st.session_state["expert_return_context"] = browse_context
+    sync_navigation()
 
-    with discovery_area, st.container(key="recent_publications"):
-        st.subheader("Recent publications across USI")
-        recent = sorted(
-            (
-                article for article in articles_by_id.values()
-                if article.get("year")
-                and (article.get("url") or "").startswith("https://search.usi.ch/")
-            ),
-            key=lambda article: (-article["year"], article["title"].casefold()),
-        )[:4]
-        if not recent:
-            st.info("Recent publications are unavailable.")
-        for article in recent:
-            title = escape(article["title"])
-            url = escape(article["url"], quote=True)
-            year = int(article["year"])
+    if browse_context:
+        with reset_col:
+            st.button("Reset view", icon=":material/restart_alt:", on_click=reset_topic_view)
+
+    with st.container(key="home_publications"):
+        authors_col, matching_col, latest_col = st.columns([1, 1.4, 1.4], gap="large")
+        with authors_col:
+            if experts is not None:
+                st.subheader("USI authors on this topic")
+                st.caption("Ranked by publications on this topic")
+                if not experts:
+                    st.caption("No USI profiles found for this topic.")
+                for researcher_id, profile, publications in experts:
+                    name = profile["full_name"] if profile else researcher_id
+                    publication_label = "publication" if len(publications) == 1 else "publications"
+                    detail = f"{len(publications)} {publication_label}"
+                    if profile and profile.get("is_usi"):
+                        context = {"researcher": researcher_id, **browse_context}
+                        href = escape("?" + urlencode(context), quote=True)
+                        st.markdown(
+                            f'<a class="home-route" href="{href}" target="_self">'
+                            f'<strong>{escape(name)}</strong> · {detail} →</a>',
+                            unsafe_allow_html=True,
+                        )
+                    else:
+                        st.text(f"{name} · {detail}")
+        with matching_col:
+            st.subheader("Recent publications on this topic")
+            if not matched_articles:
+                st.caption("No matching publications available.")
+            for article in matched_articles[:3]:
+                render_preview_publication(article)
+            href = escape("?" + urlencode({"topic": active_id}), quote=True)
             st.markdown(
-                f'<div class="recent-publication-row"><a href="{url}" target="_blank" '
-                f'rel="noopener noreferrer">{title}</a><time datetime="{year}">{year}</time></div>',
+                f'<a class="home-route" href="{href}" target="_self">See search results →</a>',
                 unsafe_allow_html=True,
             )
+        with latest_col:
+            st.subheader("Recent publications across USI")
+            recent = sorted(
+                (
+                    article for article in articles_by_id.values()
+                    if article.get("year")
+                    and (article.get("url") or "").startswith("https://search.usi.ch/")
+                ),
+                key=lambda article: (-article["year"], article["title"].casefold()),
+            )[:3]
+            if not recent:
+                st.info("Recent publications are unavailable.")
+            for article in recent:
+                title = escape(article["title"])
+                url = escape(article["url"], quote=True)
+                year = int(article["year"])
+                st.markdown(
+                    f'<div class="recent-publication-row"><a href="{url}" target="_blank" '
+                    f'rel="noopener noreferrer">{title}</a><time datetime="{year}">{year}</time></div>',
+                    unsafe_allow_html=True,
+                )
 
     st.stop()
 
