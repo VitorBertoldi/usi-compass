@@ -7,6 +7,7 @@ Run from the project root:
     uv run python -m usi_compass.es_search.load
 """
 
+import argparse
 from collections.abc import Iterator
 
 from elasticsearch import ConnectionError as ESConnectionError
@@ -21,7 +22,6 @@ from usi_compass.es_search.config import (
     VECTOR_SIZE,
 )
 from usi_compass.es_search.documents import read_jsonl
-from usi_compass.es_search.embeddings import embed, load_model
 from usi_compass.es_search.mappings import (
     ARTICLES_MAPPING,
     INDEX_SETTINGS,
@@ -31,6 +31,8 @@ from usi_compass.es_search.mappings import (
 
 def add_vectors(articles: list[dict]) -> None:
     """Compute the meaning vector of every article from its `embedding_text`."""
+    from usi_compass.es_search.embeddings import embed, load_model
+
     if not articles:
         raise SystemExit(f"No articles found in {ARTICLES_FILE.name}.")
 
@@ -82,10 +84,14 @@ def connect() -> Elasticsearch:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Rebuild the USI search indices.")
+    parser.add_argument("--full-text-only", action="store_true", help="Skip computing embeddings; semantic search needs a full reload.")
+    args = parser.parse_args()
     es = connect()
 
     articles = read_jsonl(ARTICLES_FILE)
-    add_vectors(articles)
+    if not args.full_text_only:
+        add_vectors(articles)
     researchers = read_jsonl(RESEARCHERS_FILE)
 
     for index, mapping, documents in [

@@ -10,13 +10,16 @@ elasticsearch.ConnectionError if the server is not running,
 elasticsearch.NotFoundError if an index has not been loaded.
 """
 
+from __future__ import annotations
+
 from functools import cache
+from typing import TYPE_CHECKING
 
 from elasticsearch import Elasticsearch, NotFoundError
-from sentence_transformers import SentenceTransformer
 
 from usi_compass.es_search.config import ARTICLES_INDEX, ES_URL, RESEARCHERS_INDEX
-from usi_compass.es_search.embeddings import embed, load_model
+if TYPE_CHECKING:
+    from sentence_transformers import SentenceTransformer
 
 # Article fields searched by words; ^n makes a match in that field count n times more.
 ARTICLE_TEXT_FIELDS = ["title^3", "keywords^2", "topics^2", "abstract"]
@@ -41,17 +44,21 @@ CANDIDATES = 100
 @cache
 def client() -> Elasticsearch:
     """Return one shared connection to Elasticsearch."""
-    return Elasticsearch(ES_URL)
+    return Elasticsearch(ES_URL, request_timeout=3, max_retries=0)
 
 
 @cache
 def model() -> SentenceTransformer:
     """Return the embedding model, loaded once on first use."""
+    from usi_compass.es_search.embeddings import load_model
+
     return load_model()
 
 
 def text_vector(text: str) -> list[float]:
     """Turn a free text into a vector comparable with the article vectors."""
+    from usi_compass.es_search.embeddings import embed
+
     return embed(model(), [text])[0].tolist()
 
 
@@ -88,6 +95,8 @@ def search_articles(
     year_to: int | None = None,
     types: list[str] | None = None,
     size: int = 10,
+    *,
+    require_all_terms: bool = False,
 ) -> list[dict]:
     """Full-text search of articles, ranked by BM25, with optional filters.
 
@@ -104,11 +113,14 @@ def search_articles(
     if types:
         filters.append({"terms": {"type": types}})
 
+    match = topic_query(text) if require_all_terms else {
+        "multi_match": {"query": text, "fields": ARTICLE_TEXT_FIELDS}
+    }
     response = client().search(
         index=ARTICLES_INDEX,
         query={
             "bool": {
-                "must": {"multi_match": {"query": text, "fields": ARTICLE_TEXT_FIELDS}},
+                "must": match,
                 "filter": filters,
             }
         },

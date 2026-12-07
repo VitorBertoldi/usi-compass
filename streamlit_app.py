@@ -4,6 +4,7 @@ import csv
 from collections import Counter
 from io import StringIO
 from html import escape
+from hashlib import sha256
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -41,6 +42,24 @@ def profile_coauthors(sources, researcher_id):
         except (DriverError, Neo4jError):
             pass
     return sources.coauthors(researcher_id), "local exports"
+
+
+def search_profile_matches(sources, query):
+    try:
+        from elasticsearch import ConnectionError, ConnectionTimeout, NotFoundError
+        from usi_compass.es_search.queries import search_articles
+    except ModuleNotFoundError as exc:
+        if exc.name != "elasticsearch":
+            raise
+    else:
+        try:
+            hits = search_articles(query, size=30, require_all_terms=True)
+            catalogue = load_profile_articles()
+            articles = [catalogue.get(hit["id"], hit) for hit in hits]
+            return rank_experts(sources, articles), "Elasticsearch"
+        except (ConnectionError, ConnectionTimeout, NotFoundError):
+            pass
+    return find_experts(sources, query), "local exports"
 
 
 @st.cache_data
@@ -284,7 +303,6 @@ def submit_search(topic, topic_id=None):
     st.session_state["submitted_topic"] = topic
     st.session_state["expert_topic"] = topic
     st.session_state["submitted_topic_id"] = topic_id
-    st.session_state.pop("expert_result", None)
     st.session_state.pop("expert_publication_limit", None)
     sync_navigation()
 
@@ -1056,7 +1074,6 @@ if submitted:
     query_text = topic.strip()
     st.session_state["submitted_topic"] = query_text
     st.session_state.pop("submitted_topic_id", None)
-    st.session_state.pop("expert_result", None)
     st.session_state.pop("expert_publication_limit", None)
     sync_navigation()
     st.rerun()
@@ -1353,19 +1370,21 @@ try:
     if reported_topic_id:
         _, matching = load_topic_catalogue()[reported_topic_id]
         results = rank_experts(sources, matching.values())
+        search_source = "topic catalogue"
     else:
-        results = find_experts(sources, query)
+        results, search_source = search_profile_matches(sources, query)
 except (OSError, ValueError, KeyError):
     st.error("Unable to read the database exports from data/load.")
     st.stop()
 
 if not results:
+    st.caption(f"Source: {search_source}")
     st.info("No USI researchers found for this topic.")
     st.stop()
 
 summary, reset = st.columns([4, 1], vertical_alignment="center")
 with summary:
-    st.caption(f"{len(results)} researchers found for “{query}”")
+    st.caption(f"{len(results)} researchers found for “{query}” · Source: {search_source}")
 with reset:
     st.button("Explore topics", on_click=submit_search, args=("",), width="stretch")
 results_by_id = {
@@ -1379,18 +1398,22 @@ with index_col:
     with st.container(key="expert_index", border=True):
         st.subheader("Researchers")
         st.caption("Ordered by matching publications")
+        labels = {
+            researcher_id: (
+                f"{(profile or {}).get('full_name') or researcher_id} · {len(articles)} matching"
+            )
+            for researcher_id, (profile, articles) in results_by_id.items()
+        }
+        # Refresh the widget when counts change even if the selected ID stays the same.
+        signature = sha256(repr((query, list(labels.items()))).encode()).hexdigest()
         selected_id = st.selectbox(
             "Select a researcher",
-            options=list(results_by_id),
-            format_func=lambda researcher_id: (
-                f"{(results_by_id[researcher_id][0] or {}).get('full_name') or researcher_id}"
-                f" · {len(results_by_id[researcher_id][1])} matching"
-            ),
-            key="expert_result",
+            options=list(labels),
+            format_func=labels.__getitem__,
+            key=f"expert_result_{signature}",
             on_change=st.session_state.pop,
             args=("expert_publication_limit", None),
         )
-
 with detail_col:
     with st.container(key="expert_detail", border=True):
         profile, articles = results_by_id[selected_id]
