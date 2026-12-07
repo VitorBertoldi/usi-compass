@@ -16,6 +16,33 @@ from usi_compass.find_experts import ExportSources, find_experts, rank_experts, 
 def load_sources():
     return ExportSources(Path(__file__).resolve().parent / "data" / "load")
 
+@st.cache_resource
+def load_neo4j_driver():
+    from neo4j import GraphDatabase
+
+    return GraphDatabase.driver(
+        "bolt://localhost:7687", auth=None, connection_timeout=2,
+        connection_acquisition_timeout=3, max_transaction_retry_time=0,
+    )
+
+
+def profile_coauthors(sources, researcher_id):
+    try:
+        from neo4j.exceptions import DriverError, Neo4jError
+        from usi_compass.neo4j.queries import top_coauthors
+    except ModuleNotFoundError as exc:
+        if exc.name != "neo4j":
+            raise
+    else:
+        try:
+            with load_neo4j_driver().session(database="neo4j") as session:
+                rows = top_coauthors(session, researcher_id)
+            return [(row["id"], row["shared_articles"]) for row in rows], "Neo4j"
+        except (DriverError, Neo4jError):
+            pass
+    return sources.coauthors(researcher_id), "local exports"
+
+
 @st.cache_data
 def load_profile_articles():
     path = Path(__file__).resolve().parent / "data" / "load" / "mongodb" / "articles.jsonl"
@@ -852,7 +879,7 @@ if page == "Researcher Profile":
                 key=lambda article: (-(article.get("year") or 0), article["title"].casefold())
             )
 
-            coauthors = sources.coauthors(researcher_id)
+            coauthors, coauthor_source = profile_coauthors(sources, researcher_id)
 
             with identity_col:
                 st.caption("Researcher overview")
@@ -860,7 +887,9 @@ if page == "Researcher Profile":
                 identity = [profile.get("role"), " · ".join(profile.get("affiliations") or [])]
                 if any(identity):
                     st.caption(" · ".join(value for value in identity if value))
-                st.markdown(f"**{len(publications):,}** publications in the catalogue")
+                publication_count = len(publications)
+                publication_label = "publication" if publication_count == 1 else "publications"
+                st.markdown(f"**{publication_count:,}** {publication_label} in the catalogue")
 
             if profile.get("biography") or profile.get("research_interests"):
                 with st.expander(
@@ -977,7 +1006,7 @@ if page == "Researcher Profile":
         with sidebar:
             with st.container(key="profile_panel_coauthors"):
                 st.subheader("Top co-authors")
-                st.caption("Ranked by shared publications")
+                st.caption(f"Ranked by shared publications · Source: {coauthor_source}")
                 if not coauthors:
                     st.info("No identified co-authors in the current dataset.")
                 if coauthors:

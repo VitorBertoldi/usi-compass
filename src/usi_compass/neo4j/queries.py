@@ -16,7 +16,7 @@ Row = dict[str, Any]
 TOP_COAUTHORS = """
 MATCH (r:Researcher {id: $researcher_id})-[:AUTHORED]->(a:Article)<-[:AUTHORED]-(co:Researcher)
 RETURN co.id AS id, co.full_name AS name, co.is_usi AS is_usi, count(DISTINCT a) AS shared_articles
-ORDER BY shared_articles DESC, name
+ORDER BY shared_articles DESC, id
 LIMIT $limit
 """
 
