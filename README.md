@@ -119,7 +119,7 @@ Each query runner executes the 7 queries with example inputs.
 | Database | Load | Run the 7 queries | Docs |
 | --- | --- | --- | --- |
 | Neo4j | `uv run python -m usi_compass.neo4j.load` | `uv run python -m usi_compass.neo4j.queries` | [docs/neo4j.md](docs/neo4j.md) |
-| MongoDB | `uv run python -m usi_compass.mongodb.loader` | `uv run python -m usi_compass.mongodb.queries` | – |
+| MongoDB | `uv run python -m usi_compass.mongodb.loader` | `uv run python -m usi_compass.mongodb.queries` (saves to `results/mongodb/`) | [docs/mongodb.md](docs/mongodb.md) |
 | Elasticsearch | `uv run python -m usi_compass.es_search.load` | `uv run python -m usi_compass.es_search.run_queries` (saves to `results/elasticsearch/`) | [es_search/README.md](src/usi_compass/es_search/README.md) |
 
 The Elasticsearch loader downloads the embedding model (~90 MB) on first run.

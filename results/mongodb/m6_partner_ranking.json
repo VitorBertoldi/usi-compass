@@ -1,0 +1,150 @@
+{
+  "query": "M6",
+  "function": "m6_partner_ranking",
+  "description": "Rank partner institutions by the number of distinct collaborating USI researchers.",
+  "parameters": {
+    "limit": 20
+  },
+  "results": [
+    {
+      "partner_id": "inst:I93860229",
+      "name": "Politecnico di Milano",
+      "country": "IT",
+      "usi_researchers": 38,
+      "articles": 76
+    },
+    {
+      "partner_id": "inst:I35440088",
+      "name": "ETH Zurich",
+      "country": "CH",
+      "usi_researchers": 28,
+      "articles": 42
+    },
+    {
+      "partner_id": "inst:I202697423",
+      "name": "University of Zurich",
+      "country": "CH",
+      "usi_researchers": 27,
+      "articles": 17
+    },
+    {
+      "partner_id": "inst:I1326498283",
+      "name": "Institut national de recherche en sciences et technologies du numérique",
+      "country": "FR",
+      "usi_researchers": 21,
+      "articles": 12
+    },
+    {
+      "partner_id": "inst:I5124864",
+      "name": "École Polytechnique Fédérale de Lausanne",
+      "country": "CH",
+      "usi_researchers": 18,
+      "articles": 52
+    },
+    {
+      "partner_id": "inst:I34352273",
+      "name": "Maastricht University",
+      "country": "NL",
+      "usi_researchers": 15,
+      "articles": 8
+    },
+    {
+      "partner_id": "inst:I2800512976",
+      "name": "Czech Academy of Sciences, Astronomical Institute",
+      "country": "CZ",
+      "usi_researchers": 15,
+      "articles": 7
+    },
+    {
+      "partner_id": "inst:I66752286",
+      "name": "University of Milano-Bicocca",
+      "country": "IT",
+      "usi_researchers": 14,
+      "articles": 30
+    },
+    {
+      "partner_id": "inst:I97018004",
+      "name": "Stanford University",
+      "country": "US",
+      "usi_researchers": 14,
+      "articles": 8
+    },
+    {
+      "partner_id": "inst:I158438070",
+      "name": "Universidad de La Laguna",
+      "country": "ES",
+      "usi_researchers": 13,
+      "articles": 15
+    },
+    {
+      "partner_id": "inst:I1294671590",
+      "name": "Centre National de la Recherche Scientifique",
+      "country": "FR",
+      "usi_researchers": 12,
+      "articles": 14
+    },
+    {
+      "partner_id": "inst:I205783295",
+      "name": "Cornell University",
+      "country": "US",
+      "usi_researchers": 11,
+      "articles": 12
+    },
+    {
+      "partner_id": "inst:I15057530",
+      "name": "Université de Bordeaux",
+      "country": "FR",
+      "usi_researchers": 11,
+      "articles": 3
+    },
+    {
+      "partner_id": "inst:I4210086115",
+      "name": "Electrophysiology and Heart Modeling Institute",
+      "country": "FR",
+      "usi_researchers": 11,
+      "articles": 3
+    },
+    {
+      "partner_id": "inst:I4210166017",
+      "name": "Institut de Mathématiques de Bordeaux",
+      "country": "FR",
+      "usi_researchers": 11,
+      "articles": 3
+    },
+    {
+      "partner_id": "inst:I4405261008",
+      "name": "CARMEN: Modélisation et calculs pour l'électrophysiologie cardiaque",
+      "country": "FR",
+      "usi_researchers": 11,
+      "articles": 3
+    },
+    {
+      "partner_id": "inst:I134820265",
+      "name": "Consejo Superior de Investigaciones Científicas",
+      "country": "ES",
+      "usi_researchers": 10,
+      "articles": 12
+    },
+    {
+      "partner_id": "inst:I20089843",
+      "name": "Princeton University",
+      "country": "US",
+      "usi_researchers": 10,
+      "articles": 7
+    },
+    {
+      "partner_id": "inst:I4210155236",
+      "name": "National Research Council",
+      "country": "IT",
+      "usi_researchers": 10,
+      "articles": 7
+    },
+    {
+      "partner_id": "inst:I47508984",
+      "name": "Imperial College London",
+      "country": "GB",
+      "usi_researchers": 10,
+      "articles": 5
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "query": "M7",
+  "function": "m7_top_topics",
+  "description": "Identify the most frequent research topics for each department over a selected period.",
+  "parameters": {
+    "start_year": 2020,
+    "end_year": 2024,
+    "top_n": 5
+  },
+  "results": [
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "articles": 80,
+      "top_topics": [
+        {
+          "topic_id": "topic:T10142",
+          "topic": "Formal Methods in Verification",
+          "field": "Computer Science",
+          "articles": 15
+        },
+        {
+          "topic_id": "topic:T11245",
+          "topic": "Advanced Numerical Analysis Techniques",
+          "field": "Engineering",
+          "articles": 10
+        },
+        {
+          "topic_id": "topic:T11273",
+          "topic": "Advanced Graph Neural Networks",
+          "field": "Computer Science",
+          "articles": 6
+        },
+        {
+          "topic_id": "topic:T12481",
+          "topic": "Digital Accessibility for Disabilities",
+          "field": "Social Sciences",
+          "articles": 5
+        },
+        {
+          "topic_id": "topic:T10533",
+          "topic": "Teaching and Learning Programming",
+          "field": "Computer Science",
+          "articles": 3
+        }
+      ]
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "articles": 23,
+      "top_topics": [
+        {
+          "topic_id": "topic:T10514",
+          "topic": "Numerical methods in engineering",
+          "field": "Engineering",
+          "articles": 3
+        },
+        {
+          "topic_id": "topic:T12809",
+          "topic": "Contact Mechanics and Variational Inequalities",
+          "field": "Engineering",
+          "articles": 3
+        },
+        {
+          "topic_id": "topic:T10217",
+          "topic": "Cardiac electrophysiology and arrhythmias",
+          "field": "Medicine",
+          "articles": 2
+        },
+        {
+          "topic_id": "topic:T10288",
+          "topic": "Fractional Differential Equations Solutions",
+          "field": "Mathematics",
+          "articles": 2
+        },
+        {
+          "topic_id": "topic:T10339",
+          "topic": "Advanced Numerical Methods in Computational Mathematics",
+          "field": "Engineering",
+          "articles": 2
+        }
+      ]
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "articles": 58,
+      "top_topics": [
+        {
+          "topic_id": "topic:T10260",
+          "topic": "Software Engineering Research",
+          "field": "Computer Science",
+          "articles": 31
+        },
+        {
+          "topic_id": "topic:T10743",
+          "topic": "Software Testing and Debugging Techniques",
+          "field": "Computer Science",
+          "articles": 13
+        },
+        {
+          "topic_id": "topic:T10533",
+          "topic": "Teaching and Learning Programming",
+          "field": "Computer Science",
+          "articles": 5
+        },
+        {
+          "topic_id": "topic:T10799",
+          "topic": "Data Visualization and Analytics",
+          "field": "Computer Science",
+          "articles": 2
+        },
+        {
+          "topic_id": "topic:T11450",
+          "topic": "Model-Driven Software Engineering Techniques",
+          "field": "Computer Science",
+          "articles": 2
+        }
+      ]
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "articles": 52,
+      "top_topics": [
+        {
+          "topic_id": "topic:T10142",
+          "topic": "Formal Methods in Verification",
+          "field": "Computer Science",
+          "articles": 5
+        },
+        {
+          "topic_id": "topic:T10714",
+          "topic": "Software-Defined Networks and 5G",
+          "field": "Computer Science",
+          "articles": 5
+        },
+        {
+          "topic_id": "topic:T10792",
+          "topic": "Matrix Theory and Algorithms",
+          "field": "Computer Science",
+          "articles": 5
+        },
+        {
+          "topic_id": "topic:T10136",
+          "topic": "Statistical Methods and Inference",
+          "field": "Mathematics",
+          "articles": 4
+        },
+        {
+          "topic_id": "topic:T10772",
+          "topic": "Distributed systems and fault tolerance",
+          "field": "Computer Science",
+          "articles": 4
+        }
+      ]
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "articles": 34,
+      "top_topics": [
+        {
+          "topic_id": "topic:T10251",
+          "topic": "Solar and Space Plasma Dynamics",
+          "field": "Physics and Astronomy",
+          "articles": 22
+        },
+        {
+          "topic_id": "topic:T10346",
+          "topic": "Magnetic confinement fusion research",
+          "field": "Physics and Astronomy",
+          "articles": 7
+        },
+        {
+          "topic_id": "topic:T10039",
+          "topic": "Stellar, planetary, and galactic studies",
+          "field": "Physics and Astronomy",
+          "articles": 1
+        },
+        {
+          "topic_id": "topic:T10360",
+          "topic": "Fluid Dynamics and Turbulent Flows",
+          "field": "Engineering",
+          "articles": 1
+        },
+        {
+          "topic_id": "topic:T10792",
+          "topic": "Matrix Theory and Algorithms",
+          "field": "Computer Science",
+          "articles": 1
+        }
+      ]
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "articles": 17,
+      "top_topics": [
+        {
+          "topic_id": "topic:T10136",
+          "topic": "Statistical Methods and Inference",
+          "field": "Mathematics",
+          "articles": 4
+        },
+        {
+          "topic_id": "topic:T10064",
+          "topic": "Complex Network Analysis Techniques",
+          "field": "Physics and Astronomy",
+          "articles": 2
+        },
+        {
+          "topic_id": "topic:T10399",
+          "topic": "Hydrocarbon exploration and reservoir analysis",
+          "field": "Earth and Planetary Sciences",
+          "articles": 2
+        },
+        {
+          "topic_id": "topic:T10637",
+          "topic": "Advanced Clustering Algorithms Research",
+          "field": "Computer Science",
+          "articles": 2
+        },
+        {
+          "topic_id": "topic:T10100",
+          "topic": "Metaheuristic Optimization Algorithms Research",
+          "field": "Computer Science",
+          "articles": 1
+        }
+      ]
+    },
+    {
+      "department_id": "unit:600",
+      "department": "Euler Institute",
+      "articles": 2,
+      "top_topics": [
+        {
+          "topic_id": "topic:T11413",
+          "topic": "Risk and Portfolio Optimization",
+          "field": "Decision Sciences",
+          "articles": 1
+        },
+        {
+          "topic_id": "topic:T12814",
+          "topic": "Gaussian Processes and Bayesian Inference",
+          "field": "Computer Science",
+          "articles": 1
+        }
+      ]
+    }
+  ]
+}

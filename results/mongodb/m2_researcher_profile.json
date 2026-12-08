@@ -1,0 +1,123 @@
+{
+  "query": "M2",
+  "function": "m2_researcher_profile",
+  "description": "Retrieve a researcher profile with associated publications and available research information.",
+  "parameters": {
+    "researcher_id": "person:83636b7ab2950f852dbd345e9220c266"
+  },
+  "results": {
+    "id": "person:83636b7ab2950f852dbd345e9220c266",
+    "full_name": "Ernst-Jan Camiel Wit",
+    "is_usi": true,
+    "has_usi_profile": true,
+    "role": "Dean",
+    "institute_id": "unit:507",
+    "institute_ids": [
+      "unit:507"
+    ],
+    "affiliations": [
+      "Faculty of Informatics",
+      "Institute of Computing (CI)"
+    ],
+    "country": "CH",
+    "orcid": "https://orcid.org/0000-0002-3671-9610",
+    "research_interests": null,
+    "biography": "Professor Ernst C. Wit is Professor of Statistics and Data Science at the Università della Svizzera italiana in Lugano, Switzerland. He serves as the director of the Institute of Computing and as vice dean of the Faculty of Informatics. Prof. Wit obtained PhDs in Philosophy (1997, Penn State) and Statistics (2000, University of Chicago) in the US. From 2000 until 2005 he was in the Statistics Department at the University of Glasgow, where he became a Reader. In 2005 he became head of the Medical Statistics Unit (12 FTE) at the University of Lancaster as full professor. As Director he implemented a thriving Master in Statistics programme. From 2008 until 2018 Wit was at the University of Groningen, for the last 4 years as head of the Mathematics Department. Since 2018 he is working in Switzerland, where he has continued to work on methodological development in high-dimensional inference with a specific focus on network modelling. He is the author of 160 peer-reviewed publications. He has served as the President of the European Bernoulli Society and as member of the Board of Directors of the International Biometrics Society. He was president of the Dutch Biostatistics Society. He is a founding member of the Data Science and Systems Complexity Center (DSSC), which also established a Data Science Master and a Statistics and Big Data Master, at the University of Groningen. Wit has presided over a European COST Action, entitled COSTNET (CA15109, 2015-2020), that has dealt with novel methods for statistical network science and that brought together over 500 researchers from 34 countries throughout Europe. Currently, Wit is leading 2 SNSF projects on Sparse Network Inference and on the Dynamics of Innovation. He is a co-PI on the EU Periscope project on modelling the side-effects of the Covid-19 pandemic. Furthermore, Wit advises the Ministry of Internal Affairs in the Netherlands on statistical matters relating to elections and referendums since 2014.",
+    "competence_areas": [
+      "Computational Sciences",
+      "Data driven methods",
+      "Data Modeling",
+      "Data Science",
+      "Social Network Science"
+    ],
+    "profile_url": "https://search.usi.ch/en/people/83636b7ab2950f852dbd345e9220c266/wit-ernst-jan-camiel",
+    "openalex_author_ids": [
+      "A5068403840"
+    ],
+    "article_count": 5,
+    "departments": [
+      {
+        "id": "unit:507",
+        "name": "Institute of Computing",
+        "acronym": "CI"
+      }
+    ],
+    "publications": [
+      {
+        "id": "pub:23431",
+        "title": "A predictive model for planning emergency events rescue during COVID-19 in Lombardy, Italy",
+        "year": 2024,
+        "type": "Journal Article",
+        "venue": "Statistical Methods and Applications",
+        "doi": null,
+        "cited_by_count": 1,
+        "authors": [
+          "Angela Andreella",
+          "Antonietta Mira",
+          "Spyros E. Balafas",
+          "Ernst C. Wit",
+          "Fabrizio Ruggeri",
+          "Giovanni Nattino",
+          "Giulia Irene Ghilardi",
+          "Guido Bertolini"
+        ]
+      },
+      {
+        "id": "pub:35928",
+        "title": "Bayesian poisson regression tensor train decomposition model for learning mortality pattern changes during COVID-19 pandemic",
+        "year": 2024,
+        "type": "Journal Article",
+        "venue": "Journal of applied statistics",
+        "doi": "10.1080/02664763.2024.2411608",
+        "cited_by_count": 1,
+        "authors": [
+          "Wei Zhang",
+          "Antonietta Mira",
+          "Ernst C. Wit"
+        ]
+      },
+      {
+        "id": "pub:35984",
+        "title": "Modeling non-linear effects with neural networks in Relational Event Models",
+        "year": 2024,
+        "type": "Journal Article",
+        "venue": "Social networks",
+        "doi": "10.1016/j.socnet.2024.05.004",
+        "cited_by_count": 11,
+        "authors": [
+          "Edoardo Filippi-Mazzola",
+          "Ernst C. Wit"
+        ]
+      },
+      {
+        "id": "pub:36037",
+        "title": "Generative models for periodicity detection in noisy signals",
+        "year": 2024,
+        "type": "Journal Article",
+        "venue": "Clocks & sleep",
+        "doi": "10.3390/clockssleep6030025",
+        "cited_by_count": 2,
+        "authors": [
+          "Ezekiel Barnett",
+          "Olga Kaiser",
+          "Jonathan Masci",
+          "Ernst C. Wit",
+          "Stephany Fulda"
+        ]
+      },
+      {
+        "id": "pub:36143",
+        "title": "Dynamic latent space relational event model",
+        "year": 2023,
+        "type": "Journal Article",
+        "venue": "Journal of the Royal Statistical Society. Series A. Statistics in society",
+        "doi": "10.1093/jrsssa/qnad042",
+        "cited_by_count": 19,
+        "authors": [
+          "Igor Artico",
+          "Ernst C. Wit"
+        ]
+      }
+    ]
+  }
+}
