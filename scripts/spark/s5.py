@@ -3,7 +3,7 @@
 From the repository root:
     uv run --with pyspark==4.3.0 python scripts/spark/s5.py
 
-Uses the MongoDB exports; comparing against live M6 is a separate check.
+Uses the same counting and ordering rules as MongoDB M6.
 """
 
 from pathlib import Path
@@ -14,27 +14,28 @@ from pyspark.sql import SparkSession, functions as F
 
 def rank_partners(articles, institutions):
     collaborations = (
-        articles.filter(F.col("has_openalex") & (F.col("author_count") <= 50))
+        articles.filter(F.col("author_count") <= 50)
         .select(
-            "partner_ids",
-            F.explode(F.filter("authors", lambda author: author.is_usi)).alias("author"),
-        )
-        .select(
-            F.col("author.researcher_id").alias("researcher_id"),
+            F.col("id").alias("article_id"),
             F.explode("partner_ids").alias("institution_id"),
+            F.filter("authors", lambda author: author.is_usi).alias("usi_authors"),
         )
-        .filter(F.col("researcher_id").isNotNull())
+        # Retain article–partner pairs even when there is no identified USI author.
+        .withColumn("author", F.explode_outer("usi_authors"))
     )
     return (
         collaborations.groupBy("institution_id")
-        .agg(F.countDistinct("researcher_id").alias("usi_researchers"))
+        .agg(
+            F.countDistinct("author.researcher_id").alias("usi_researchers"),
+            F.countDistinct("article_id").alias("articles"),
+        )
         .join(
             institutions.select(F.col("id").alias("institution_id"), "name", "country"),
             "institution_id",
             "left",
         )
-        .select("institution_id", "name", "country", "usi_researchers")
-        .orderBy(F.desc("usi_researchers"), "name", "institution_id")
+        .select("institution_id", "name", "country", "usi_researchers", "articles")
+        .orderBy(F.desc("usi_researchers"), F.desc("articles"), "institution_id")
     )
 
 
