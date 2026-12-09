@@ -41,7 +41,9 @@ Join an enrichment row or an authorship to its article with `pub_id`, and a fund
 ### Shared rules for queries (everyone counts the same way)
 
 1. **Coverage:** authorships and partners exist only for the 1,020 articles matched in OpenAlex.
-   The other 255 are *unknown*, not "no external collaboration": use the 1,020 as denominator and say so.
+   The other 255 are *unknown*, not "no external collaboration": compute rates over the matched articles,
+   and report alongside them all articles, the unknown count and the coverage (matched / all), as the
+   proposal asks for M5 and S4.
 2. **Departments:** an article belongs to an institute through its USI authors' institute roles.
    769 of the 1,020 matched articles can be linked to one of our 7 institutes (many PhD students have no institute role).
    Mention this coverage in department results (M3, M5, M7, N4).
@@ -108,6 +110,20 @@ the rest embed the title only).
 uv sync                    # Python 3.12 + dependencies
 docker compose up -d       # Neo4j :7474/:7687, MongoDB :27017, Elasticsearch :9200
 ```
+
+## Running each database
+
+Each loader creates its database from `data/load/` and can be rerun safely (no duplicates).
+Each query runner executes the 7 queries with example inputs.
+
+| Database | Load | Run the 7 queries | Docs |
+| --- | --- | --- | --- |
+| Neo4j | `uv run python -m usi_compass.neo4j.load` | `uv run python -m usi_compass.neo4j.queries` | [docs/neo4j.md](docs/neo4j.md) |
+| MongoDB | `uv run python -m usi_compass.mongodb.loader` | `uv run python -m usi_compass.mongodb.queries` (saves to `results/mongodb/`) | [docs/mongodb.md](docs/mongodb.md) |
+| Elasticsearch | `uv run python -m usi_compass.es_search.load` | `uv run python -m usi_compass.es_search.run_queries` (saves to `results/elasticsearch/`) | [es_search/README.md](src/usi_compass/es_search/README.md) |
+
+The Elasticsearch loader downloads the embedding model (~90 MB) on first run.
+Tests (skipped if the database is not running): `uv run pytest`.
 
 ## Rebuilding the data (not needed to use it)
 

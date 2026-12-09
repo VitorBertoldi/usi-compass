@@ -1,0 +1,2031 @@
+{
+  "query": "M3",
+  "function": "m3_publication_counts",
+  "description": "Calculate publication counts by department, year, and article type.",
+  "parameters": {},
+  "results": [
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": null,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2002,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2003,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2004,
+      "type": "Article in conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2004,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2005,
+      "type": "Article in conference proceedings",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2005,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2006,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2006,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2007,
+      "type": "Article in conference proceedings",
+      "articles": 15
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2007,
+      "type": "Book",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2007,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2008,
+      "type": "Article in conference proceedings",
+      "articles": 8
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2008,
+      "type": "Book",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2008,
+      "type": "Journal Article",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2008,
+      "type": "Patent",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2009,
+      "type": "Article in conference proceedings",
+      "articles": 10
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2009,
+      "type": "Book chapter",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2009,
+      "type": "Journal Article",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2010,
+      "type": "Article in conference proceedings",
+      "articles": 26
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2010,
+      "type": "Conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2010,
+      "type": "Journal Article",
+      "articles": 5
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2010,
+      "type": "Other publication",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2010,
+      "type": "Technical report",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2011,
+      "type": "Article in conference proceedings",
+      "articles": 11
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2011,
+      "type": "Book chapter",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2011,
+      "type": "Conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2011,
+      "type": "Journal Article",
+      "articles": 7
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2011,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2012,
+      "type": "Article in conference proceedings",
+      "articles": 13
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2012,
+      "type": "Book chapter",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2012,
+      "type": "Conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2012,
+      "type": "Journal Article",
+      "articles": 9
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2012,
+      "type": "Technical report",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2013,
+      "type": "Article in conference proceedings",
+      "articles": 13
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2013,
+      "type": "Book chapter",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2013,
+      "type": "Conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2013,
+      "type": "Journal Article",
+      "articles": 10
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2013,
+      "type": "Technical report",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2014,
+      "type": "Article in conference proceedings",
+      "articles": 13
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2014,
+      "type": "Book chapter",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2014,
+      "type": "Conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2014,
+      "type": "Journal Article",
+      "articles": 9
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2014,
+      "type": "Other publication",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2015,
+      "type": "Article in conference proceedings",
+      "articles": 18
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2015,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2015,
+      "type": "Conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2015,
+      "type": "Journal Article",
+      "articles": 7
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2015,
+      "type": "Report in scientific conference",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2015,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2016,
+      "type": "Article in conference proceedings",
+      "articles": 23
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2016,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2016,
+      "type": "Journal Article",
+      "articles": 8
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2017,
+      "type": "Article in conference proceedings",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2017,
+      "type": "Book",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2017,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2017,
+      "type": "Journal Article",
+      "articles": 12
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2018,
+      "type": "Article in conference proceedings",
+      "articles": 13
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2018,
+      "type": "Book chapter",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2018,
+      "type": "Journal Article",
+      "articles": 10
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2019,
+      "type": "Article in conference proceedings",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2019,
+      "type": "Conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2019,
+      "type": "Journal Article",
+      "articles": 10
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2020,
+      "type": "Article in conference proceedings",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2020,
+      "type": "Journal Article",
+      "articles": 7
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2020,
+      "type": "Other publication",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2021,
+      "type": "Article in conference proceedings",
+      "articles": 8
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2021,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2021,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2021,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2022,
+      "type": "Article in conference proceedings",
+      "articles": 11
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2022,
+      "type": "Book",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2022,
+      "type": "Conference poster",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2022,
+      "type": "Journal Article",
+      "articles": 12
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2023,
+      "type": "Article in conference proceedings",
+      "articles": 12
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2023,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2023,
+      "type": "Journal Article",
+      "articles": 7
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2024,
+      "type": "Article in conference proceedings",
+      "articles": 9
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2024,
+      "type": "Journal Article",
+      "articles": 12
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2025,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2025,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2025,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2026,
+      "type": "Article in conference proceedings",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:351",
+      "department": "Dalle Molle Institute for Artificial Intelligence",
+      "year": 2026,
+      "type": "Journal Article",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": null,
+      "type": "Journal Article",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2001,
+      "type": "Book",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2005,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2009,
+      "type": "Article in conference proceedings",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2009,
+      "type": "Journal Article",
+      "articles": 5
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2009,
+      "type": "Other publication",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2009,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2010,
+      "type": "Article in conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2010,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2010,
+      "type": "Technical report",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2011,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2011,
+      "type": "Journal Article",
+      "articles": 5
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2011,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2012,
+      "type": "Article in conference proceedings",
+      "articles": 5
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2012,
+      "type": "Book chapter",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2012,
+      "type": "Journal Article",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2013,
+      "type": "Article in conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2013,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2013,
+      "type": "Other publication",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2014,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2014,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2014,
+      "type": "Other publication",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2015,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2015,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2016,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2016,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2016,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2017,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2017,
+      "type": "Journal Article",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2018,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2018,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2019,
+      "type": "Journal Article",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2020,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2020,
+      "type": "Journal Article",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2021,
+      "type": "Article in conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2021,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2021,
+      "type": "Journal Article",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2021,
+      "type": "Working paper",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2022,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2023,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2023,
+      "type": "Journal Article",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2023,
+      "type": "Working paper",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2024,
+      "type": "Conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2024,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2024,
+      "type": "Report in scientific conference",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:393",
+      "department": "Center for Computational Medicine in Cardiology",
+      "year": 2025,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": null,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2002,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2002,
+      "type": "Report in scientific conference",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2003,
+      "type": "Report in scientific conference",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2004,
+      "type": "Article in conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2004,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2004,
+      "type": "Report in scientific conference",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2005,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2005,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2006,
+      "type": "Report in scientific conference",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2007,
+      "type": "Report in scientific conference",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2007,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2008,
+      "type": "Article in conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2008,
+      "type": "Conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2008,
+      "type": "Technical report",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2009,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2009,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2010,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2010,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2010,
+      "type": "Technical report",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2011,
+      "type": "Article in conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2011,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2012,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2012,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2013,
+      "type": "Article in conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2013,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2013,
+      "type": "Report in scientific conference",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2014,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2014,
+      "type": "Conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2014,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2015,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2015,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2016,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2020,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2021,
+      "type": "Article in conference proceedings",
+      "articles": 9
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2021,
+      "type": "Book chapter",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2021,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2022,
+      "type": "Article in conference proceedings",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2022,
+      "type": "Conference poster",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2022,
+      "type": "Journal Article",
+      "articles": 8
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2023,
+      "type": "Article in conference proceedings",
+      "articles": 7
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2023,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2023,
+      "type": "Journal Article",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2024,
+      "type": "Article in conference proceedings",
+      "articles": 12
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2024,
+      "type": "Journal Article",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2025,
+      "type": "Article in conference proceedings",
+      "articles": 11
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2025,
+      "type": "Journal Article",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:414",
+      "department": "Software Institute",
+      "year": 2026,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2000,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2001,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2001,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2002,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2003,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2004,
+      "type": "Article in conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2004,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2005,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2005,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2005,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2006,
+      "type": "Article in conference proceedings",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2006,
+      "type": "Journal Article",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2006,
+      "type": "Technical report",
+      "articles": 7
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2007,
+      "type": "Article in conference proceedings",
+      "articles": 5
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2007,
+      "type": "Journal Article",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2007,
+      "type": "Technical report",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2008,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2008,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2008,
+      "type": "Technical report",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2009,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2009,
+      "type": "Book chapter",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2009,
+      "type": "Conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2009,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2009,
+      "type": "Technical report",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2010,
+      "type": "Article in conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2010,
+      "type": "Technical report",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2011,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2011,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2011,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2012,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2012,
+      "type": "Book chapter",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2012,
+      "type": "Journal Article",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2012,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2013,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2013,
+      "type": "Journal Article",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2013,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2014,
+      "type": "Article in conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2014,
+      "type": "Conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2014,
+      "type": "Journal Article",
+      "articles": 7
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2014,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2015,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2015,
+      "type": "Conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2015,
+      "type": "Journal Article",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2015,
+      "type": "Technical report",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2016,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2016,
+      "type": "Conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2016,
+      "type": "Journal Article",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2016,
+      "type": "Technical report",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2017,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2017,
+      "type": "Conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2017,
+      "type": "Journal Article",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2018,
+      "type": "Article in conference proceedings",
+      "articles": 11
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2018,
+      "type": "Book chapter",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2018,
+      "type": "Conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2018,
+      "type": "Journal Article",
+      "articles": 7
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2018,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2019,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2019,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2019,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2020,
+      "type": "Article in conference proceedings",
+      "articles": 5
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2020,
+      "type": "Book chapter",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2020,
+      "type": "Journal Article",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2020,
+      "type": "Patent",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2021,
+      "type": "Article in conference proceedings",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2021,
+      "type": "Journal Article",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2022,
+      "type": "Journal Article",
+      "articles": 11
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2022,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2023,
+      "type": "Article in conference proceedings",
+      "articles": 5
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2023,
+      "type": "Journal Article",
+      "articles": 6
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2024,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2024,
+      "type": "Journal Article",
+      "articles": 7
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2025,
+      "type": "Article in conference proceedings",
+      "articles": 8
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2025,
+      "type": "Journal Article",
+      "articles": 7
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2026,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:500",
+      "department": "Computer Systems Institute",
+      "year": 2026,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2014,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2015,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2016,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2017,
+      "type": "Journal Article",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2018,
+      "type": "Journal Article",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2019,
+      "type": "Journal Article",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2020,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2021,
+      "type": "Journal Article",
+      "articles": 4
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2022,
+      "type": "Conference poster",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2022,
+      "type": "Journal Article",
+      "articles": 9
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2023,
+      "type": "Journal Article",
+      "articles": 5
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2024,
+      "type": "Journal Article",
+      "articles": 15
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2024,
+      "type": "Report in scientific conference",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2025,
+      "type": "Conference poster",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2025,
+      "type": "Journal Article",
+      "articles": 5
+    },
+    {
+      "department_id": "unit:502",
+      "department": "Istituto ricerche solari Aldo e Cele Daccò",
+      "year": 2026,
+      "type": "Journal Article",
+      "articles": 7
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2006,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2008,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2011,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2013,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2016,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2017,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2018,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2019,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2021,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2022,
+      "type": "Journal Article",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2023,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2023,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2024,
+      "type": "Article in conference proceedings",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2024,
+      "type": "Journal Article",
+      "articles": 7
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2025,
+      "type": "Article in conference proceedings",
+      "articles": 3
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2025,
+      "type": "Journal Article",
+      "articles": 2
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2026,
+      "type": "Article in conference proceedings",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:507",
+      "department": "Institute of Computing",
+      "year": 2026,
+      "type": "Journal Article",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:600",
+      "department": "Euler Institute",
+      "year": 2021,
+      "type": "Technical report",
+      "articles": 1
+    },
+    {
+      "department_id": "unit:600",
+      "department": "Euler Institute",
+      "year": 2024,
+      "type": "Journal Article",
+      "articles": 1
+    }
+  ]
+}

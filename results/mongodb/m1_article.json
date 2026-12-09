@@ -1,0 +1,91 @@
+{
+  "query": "M1",
+  "function": "m1_article",
+  "description": "Retrieve a complete article with its authors, venue, and publication metadata.",
+  "parameters": {
+    "article_id": "pub:488"
+  },
+  "results": {
+    "id": "pub:488",
+    "title": "A Methodology for Bridging the Gap between UML and Codesign",
+    "year": 2005,
+    "type": "Book chapter",
+    "venue": "UML for SOC Design",
+    "doi": null,
+    "language": "English",
+    "url": "https://search.usi.ch/en/publications/488",
+    "abstract": "The Unified Modeling Language (UML) is getting more popular among system designers due to the need to raise the level of abstraction in system specifications. We present here a methodology that integrates UML specifications with a hardware/software codesign platform. This work aims to give a contribution toward SoC Design Automation starting from system level specification down to hardware/software partitioning and integration.",
+    "keywords": [
+      "UML",
+      "hardware-software co-design",
+      "system-level specification",
+      "system-level design",
+      "hardware/software partitioning",
+      "hardware-software integration"
+    ],
+    "topics": [
+      {
+        "id": "topic:T10904",
+        "name": "Embedded Systems Design Techniques",
+        "field": "Computer Science",
+        "score": 0.9970999956130981
+      },
+      {
+        "id": "topic:T11450",
+        "name": "Model-Driven Software Engineering Techniques",
+        "field": "Computer Science",
+        "score": 0.0019000000320374966
+      },
+      {
+        "id": "topic:T10639",
+        "name": "Advanced Software Engineering Methodologies",
+        "field": "Computer Science",
+        "score": 0.0006000000284984708
+      }
+    ],
+    "authors": [
+      {
+        "position": 1,
+        "researcher_id": "oa:A5083419582",
+        "name": "Ananda Shankar Basu",
+        "is_usi": false,
+        "partner_ids": [
+          "inst:I4210107353"
+        ]
+      },
+      {
+        "position": 2,
+        "researcher_id": "oa:A5060929730",
+        "name": "Marcello Lajolo",
+        "is_usi": false,
+        "partner_ids": [
+          "inst:I4210107353"
+        ]
+      },
+      {
+        "position": 3,
+        "researcher_id": "person:1f3d2635ddc72a1ffa7ce00838d40cdb",
+        "name": "Mauro Prevostini",
+        "is_usi": true,
+        "partner_ids": []
+      }
+    ],
+    "authors_source": "openalex",
+    "author_count": 3,
+    "institute_ids": [
+      "unit:414"
+    ],
+    "partner_ids": [
+      "inst:I4210107353"
+    ],
+    "partner_countries": [
+      "US"
+    ],
+    "has_openalex": true,
+    "openalex_id": "W1587574211",
+    "cited_by_count": 7,
+    "references": [],
+    "cited_by": [],
+    "merged_ids": []
+  }
+}
