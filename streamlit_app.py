@@ -14,7 +14,7 @@ from urllib.parse import urlencode
 import streamlit as st
 from dotenv import load_dotenv
 
-from usi_compass.find_experts import ExportSources, find_experts, rank_experts, read_jsonl
+from usi_compass.find_experts import ExportSources, rank_experts, read_jsonl
 from usi_compass.neo4j.queries import TOP_COAUTHORS
 
 
@@ -89,6 +89,29 @@ def profile_coauthors(sources, researcher_id):
     return sources.coauthors(researcher_id), "local exports"
 
 
+def rank_experts_with_authorship(sources, articles):
+    from neo4j.exceptions import DriverError, Neo4jError
+
+    articles = list(articles)
+    if not articles:
+        return [], None
+    try:
+        with load_neo4j_driver().session(database="neo4j") as session:
+            rows = session.run(
+                """MATCH (r:Researcher)-[authorship:AUTHORED]->(a:Article)
+                   WHERE a.id IN $article_ids
+                   RETURN a.id AS article_id,
+                          collect(DISTINCT CASE WHEN authorship.is_usi THEN r.id END) AS researcher_ids""",
+                article_ids=[article["id"] for article in articles],
+            ).data()
+        authors = {row["article_id"]: row["researcher_ids"] for row in rows}
+        if authors:
+            return rank_experts(sources, articles, authors_for_article=lambda key: authors.get(key, ())), "Neo4j"
+    except (DriverError, Neo4jError):
+        pass
+    return rank_experts(sources, articles), "Authorship export"
+
+
 def search_profile_matches(sources, query):
     try:
         from elasticsearch import ConnectionError, ConnectionTimeout, NotFoundError
@@ -101,10 +124,12 @@ def search_profile_matches(sources, query):
             hits = search_articles(query, size=30, require_all_terms=True)
             catalogue = load_profile_articles()
             articles = [catalogue.get(hit["id"], hit) for hit in hits]
-            return rank_experts(sources, articles), "Elasticsearch"
+            ranked, authorship = rank_experts_with_authorship(sources, articles)
+            return ranked, "Elasticsearch", authorship
         except (ConnectionError, ConnectionTimeout, NotFoundError):
             pass
-    return find_experts(sources, query), "local exports"
+    ranked, authorship = rank_experts_with_authorship(sources, sources.search_articles(query, 30))
+    return ranked, "local exports", authorship
 
 
 @st.cache_data
@@ -318,7 +343,7 @@ def render_query_details(researcher_id, example, query, search_source, coauthor_
             st.code(json.dumps({"researcher_id": researcher_id, "limit": 10}, indent=2), language="json")
 
 
-def render_result_flow(researcher_id, articles, *, query=None, search_source=None, coauthor_source=None):
+def render_result_flow(researcher_id, articles, *, query=None, search_source=None, coauthor_source=None, authorship_source=None):
     mongo_source = "MongoDB" if load_mongo_catalogue() is not None else "local exports"
     example = articles[0] if articles else None
 
@@ -336,7 +361,7 @@ def render_result_flow(researcher_id, articles, *, query=None, search_source=Non
                     first = ("Match search terms", search_source or "Search", "Up to 30 matching publications")
                 steps = (
                     first,
-                    ("Find USI authors", "Authorship export", "Match each publication ID to its USI authors"),
+                    ("Find USI authors", authorship_source or "Authorship export", "Match each publication ID to its USI authors"),
                     ("Rank and display experts", "Explorer", "Rank by matching publications and show catalogue details"),
                 )
                 if search_source == "Elasticsearch":
@@ -400,7 +425,9 @@ def render_result_flow(researcher_id, articles, *, query=None, search_source=Non
                     if report["comparison"] == f"matches {reference} ({count} rows identical)":
                         status = f"{count:,} ordered rows matched"
                     else:
-                        status = "Saved report does not confirm a match"
+                        status = ("Not compared · reference database unavailable"
+                                  if report["comparison"].startswith("not compared:")
+                                  else "Saved report does not confirm a match")
                 except (OSError, ValueError, TypeError, KeyError):
                     pass
                 st.markdown(f"**{label}** · {status}  \n{description}")
@@ -1753,10 +1780,10 @@ try:
     reported_topic_id = st.session_state.get("submitted_topic_id")
     if reported_topic_id:
         _, matching = load_topic_catalogue()[reported_topic_id]
-        results = rank_experts(sources, matching.values())
+        results, authorship_source = rank_experts_with_authorship(sources, matching.values())
         search_source = "topic catalogue"
     else:
-        results, search_source = search_profile_matches(sources, query)
+        results, search_source, authorship_source = search_profile_matches(sources, query)
 except (OSError, ValueError, KeyError):
     st.error("Unable to read the database exports from data/load.")
     st.stop()
@@ -1817,7 +1844,8 @@ with detail_col:
                 type="primary",
             )
 
-        render_result_flow(selected_id, articles, query=query, search_source=search_source)
+        render_result_flow(selected_id, articles, query=query, search_source=search_source,
+                           authorship_source=authorship_source)
 
         with st.container(key="expert_publications"):
             st.markdown(f"**Matching publications ({len(articles)})**")

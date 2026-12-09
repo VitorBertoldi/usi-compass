@@ -33,9 +33,6 @@ def add_vectors(articles: list[dict]) -> None:
     """Compute the meaning vector of every article from its `embedding_text`."""
     from usi_compass.es_search.embeddings import embed, load_model
 
-    if not articles:
-        raise SystemExit(f"No articles found in {ARTICLES_FILE.name}.")
-
     vectors = embed(load_model(), [article["embedding_text"] for article in articles])
     # One vector per article, of the size the index expects: otherwise stop clearly.
     expected = (len(articles), VECTOR_SIZE)
@@ -87,9 +84,10 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Rebuild the USI search indices.")
     parser.add_argument("--full-text-only", action="store_true", help="Skip computing embeddings; semantic search needs a full reload.")
     args = parser.parse_args()
-    es = connect()
-
     articles = read_jsonl(ARTICLES_FILE)
+    if not articles:
+        raise SystemExit(f"No articles found in {ARTICLES_FILE.name}.")
+    es = connect()
     if not args.full_text_only:
         add_vectors(articles)
     researchers = read_jsonl(RESEARCHERS_FILE)

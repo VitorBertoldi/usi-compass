@@ -111,11 +111,13 @@ def find_experts(sources, topic: str, article_limit: int = 30):
     return rank_experts(sources, sources.search_articles(topic, article_limit))
 
 
-def rank_experts(sources, articles):
+def rank_experts(sources, articles, *, authors_for_article=None):
     """Rank USI authors by their contributions to the supplied articles."""
+    if authors_for_article is None:
+        authors_for_article = sources.usi_authors
     matches = defaultdict(list)
     for article in articles:
-        for researcher_id in sources.usi_authors(article["id"]):
+        for researcher_id in authors_for_article(article["id"]):
             matches[researcher_id].append(article)
 
     ranked_ids = sorted(matches, key=lambda researcher_id: (-len(matches[researcher_id]), researcher_id))

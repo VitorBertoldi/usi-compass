@@ -138,14 +138,15 @@ uv run --with pyspark==4.3.0 python scripts/spark/s5.py
 Find Experts searches article text in Elasticsearch. The Explorer reads profile and
 article documents from MongoDB and uses Neo4j for co-author rankings. The
 interface labels the corresponding data source and falls back to the local exports
-when a service is unavailable. The article-to-author lookup still uses the
-authorship export. For the full-text flow alone, the Elasticsearch loader accepts
+when a service is unavailable. The article-to-author lookup uses Neo4j, with the authorship export as a fallback. For the full-text flow alone, the Elasticsearch loader accepts
 `--full-text-only` to skip embeddings.
 
-S2 and S5 rebuild their input snapshots under `data/parquet/s2/` and
-`data/parquet/s5/`. The scripts compare every row against Neo4j N4 and MongoDB M6,
-respectively, and save verified JSON results under `results/spark/`. Run them with
-Java available and the databases loaded from the same export snapshot.
+S2 and S5 reuse shared Parquet snapshots under `data/parquet/`. Use `--refresh`
+to rebuild them explicitly. The scripts compare every row against Neo4j N4 and
+MongoDB M6, respectively, and save JSON reports under `results/spark/`. If the
+reference database is unavailable, the Spark rows are saved as not compared.
+Run with Java available and load the databases from the same export snapshot
+to verify parity.
 
 ## Rebuilding the data (not needed to use it)
 
