@@ -1,0 +1,71 @@
+{
+  "analysis": "S1 co-author network (Neo4j N1)",
+  "parameters": {
+    "researcher_id": "person:8b4717057b3c2d30a3b28425aa4e29d5",
+    "limit": 10
+  },
+  "coauthor_pairs_in_network": 44226,
+  "comparison": "matches Neo4j N1 (10 rows identical)",
+  "results": [
+    {
+      "id": "person:121d8ebe674944b54cfc9b7f35b7e93b",
+      "name": "Marco Raglianti",
+      "is_usi": true,
+      "shared_articles": 17
+    },
+    {
+      "id": "oa:A5085570175",
+      "name": "Csaba Nagy",
+      "is_usi": true,
+      "shared_articles": 14
+    },
+    {
+      "id": "oa:A5070165042",
+      "name": "Anthony Cleve",
+      "is_usi": false,
+      "shared_articles": 8
+    },
+    {
+      "id": "person:45719bdca3a515729f4149abbea79c8f",
+      "name": "Roberto Minelli",
+      "is_usi": true,
+      "shared_articles": 8
+    },
+    {
+      "id": "person:e63382729ce424274797f0c45f4bc7e8",
+      "name": "Gabriele Bavota",
+      "is_usi": true,
+      "shared_articles": 7
+    },
+    {
+      "id": "oa:A5001625489",
+      "name": "Adrian Hoff",
+      "is_usi": false,
+      "shared_articles": 5
+    },
+    {
+      "id": "oa:A5073106224",
+      "name": "Christoph Seidl",
+      "is_usi": false,
+      "shared_articles": 5
+    },
+    {
+      "id": "oa:A5053073305",
+      "name": "Maxime André",
+      "is_usi": false,
+      "shared_articles": 5
+    },
+    {
+      "id": "person:437e826565cb34e23f94fcfc5452f89b",
+      "name": "Carmen Armenti",
+      "is_usi": true,
+      "shared_articles": 4
+    },
+    {
+      "id": "oa:A5017593978",
+      "name": "Mircea Filip Lungu",
+      "is_usi": false,
+      "shared_articles": 4
+    }
+  ]
+}

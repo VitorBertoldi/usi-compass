@@ -2,24 +2,34 @@
 
 From the repository root:
     uv run --with pyspark==4.3.0 python scripts/spark/s4.py
+    (add --refresh to rebuild the Parquet snapshots)
 
 The JSON rows use the same fields and counting rules as MongoDB M5.
+The inputs are read through their Parquet snapshots in data/parquet/mongodb/ (built on
+the first run, rebuilt only when the load files change). The result is saved in
+results/spark/s4_external_collaboration.json and, if MongoDB is loaded, compared with M5.
+MongoDB is reached with the same settings as the loader (MONGODB_URI, MONGODB_DB in .env).
 """
 
+import argparse
 import json
-from pathlib import Path
-from tempfile import TemporaryDirectory
+import os
+from typing import Any
 
-from pyspark.sql import Column, DataFrame, SparkSession
+from dotenv import load_dotenv
+from pymongo import MongoClient
+from pymongo.errors import ServerSelectionTimeoutError
+from pyspark.sql import Column, DataFrame
 from pyspark.sql import functions as F
+from shared import PROJECT_ROOT, NotCompared, parquet_snapshot, start_spark
 
-DATA_DIR = Path(__file__).resolve().parents[2] / "data" / "load" / "mongodb"
-ARTICLE_SCHEMA = (
-    "id STRING, year INT, institute_ids ARRAY<STRING>, has_openalex BOOLEAN, "
-    "partner_ids ARRAY<STRING>, partner_countries ARRAY<STRING>, "
-    "authors ARRAY<STRUCT<is_usi: BOOLEAN>>"
-)
-DEPARTMENT_SCHEMA = "id STRING, name STRING"
+from usi_compass.mongodb.queries import get_db, m5_external_collaboration
+
+RESULT_FILE = PROJECT_ROOT / "results" / "spark" / "s4_external_collaboration.json"
+ARTICLE_COLUMNS = [
+    "id", "year", "institute_ids", "has_openalex", "partner_ids", "partner_countries", "authors",
+]
+DEPARTMENT_COLUMNS = ["id", "name"]
 
 
 def external_collaboration(articles: DataFrame, departments: DataFrame) -> DataFrame:
@@ -101,34 +111,72 @@ def external_collaboration(articles: DataFrame, departments: DataFrame) -> DataF
     )
 
 
-def main() -> None:
-    spark = (
-        SparkSession.builder.master("local[2]")
-        .appName("USI Compass - S4")
-        .getOrCreate()
-    )
+def mongodb_m5() -> list[dict[str, Any]]:
+    """M5 on the same data. Raises NotCompared if MongoDB is not running or not loaded."""
+    load_dotenv(PROJECT_ROOT / ".env")
+    uri = os.getenv("MONGODB_URI", "mongodb://localhost:27017")
     try:
-        with TemporaryDirectory(prefix="usi-s4-") as temp_dir:
-            tables = {}
-            for name, schema in (
-                ("articles", ARTICLE_SCHEMA),
-                ("departments", DEPARTMENT_SCHEMA),
-            ):
-                parquet_path = str(Path(temp_dir) / name)
-                source = str(DATA_DIR / f"{name}.jsonl")
-                spark.read.schema(schema).json(source).write.parquet(parquet_path)
-                tables[name] = spark.read.parquet(parquet_path)
-
-            results = external_collaboration(tables["articles"], tables["departments"])
-            print(
-                json.dumps(
-                    [row.asDict() for row in results.collect()],
-                    ensure_ascii=False,
-                    indent=2,
+        with MongoClient(uri, serverSelectionTimeoutMS=3000) as client:
+            db = get_db(client)
+            if db.articles.estimated_document_count() == 0:
+                raise NotCompared(
+                    f"MongoDB database '{db.name}' has no articles "
+                    "(run usi_compass.mongodb.loader)"
                 )
-            )
+            return m5_external_collaboration(db)
+    except ServerSelectionTimeoutError:
+        raise NotCompared(f"MongoDB is not running at {uri}") from None
+
+
+def compare(spark_rows: list[dict[str, Any]], m5_rows: list[dict[str, Any]]) -> str:
+    """Both sides are sorted by department and year, so the rows can be compared in order."""
+    if spark_rows == m5_rows:
+        return f"matches MongoDB M5 ({len(spark_rows)} rows identical)"
+    differences = [
+        (spark_row, m5_row)
+        for spark_row, m5_row in zip(spark_rows, m5_rows)
+        if spark_row != m5_row
+    ]
+    return (
+        f"DIFFERS from MongoDB M5: {len(spark_rows)} vs {len(m5_rows)} rows, "
+        f"first differences {differences[:3]}"
+    )
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--refresh", action="store_true", help="rebuild the Parquet snapshots")
+    args = parser.parse_args()
+
+    spark = start_spark("USI Compass - S4")
+    try:
+        articles = parquet_snapshot(spark, "mongodb/articles", args.refresh).select(
+            *ARTICLE_COLUMNS
+        )
+        departments = parquet_snapshot(spark, "mongodb/departments", args.refresh).select(
+            *DEPARTMENT_COLUMNS
+        )
+        results = external_collaboration(articles, departments)
+        rows = [row.asDict() for row in results.collect()]
     finally:
         spark.stop()
+
+    try:
+        comparison = compare(rows, mongodb_m5())
+    except NotCompared as reason:
+        comparison = f"not compared: {reason}"
+    output = {
+        "analysis": "S4 external collaboration (MongoDB M5)",
+        "comparison": comparison,
+        "results": rows,
+    }
+    RESULT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    RESULT_FILE.write_text(
+        json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    print(f"{len(rows)} department-year rows")
+    print(comparison)
+    print(f"Saved to {RESULT_FILE.relative_to(PROJECT_ROOT)}")
 
 
 if __name__ == "__main__":
