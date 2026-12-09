@@ -3,9 +3,11 @@
 From the repository root:
     uv run --with pyspark==4.3.0 python scripts/spark/s1.py
     uv run --with pyspark==4.3.0 python scripts/spark/s1.py --researcher-id person:... --limit 5
+    (add --refresh to rebuild the Parquet snapshots)
 
 Steps:
-1. Save the Neo4j load files it needs as Parquet snapshots in data/parquet/.
+1. Read the Neo4j load files through their Parquet snapshots in data/parquet/neo4j/
+   (built on the first run, rebuilt only when the load files change).
 2. Count shared articles for every pair of researchers (the whole co-author network).
 3. Keep the pairs of the selected researcher and rank the co-authors like N1:
    most shared articles first, then by name, then by id.
@@ -15,56 +17,23 @@ Steps:
 
 import argparse
 import json
-from pathlib import Path
 from typing import Any
 
 from neo4j import GraphDatabase
 from neo4j.exceptions import ServiceUnavailable
-from pyspark.sql import DataFrame, SparkSession
+from pyspark.sql import DataFrame
 from pyspark.sql import functions as F
+from shared import PROJECT_ROOT, NotCompared, parquet_snapshot, start_spark
 
 from usi_compass.neo4j.queries import NEO4J_URI
 from usi_compass.neo4j.queries import top_coauthors as n1
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-LOAD_DIR = PROJECT_ROOT / "data" / "load" / "neo4j"
-PARQUET_DIR = PROJECT_ROOT / "data" / "parquet"
 RESULT_FILE = PROJECT_ROOT / "results" / "spark" / "s1_top_coauthors.json"
 
 # Same example as N1 in usi_compass.neo4j.queries.
 MICHELE_LANZA = "person:8b4717057b3c2d30a3b28425aa4e29d5"
 
-INPUTS = {
-    "nodes_researchers": "id STRING, full_name STRING, is_usi BOOLEAN",
-    "rels_authored": "researcher_id STRING, article_id STRING",
-}
-
 Row = dict[str, Any]
-
-
-def start_spark() -> SparkSession:
-    spark = (
-        SparkSession.builder.master("local[2]")
-        .appName("USI Compass - S1")
-        # Local run: bind to localhost so Spark starts on any network setup.
-        .config("spark.driver.bindAddress", "127.0.0.1")
-        .config("spark.driver.host", "127.0.0.1")
-        .getOrCreate()
-    )
-    spark.sparkContext.setLogLevel("ERROR")
-    return spark
-
-
-def load_snapshots(spark: SparkSession) -> dict[str, DataFrame]:
-    """Write each input as a Parquet snapshot, then read the snapshot back."""
-    tables = {}
-    for name, schema in INPUTS.items():
-        snapshot = str(PARQUET_DIR / name)
-        spark.read.schema(schema).json(str(LOAD_DIR / f"{name}.jsonl")).write.mode(
-            "overwrite"
-        ).parquet(snapshot)
-        tables[name] = spark.read.parquet(snapshot)
-    return tables
 
 
 def coauthor_network(authored: DataFrame) -> DataFrame:
@@ -115,18 +84,18 @@ def top_coauthors(
     )
 
 
-def neo4j_n1(researcher_id: str, limit: int) -> list[Row] | None:
-    """N1 on the same input, or None if Neo4j is not running."""
+def neo4j_n1(researcher_id: str, limit: int) -> list[Row]:
+    """N1 on the same input. Raises NotCompared if Neo4j is not running or not loaded."""
     try:
         with GraphDatabase.driver(NEO4J_URI, auth=None) as driver, driver.session() as session:
+            if session.run("MATCH (r:Researcher) RETURN count(r) AS n").single()["n"] == 0:
+                raise NotCompared("Neo4j has no researchers loaded (run usi_compass.neo4j.load)")
             return n1(session, researcher_id, limit)
     except ServiceUnavailable:
-        return None
+        raise NotCompared("Neo4j is not running") from None
 
 
-def compare(spark_rows: list[Row], neo4j_rows: list[Row] | None) -> str:
-    if neo4j_rows is None:
-        return "not compared: Neo4j is not running"
+def compare(spark_rows: list[Row], neo4j_rows: list[Row]) -> str:
     if spark_rows == neo4j_rows:
         return f"matches Neo4j N1 ({len(spark_rows)} rows identical)"
     differences = [
@@ -144,21 +113,28 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--researcher-id", default=MICHELE_LANZA)
     parser.add_argument("--limit", type=int, default=10)
+    parser.add_argument("--refresh", action="store_true", help="rebuild the Parquet snapshots")
     args = parser.parse_args()
 
-    spark = start_spark()
+    spark = start_spark("USI Compass - S1")
     try:
-        tables = load_snapshots(spark)
-        network = coauthor_network(tables["rels_authored"]).cache()
-        ranking = top_coauthors(
-            network, tables["nodes_researchers"], args.researcher_id, args.limit
+        authored = parquet_snapshot(spark, "neo4j/rels_authored", args.refresh).select(
+            "researcher_id", "article_id"
         )
+        researchers = parquet_snapshot(spark, "neo4j/nodes_researchers", args.refresh).select(
+            "id", "full_name", "is_usi"
+        )
+        network = coauthor_network(authored).cache()
+        ranking = top_coauthors(network, researchers, args.researcher_id, args.limit)
         rows = [row.asDict() for row in ranking.collect()]
         network_size = network.count()
     finally:
         spark.stop()
 
-    comparison = compare(rows, neo4j_n1(args.researcher_id, args.limit))
+    try:
+        comparison = compare(rows, neo4j_n1(args.researcher_id, args.limit))
+    except NotCompared as reason:
+        comparison = f"not compared: {reason}"
     output = {
         "analysis": "S1 co-author network (Neo4j N1)",
         "parameters": {"researcher_id": args.researcher_id, "limit": args.limit},
