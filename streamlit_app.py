@@ -638,18 +638,27 @@ def submit_search(topic, topic_id=None):
 def reset_profile_view():
     researcher_id = st.session_state.get("selected_researcher")
     if researcher_id:
-        for prefix in ("profile_title", "profile_year", "profile_publication_limit", "profile_coauthors_expanded"):
-            st.session_state.pop(f"{prefix}_{researcher_id}", None)
+        st.session_state.update({
+            f"profile_title_{researcher_id}": "",
+            f"profile_year_{researcher_id}": None,
+            f"profile_publication_limit_{researcher_id}": 10,
+            f"profile_coauthors_expanded_{researcher_id}": False,
+        })
     st.session_state["selected_researcher"] = None
-    st.session_state.pop("researcher_sort", None)
+    st.session_state["researcher_sort"] = "Name A–Z"
     remember_researcher()
 
 
 def reset_topic_view():
     clear_publication_bucket()
     st.session_state.pop("expert_return_context", None)
-    for key in ("browse_topic_id", "topic_sort", "topic_chart_view", "topic_table_group"):
-        st.session_state.pop(key, None)
+    # Removing a widget key alone lets Streamlit reuse its frontend value on rerun.
+    st.session_state.update({
+        "browse_topic_id": None,
+        "topic_sort": "Most publications",
+        "topic_chart_view": "Bars",
+        "topic_table_group": "Year",
+    })
     submit_search("")
 
 
@@ -1491,8 +1500,8 @@ if not query:
                 "Sort topics",
                 ["Most publications", "Fewest publications", "Name A–Z", "Name Z–A", "Latest publication year"],
                 key="topic_sort",
-                on_change=st.session_state.pop,
-                args=("browse_topic_id", None),
+                on_change=st.session_state.update,
+                args=({"browse_topic_id": None},),
             )
         topic_order = sorted(topic_catalogue, key=lambda key: (topic_catalogue[key][0].casefold(), key))
         if order == "Name Z–A":
