@@ -17,3 +17,7 @@ data/raw/
 
 # macOS
 .DS_Store
+
+# Spark bookkeeping files next to the Parquet snapshots
+data/parquet/**/_SUCCESS
+data/parquet/**/.*.crc
