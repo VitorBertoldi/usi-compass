@@ -17,3 +17,7 @@ data/raw/
 
 # macOS
 .DS_Store
+
+# Spark local filesystem metadata (keep Parquet data files).
+data/parquet/**/.*.crc
+data/parquet/**/_SUCCESS

@@ -1,7 +1,10 @@
 """Run with: uv run --with streamlit streamlit run streamlit_app.py"""
 
 import csv
+import json
+import os
 from collections import Counter
+from copy import copy
 from io import StringIO
 from html import escape
 from hashlib import sha256
@@ -9,13 +12,55 @@ from pathlib import Path
 from urllib.parse import urlencode
 
 import streamlit as st
+from dotenv import load_dotenv
 
 from usi_compass.find_experts import ExportSources, find_experts, rank_experts, read_jsonl
+from usi_compass.neo4j.queries import TOP_COAUTHORS
 
 
 @st.cache_resource
-def load_sources():
+def load_export_sources():
     return ExportSources(Path(__file__).resolve().parent / "data" / "load")
+
+def mongo_settings():
+    load_dotenv(Path(__file__).resolve().parent / ".env")
+    return (
+        os.getenv("MONGODB_URI", "mongodb://127.0.0.1:27017"),
+        os.getenv("MONGODB_DB", "usi_compass"),
+    )
+
+
+@st.cache_data(ttl=60, show_spinner=False)
+def load_mongo_catalogue():
+    """Read catalogue documents from MongoDB; retain exports for offline development."""
+    try:
+        from pymongo import MongoClient
+        from pymongo.errors import ConnectionFailure
+    except ModuleNotFoundError as exc:
+        if exc.name != "pymongo":
+            raise
+        return None
+
+    uri, database = mongo_settings()
+    try:
+        with MongoClient(uri, serverSelectionTimeoutMS=1500, timeoutMS=3000) as client:
+            db = client[database]
+            profiles = {row["id"]: row for row in db.researchers.find({}, {"_id": 0})}
+            articles = {row["id"]: row for row in db.articles.find({}, {"_id": 0})}
+    except ConnectionFailure:
+        return None
+    return (profiles, articles) if profiles and articles else None
+
+
+def load_sources():
+    sources = load_export_sources()
+    catalogue = load_mongo_catalogue()
+    if catalogue is None:
+        return sources
+    sources = copy(sources)
+    sources.profiles = catalogue[0]
+    return sources
+
 
 @st.cache_resource
 def load_neo4j_driver():
@@ -63,12 +108,17 @@ def search_profile_matches(sources, query):
 
 
 @st.cache_data
-def load_profile_articles():
+def load_export_articles():
     path = Path(__file__).resolve().parent / "data" / "load" / "mongodb" / "articles.jsonl"
     return {article["id"]: article for article in read_jsonl(path)}
 
 
-@st.cache_data
+def load_profile_articles():
+    catalogue = load_mongo_catalogue()
+    return catalogue[1] if catalogue is not None else load_export_articles()
+
+
+@st.cache_data(ttl=60)
 def load_topic_catalogue():
     catalogue = {}
     for article in load_profile_articles().values():
@@ -77,6 +127,284 @@ def load_topic_catalogue():
                 entry = catalogue.setdefault(topic["id"], (topic["name"], {}))
                 entry[1][article["id"]] = article
     return catalogue
+
+
+SCHEMA_FILES = {
+    "MongoDB": {
+        name: f"mongodb/{name}.jsonl"
+        for name in ("articles", "researchers", "departments", "partner_institutions")
+    },
+    "Neo4j": {
+        label: f"neo4j/nodes_{name}.jsonl"
+        for label, name in (
+            ("Researcher", "researchers"), ("Article", "articles"), ("Topic", "topics"),
+            ("Department", "departments"), ("PartnerInstitution", "partner_institutions"),
+        )
+    },
+}
+
+GRAPH_RELATIONSHIPS = (
+    ("Researcher", "AUTHORED", "Article"),
+    ("Researcher", "WORKS_IN", "Department"),
+    ("Researcher", "AFFILIATED_WITH", "PartnerInstitution"),
+    ("Department", "CONTAINS", "Department"),
+    ("Article", "CITES", "Article"),
+    ("Article", "ABOUT", "Topic"),
+)
+
+
+@st.cache_data
+def lab_schema_fields(file):
+    rows = read_jsonl(Path(__file__).resolve().parent / "data/load" / file)
+    return sorted({key for row in rows for key in row})
+
+
+def schema_diagram_spec(positions, edges, selected, embedded=None):
+    dark = st.context.theme.type == "dark"
+    active_edge, idle_edge = ("#aac9ff", "#b2c2da") if dark else ("#274fa5", "#596f90")
+    border, active_fill, idle_fill = ("#7088ad", "#324f79", "#202d41") if dark else (
+        "#a9bddb", "#c9dcfa", "#f3f6fb",
+    )
+    ink, muted = ("#eef4ff", "#dae4f5") if dark else ("#16263a", "#495970")
+    nodes = [
+        {"entity": name, "x": x, "y": y, "left": x - 65, "right": x + 65,
+         "top": y - 22, "bottom": y + 22, "active": name == selected,
+         "subtitle": "Embedded: authors[]" if name == embedded else ""}
+        for name, (x, y) in positions.items()
+    ]
+    segments, labels, arrows = [], [], []
+    for source, label, target in edges:
+        x, y = positions[source]
+        x2, y2 = positions[target]
+        color = active_edge if selected in (source, target) else idle_edge
+        if source == target:
+            path = [(x - 35, y - 22), (x - 35, y - 55), (x + 35, y - 55), (x + 35, y - 26)]
+            label_x, label_y, arrow_angle = x, y - 66, 180
+        else:
+            start, end = (x + 65, y), (x2 - 68, y2)
+            path = [start, end]
+            label_x, label_y = (start[0] + end[0]) / 2, (y + y2) / 2 - 13
+            arrow_angle = 90 if y == y2 else (120 if y2 > y else 60)
+        segments.extend(
+            {"edge": label, "order": index, "x": px, "y": py, "color": color}
+            for index, (px, py) in enumerate(path)
+        )
+        labels.append({"label": label, "x": label_x, "y": label_y, "color": color})
+        arrows.append({"x": path[-1][0], "y": path[-1][1], "angle": arrow_angle, "color": color})
+
+    def xy(x="x", y="y"):
+        return {
+            "x": {"field": x, "type": "quantitative", "axis": None, "scale": {"domain": [0, 660]}},
+            "y": {"field": y, "type": "quantitative", "axis": None, "scale": {"domain": [0, 335], "reverse": True}},
+        }
+
+    def layer(rows, mark, encoding):
+        return {"data": {"values": rows}, "mark": mark, "encoding": {"tooltip": None, **encoding}}
+
+    color = {"field": "color", "type": "nominal", "scale": None}
+    boxes = {**xy("left", "top"), "x2": {"field": "right"}, "y2": {"field": "bottom"}}
+    click_target = layer(nodes, {"type": "rect", "opacity": 0.001, "cursor": "pointer"}, {
+        **boxes, "tooltip": {"field": "entity", "type": "nominal", "title": "Inspect"},
+    })
+    click_target["params"] = [{
+        "name": "schema_node", "select": {"type": "point", "fields": ["entity"], "toggle": False, "clear": False},
+    }]
+    return {
+        "height": 335, "background": "transparent", "config": {"view": {"stroke": None}},
+        "layer": [
+            layer(segments, {"type": "line", "strokeWidth": 2}, {
+                **xy(), "detail": {"field": "edge"}, "order": {"field": "order"}, "color": color,
+            }),
+            layer(arrows, {"type": "point", "shape": "triangle-up", "filled": True, "size": 66}, {
+                **xy(), "angle": {"field": "angle", "type": "quantitative", "scale": None}, "color": color,
+            }),
+            layer(labels, {"type": "text", "fontSize": 11}, {**xy(), "text": {"field": "label"}, "color": color}),
+            layer(nodes, {"type": "rect", "cornerRadius": 9, "stroke": border}, {
+                **boxes, "color": {"condition": {"test": "datum.active", "value": active_fill}, "value": idle_fill},
+            }),
+            layer(nodes, {"type": "text", "fontWeight": "bold", "fontSize": 12, "dy": -4, "color": ink}, {
+                **xy(), "text": {"field": "entity"},
+            }),
+            layer(nodes, {"type": "text", "fontSize": 10, "dy": 11, "color": muted}, {
+                **xy(), "text": {"field": "subtitle"},
+            }),
+            click_target,
+        ],
+    }
+
+
+def render_model_diagrams():
+    engine = st.radio("Model", ["Neo4j", "MongoDB"], horizontal=True, key="data_model_engine")
+    files = SCHEMA_FILES[engine]
+    picker_key = f"diagram_entity_{engine}"
+    chart_key = f"model_diagram_{engine}"
+    graph, details = st.columns([2.6, 1], gap="medium")
+
+    with details:
+        entity = st.selectbox("Selected node" if engine == "Neo4j" else "Selected collection", list(files), key=picker_key)
+        st.markdown(f"**Fields · {entity}**")
+        st.markdown(" · ".join(f"`{field}`" for field in lab_schema_fields(files[entity])))
+        st.caption("Field names from the project exports.")
+
+    def pick_from_diagram():
+        points = st.session_state[chart_key]["selection"].get("schema_node", [])
+        if points and points[0].get("entity") in files:
+            st.session_state[picker_key] = points[0]["entity"]
+
+    if engine == "Neo4j":
+        positions = {"Researcher": (78, 190), "Article": (330, 96), "Department": (330, 198),
+                     "PartnerInstitution": (330, 294), "Topic": (580, 96)}
+        edges, embedded = GRAPH_RELATIONSHIPS, None
+        note = "Relationships connect node types. Co-authorship is derived through shared Article nodes."
+    else:
+        positions = {"researchers": (78, 145), "articles": (330, 97), "departments": (330, 255),
+                     "partner_institutions": (580, 97)}
+        edges = (
+            ("researchers", "article_ids[]", "articles"),
+            ("researchers", "institute_ids[]", "departments"),
+            ("articles", "partner_ids[]", "partner_institutions"),
+            ("departments", "parent_id", "departments"),
+        )
+        embedded = "articles"
+        note = "Arrows point to referenced collections; authors[] is embedded in each article."
+
+    with graph:
+        st.caption("Click a box to highlight its connections and inspect its fields.")
+        st.vega_lite_chart(
+            schema_diagram_spec(positions, edges, entity, embedded),
+            width="stretch", theme=None, key=chart_key, selection_mode="schema_node", on_select=pick_from_diagram,
+        )
+        st.caption(note)
+
+
+def render_query_details(researcher_id, example, query, search_source, coauthor_source, mongo_source):
+    st.caption("Inspect the queries behind this view. Opening this tab does not run them.")
+    if search_source in {"Elasticsearch", "local exports"}:
+        with st.expander("Elasticsearch · Match search terms"):
+            if search_source == "Elasticsearch":
+                st.caption("Core query from this search. Highlighting and response fields are omitted.")
+            else:
+                st.caption("Illustrative only: this search used local exports, not Elasticsearch.")
+            try:
+                from usi_compass.es_search.queries import topic_query
+            except ModuleNotFoundError as exc:
+                if exc.name != "elasticsearch":
+                    raise
+                st.caption("The Elasticsearch client is not installed in this session.")
+            else:
+                st.code(json.dumps({
+                    "query": {"bool": {"must": topic_query(query), "filter": []}},
+                    "size": 30,
+                }, indent=2), language="json")
+    elif search_source == "topic catalogue":
+        st.caption("This view filters the topic catalogue by tag; no Elasticsearch request was sent.")
+
+    if example:
+        with st.expander("MongoDB · Look up a publication"):
+            st.markdown(f"**Publication:** {example['title']}")
+            st.caption(f"Illustrative single-document lookup. The app reads publication details from the "
+                       f"catalogue ({mongo_source}); it does not run this findOne for each displayed article.")
+            article_id = json.dumps(example["id"])
+            st.code(f"db.articles.findOne({{ id: {article_id} }}, {{ _id: 0 }})", language="javascript")
+
+    if query is None and coauthor_source:
+        with st.expander("Neo4j · Rank co-authors"):
+            if coauthor_source == "Neo4j":
+                st.caption("This Cypher counts distinct shared articles and ranks the selected researcher’s co-authors.")
+            else:
+                st.caption("Illustrative Cypher: this ranking used local exports, not Neo4j.")
+            st.code(TOP_COAUTHORS.strip(), language="cypher")
+            st.markdown("**Parameters for this profile**")
+            st.code(json.dumps({"researcher_id": researcher_id, "limit": 10}, indent=2), language="json")
+
+
+def render_result_flow(researcher_id, articles, *, query=None, search_source=None, coauthor_source=None):
+    mongo_source = "MongoDB" if load_mongo_catalogue() is not None else "local exports"
+    example = articles[0] if articles else None
+
+    with st.expander("Behind the results"):
+        flow, models, queries, validation = st.tabs(
+            ["Data flow", "Data models", "Behind the query", "Spark validation"]
+        )
+        with flow:
+            if query is not None:
+                st.markdown("**From publications to USI experts**")
+                st.caption(f"Current search: {query}")
+                if search_source == "topic catalogue":
+                    first = ("Filter by topic", f"Topic catalogue · {mongo_source}", "Publications tagged with this topic")
+                else:
+                    first = ("Match search terms", search_source or "Search", "Up to 30 matching publications")
+                steps = (
+                    first,
+                    ("Find USI authors", "Authorship export", "Match each publication ID to its USI authors"),
+                    ("Rank and display experts", "Explorer", "Rank by matching publications and show catalogue details"),
+                )
+                if search_source == "Elasticsearch":
+                    st.caption(f"Publication details use {mongo_source} where available; "
+                               "Elasticsearch hits supply details for missing catalogue records.")
+                elif search_source == "local exports":
+                    st.caption("This text search uses exported article records rather than live Elasticsearch.")
+            else:
+                st.markdown("**One researcher ID, two lookups**")
+                st.markdown(f"**Selected researcher ID:** `{researcher_id}`")
+                st.caption("The same ID goes to the catalogue and to the co-author lookup independently.")
+                steps = (
+                    ("Publications", mongo_source, "Show the profile and its publication documents"),
+                    ("Co-authors", coauthor_source or "Not loaded", "Rank collaborators by distinct shared publications"),
+                )
+            cards = "".join(
+                f'<li><span>{escape(source)}</span>'
+                f'<strong>{escape(title)}</strong><small>{escape(output)}</small></li>'
+                for title, source, output in steps
+            )
+            st.markdown(f'<ol class="result-flow-steps">{cards}</ol>', unsafe_allow_html=True)
+            if example:
+                st.write("**Example publication:**", example["title"])
+            context_ids = []
+            if query is not None:
+                context_ids.append(f"Researcher ID: `{researcher_id}`")
+            if example:
+                context_ids.append(f"Publication ID: `{example['id']}`")
+            if context_ids:
+                st.caption(" · ".join(context_ids))
+            if query is not None:
+                st.caption("Next: open the profile to see the co-author step run on this researcher.")
+
+        with models:
+            st.markdown(
+                "**Elasticsearch · Inverted index**  \n"
+                "Article titles, abstracts, keywords and topics are searchable fields. "
+                "The index retrieves relevant articles without walking author relationships."
+            )
+            render_model_diagrams()
+
+        with queries:
+            render_query_details(researcher_id, example, query, search_source, coauthor_source, mongo_source)
+
+        with validation:
+            st.markdown("**Do the different data models give the same answer?**")
+            st.write("Two offline checks compare Spark results from Parquet snapshots with equivalent "
+                     "database queries. They check both row values and order; opening this tab runs nothing.")
+            checks = (
+                ("Spark S2 ↔ Neo4j N4", "Distinct joint publications per institute pair",
+                 "s2_institute_collaboration.json", "Neo4j N4"),
+                ("Spark S5 ↔ MongoDB M6", "Distinct USI researchers per partner institution "
+                 "(publication count breaks ties)", "s5_partner_ranking.json", "MongoDB M6"),
+            )
+            folder = Path(__file__).resolve().parent / "results" / "spark"
+            for label, description, filename, reference in checks:
+                status = "No saved comparison available"
+                try:
+                    report = json.loads((folder / filename).read_text(encoding="utf-8"))
+                    count = len(report["results"])
+                    if report["comparison"] == f"matches {reference} ({count} rows identical)":
+                        status = f"{count:,} ordered rows matched"
+                    else:
+                        status = "Saved report does not confirm a match"
+                except (OSError, ValueError, TypeError, KeyError):
+                    pass
+                st.markdown(f"**{label}** · {status}  \n{description}")
+            st.caption("Source: saved reports in results/spark/. These are not live database health checks.")
 
 
 def render_publication_table(rows, dimension, key):
@@ -335,14 +663,14 @@ st.markdown(
         padding: 3rem clamp(1rem, 3vw, 3rem) 2rem;
     }
     [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
-        background: #f4f6fa;
+        background: light-dark(#f4f6fa, #101725);
     }
     .st-key-site_header {
-        border-bottom: 1px solid #cad4e5;
+        border-bottom: 1px solid light-dark(#cad4e5, #3b4b63);
         padding: .35rem 0 .85rem;
     }
     .st-key-site_header h1 {
-        color: #172137;
+        color: light-dark(#172137, #edf3ff);
         font-size: clamp(1.65rem, 3vw, 2.6rem);
         text-align: center;
         font-weight: 700;
@@ -363,13 +691,13 @@ st.markdown(
         max-width: 100%;
     }
     .st-key-site_header [data-testid="stButtonGroup"] button[aria-pressed="true"] {
-        color: #253e96;
-        background: #e3eafe;
-        border-color: #aabce9;
+        color: light-dark(#253e96, #b2caff);
+        background: light-dark(#e3eafe, #293b5a);
+        border-color: light-dark(#aabce9, #61769b);
     }
     .st-key-profile_dashboard [class*="st-key-profile_panel_"] {
-        background: #fff;
-        border: 1px solid #cad4e5;
+        background: light-dark(#fff, #192437);
+        border: 1px solid light-dark(#cad4e5, #3b4b63);
         border-radius: .75rem;
         padding: clamp(.85rem, 2vw, 1.5rem);
         gap: .65rem;
@@ -383,13 +711,13 @@ st.markdown(
         grid-template-columns: minmax(0, 1fr) auto;
         align-items: baseline;
         gap: .65rem;
-        border-top: 1px solid #e3e9f3;
+        border-top: 1px solid light-dark(#e3e9f3, #33445b);
         padding-top: .6rem;
     }
     .profile-coauthor-count {
         text-align: right;
         font-variant-numeric: tabular-nums;
-        color: #34415b;
+        color: light-dark(#34415b, #c8d7ec);
     }
     .st-key-profile_panel_coauthors button {
         text-align: left;
@@ -399,10 +727,10 @@ st.markdown(
     .st-key-profile_publication_actions {
         margin-top: .8rem;
         padding-top: .8rem;
-        border-top: 1px solid #e3e9f3;
+        border-top: 1px solid light-dark(#e3e9f3, #33445b);
     }
     .st-key-profile_dashboard .profile-publication time {
-        color: #4b586e;
+        color: light-dark(#4b586e, #cfdbed);
         font-size: .85rem;
     }
     .topic-chart-legend {
@@ -418,7 +746,7 @@ st.markdown(
         align-items: baseline;
         gap: .5rem;
         font-size: .85rem;
-        color: #34415b;
+        color: light-dark(#34415b, #c8d7ec);
     }
     .topic-chart-legend span:first-child {
         width: .55rem;
@@ -433,8 +761,8 @@ st.markdown(
     }
     .st-key-recent_publications {
         padding: .9rem 1rem;
-        border: 1px solid #cad4e5;
-        background: #fff;
+        border: 1px solid light-dark(#cad4e5, #3b4b63);
+        background: light-dark(#fff, #192437);
         border-radius: .6rem;
         gap: .5rem;
     }
@@ -444,12 +772,12 @@ st.markdown(
         align-items: baseline;
         gap: .75rem;
         padding-top: .55rem;
-        border-top: 1px solid #e3e9f3;
+        border-top: 1px solid light-dark(#e3e9f3, #33445b);
         font-size: .9rem;
         line-height: 1.45;
     }
     .recent-publication-row time {
-        color: #4b586e;
+        color: light-dark(#4b586e, #cfdbed);
         font-size: .8rem;
         font-variant-numeric: tabular-nums;
     }
@@ -457,23 +785,23 @@ st.markdown(
         padding-top: 0;
     }
     .st-key-recent_publications a {
-        color: #243956;
-        text-decoration-color: #a3b5df;
+        color: light-dark(#243956, #c5daff);
+        text-decoration-color: light-dark(#a3b5df, #7e97bf);
         text-underline-offset: .2em;
     }
     .st-key-recent_publications a:hover,
     .st-key-recent_publications a:focus-visible {
-        text-decoration-color: #3156d4;
+        text-decoration-color: light-dark(#3156d4, #a3beff);
     }
     .st-key-expert_index,
     .st-key-expert_detail {
         padding: 1rem;
-        border-color: #cad4e5;
+        border-color: light-dark(#cad4e5, #3b4b63);
         border-radius: .2rem;
     }
     .st-key-expert_index [data-testid="stRadio"] label:has(input:checked) {
-        background: #dce6ff;
-        color: #172137;
+        background: light-dark(#dce6ff, #293b5a);
+        color: light-dark(#172137, #edf3ff);
     }
     .st-key-expert_index [role="radiogroup"],
     .st-key-expert_index [data-testid="stRadio"] label:has(input) {
@@ -483,15 +811,15 @@ st.markdown(
     .st-key-expert_index [data-testid="stRadio"] label:has(input) {
         margin: 0;
         padding: .55rem;
-        border-bottom: 1px solid #cad4e5;
+        border-bottom: 1px solid light-dark(#cad4e5, #3b4b63);
     }
     .st-key-expert_detail h3 {
         font-size: clamp(1.8rem, 3vw, 2.45rem);
         padding: 0;
     }
     .st-key-topic_preview {
-        background: #ffffff;
-        border: 1px solid #cad4e5;
+        background: light-dark(#ffffff, #192437);
+        border: 1px solid light-dark(#cad4e5, #3b4b63);
         border-radius: .85rem;
         padding: clamp(1rem, 2.2vw, 2rem);
     }
@@ -508,16 +836,16 @@ st.markdown(
     .st-key-catalog_summary p {
         font-size: .85rem;
         margin: 0;
-        color: #4b586e;
+        color: light-dark(#4b586e, #cfdbed);
         line-height: 1.5;
     }
     .catalog-summary-label {
-        color: #253e96;
+        color: light-dark(#253e96, #b2caff);
         font-weight: 700;
         margin-right: .7rem;
     }
     .st-key-catalog_summary strong {
-        color: #172137;
+        color: light-dark(#172137, #edf3ff);
         font-size: .95rem;
         font-variant-numeric: tabular-nums;
         margin-right: .28em;
@@ -533,8 +861,8 @@ st.markdown(
         grid-template-columns: minmax(0, 1fr) auto;
         gap: .3rem;
         padding: .15rem .25rem;
-        border: 1px solid #cad4e5;
-        background: #f4f6fa;
+        border: 1px solid light-dark(#cad4e5, #3b4b63);
+        background: light-dark(#f4f6fa, #101725);
         border-radius: .5rem;
     }
     .st-key-catalog_search [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
@@ -542,7 +870,7 @@ st.markdown(
         min-width: 0;
     }
     .st-key-catalog_search [data-testid="stHorizontalBlock"]:focus-within {
-        border-color: #3156d4;
+        border-color: light-dark(#3156d4, #a3beff);
     }
     .st-key-catalog_search [data-testid="stTextInput"] [data-baseweb="input"] {
         background: transparent;
@@ -553,14 +881,14 @@ st.markdown(
         background: transparent;
     }
     .st-key-catalog_search button {
-        color: #253e96;
-        background: #e3eafe;
+        color: light-dark(#253e96, #b2caff);
+        background: light-dark(#e3eafe, #293b5a);
         border-color: transparent;
     }
     .st-key-researcher_list {
-        border: 1px solid #cad4e5;
+        border: 1px solid light-dark(#cad4e5, #3b4b63);
         border-radius: .6rem;
-        background: #fff;
+        background: light-dark(#fff, #192437);
         padding: .8rem 1rem;
         gap: .5rem;
     }
@@ -570,11 +898,11 @@ st.markdown(
     .st-key-researcher_list button {
         padding: .1rem 0;
         min-height: 1.85rem;
-        color: #172137;
+        color: light-dark(#172137, #edf3ff);
     }
     .st-key-researcher_list button:hover,
     .st-key-researcher_list button:focus-visible {
-        color: #3156d4;
+        color: light-dark(#3156d4, #a3beff);
     }
     .st-key-researcher_list button strong {
         font-size: clamp(1.02rem, 1.28vw, 1.32rem);
@@ -585,19 +913,19 @@ st.markdown(
     }
     /* Shared visual system: ink for hierarchy, blue for interaction. */
     [data-testid="stAppViewContainer"] {
-        --paper: #f3f5f7;
-        --surface: #ffffff;
-        --ink: #16263a;
-        --muted: #495970;
-        --accent: #274fa5;
-        --tint: #e8effb;
-        --edge: #d7e0eb;
+        --paper: light-dark(#f3f5f7, #101725);
+        --surface: light-dark(#ffffff, #192437);
+        --ink: light-dark(#16263a, #edf3ff);
+        --muted: light-dark(#495970, #cfdbed);
+        --accent: light-dark(#274fa5, #abc6ff);
+        --tint: light-dark(#e8effb, #263853);
+        --edge: light-dark(#d7e0eb, #475970);
         --display: Georgia, "Times New Roman", serif;
         --body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
         background: var(--paper);
         color: var(--ink);
     }
-    [data-testid="stHeader"] { background: #f3f5f7; }
+    [data-testid="stHeader"] { background: light-dark(#f3f5f7, #101725); }
     [data-testid="stMainBlockContainer"] {
         max-width: 112rem;
         padding-top: 3.35rem;
@@ -635,7 +963,7 @@ st.markdown(
         letter-spacing: -.047em;
     }
     .st-key-profile_dashboard .st-key-profile_panel_identity {
-        background: #eaf0f8;
+        background: light-dark(#eaf0f8, #263853);
         border-color: var(--edge);
         border-left: 4px solid var(--accent);
         padding: clamp(1.05rem, 2.4vw, 1.85rem);
@@ -674,26 +1002,26 @@ st.markdown(
         border-radius: .65rem;
     }
     .st-key-catalog_search button {
-        background: var(--accent);
-        border-color: var(--accent);
-        color: #fff;
+        background: light-dark(#274fa5, #a8c4ff);
+        border-color: transparent;
+        color: light-dark(#fff, #14213a);
     }
     .st-key-catalog_search button:hover,
     .st-key-catalog_search button:focus-visible {
-        background: #1e427f;
-        color: #fff;
+        background: light-dark(#1e427f, #bdd3ff);
+        color: light-dark(#fff, #14213a);
     }
     [data-testid="stButtonGroup"] button[aria-pressed="true"],
     .st-key-site_header [data-testid="stButtonGroup"] button[aria-pressed="true"] {
         background: var(--tint);
-        border-color: #8ea7ce;
-        color: #1e427f;
+        border-color: light-dark(#8ea7ce, #7e97bf);
+        color: light-dark(#1e427f, #bdd3ff);
     }
     .catalog-summary-label,
     .st-key-profile_dashboard a,
     .st-key-recent_publications a {
         color: var(--accent);
-        text-decoration-color: #8ea7ce;
+        text-decoration-color: light-dark(#8ea7ce, #7e97bf);
     }
     .st-key-profile_dashboard [data-testid="stCaptionContainer"] p,
     .st-key-topic_preview [data-testid="stCaptionContainer"] p {
@@ -704,7 +1032,7 @@ st.markdown(
     }
     .st-key-profile_dashboard .st-key-profile_panel_identity {
         background: var(--surface);
-        box-shadow: inset 0 3px 0 #e8effb;
+        box-shadow: inset 0 3px 0 light-dark(#e8effb, #263853);
     }
     .st-key-profile_panel_identity [data-testid="stCaptionContainer"] {
         color: var(--muted);
@@ -743,7 +1071,7 @@ st.markdown(
     .st-key-home_publications .home-route { margin-top: .35rem; }
     .home-route {
         display: inline-block;
-        color: var(--accent, #274fa5);
+        color: var(--accent, light-dark(#274fa5, #abc6ff));
         text-underline-offset: .18em;
         line-height: 1.4;
     }
@@ -751,6 +1079,45 @@ st.markdown(
     .st-key-site_header { padding-bottom: .75rem; }
     .st-key-researcher_list .home-route { padding-block: .2rem; }
     .recent-publication-row { padding-block: .45rem .25rem; }
+
+    [data-testid="stMainBlockContainer"] [data-testid="stCaptionContainer"] p {
+        color: light-dark(#67758b, #b9c8de);
+    }
+    [data-testid="stTabs"] [role="tab"][aria-selected="true"] {
+        color: light-dark(#b72034, #ff9ba6);
+    }
+
+    .result-flow-steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+        gap: .7rem;
+        list-style: none;
+        padding: 0;
+        margin: .2rem 0 0;
+    }
+    .result-flow-steps li {
+        display: grid;
+        gap: .25rem;
+        background: var(--tint);
+        border: 1px solid var(--edge);
+        border-radius: .65rem;
+        padding: .75rem .9rem;
+        overflow-wrap: anywhere;
+    }
+    .result-flow-steps span, .result-flow-steps small {
+        color: var(--muted);
+        font-size: .85rem;
+    }
+
+    /* Scale rem-based text, controls and spacing only on large browser viewports. */
+    @media (min-width: 1920px) {
+        html {
+            font-size: clamp(100%, calc(100% + (100vw - 1920px) / 200), 150%);
+        }
+        [data-testid="stMainBlockContainer"] {
+            max-width: clamp(112rem, 78vw, 144rem);
+        }
+    }
     </style>
     """,
     unsafe_allow_html=True,
@@ -861,11 +1228,16 @@ if page == "Researcher Profile":
                     reverse=order == "Most publications",
                 )
             with researcher_picker:
-                if "selected_researcher" not in st.session_state and st.session_state.get("last_researcher"):
-                    st.session_state["selected_researcher"] = st.session_state["last_researcher"]
+                profile_ids = [profile["id"] for profile in profiles]
+                last_researcher = st.session_state.get("last_researcher")
+                # Changing the option labels or ordering can reset the widget’s frontend value.
+                # Keep the stable ID already recorded by the selection callback.
+                st.session_state["selected_researcher"] = (
+                    last_researcher if last_researcher in counts else None
+                )
                 researcher_id = st.selectbox(
                     "Researcher",
-                    options=[profile["id"] for profile in profiles],
+                    options=profile_ids,
                     format_func=lambda researcher_id: (
                         f"{sources.profiles[researcher_id]['full_name']} · {counts[researcher_id]:,}"
                         if order in {"Most publications", "Fewest publications"}
@@ -900,7 +1272,7 @@ if page == "Researcher Profile":
             coauthors, coauthor_source = profile_coauthors(sources, researcher_id)
 
             with identity_col:
-                st.caption("Researcher overview")
+                st.caption(f"Researcher overview · Source: {"MongoDB" if load_mongo_catalogue() is not None else "local exports"}")
                 st.subheader(profile["full_name"])
                 identity = [profile.get("role"), " · ".join(profile.get("affiliations") or [])]
                 if any(identity):
@@ -918,6 +1290,8 @@ if page == "Researcher Profile":
                     if profile.get("research_interests"):
                         st.markdown("**Research interests**")
                         st.write(profile["research_interests"])
+
+        render_result_flow(researcher_id, publications, coauthor_source=coauthor_source)
 
         main, sidebar = st.columns([2, 1])
         with main, st.container(key="profile_panel_work"):
@@ -1233,15 +1607,16 @@ if not query:
                 chart_label.markdown("**Publications by year**")
                 if by_year:
                     st.caption("Select a point to see its publications." if view == "Line" else "Select a bar to see its publications.")
+                    dark = st.context.theme.type == "dark"
                     chart_spec = {
                         "background": "transparent",
                         "config": {
                             "view": {"stroke": None},
                             "axis": {
-                                "gridColor": "#e2e9f2",
-                                "labelColor": "#4b586e",
-                                "domainColor": "#cad4e5",
-                                "tickColor": "#cad4e5",
+                                "gridColor": "#35445c" if dark else "#e2e9f2",
+                                "labelColor": "#cfdbed" if dark else "#4b586e",
+                                "domainColor": "#62738e" if dark else "#cad4e5",
+                                "tickColor": "#62738e" if dark else "#cad4e5",
                             },
                         },
                         "data": {"values": [
@@ -1264,7 +1639,7 @@ if not query:
                                 "type": "quantitative",
                                 "axis": {"title": None, "tickMinStep": 1},
                             },
-                            "color": {"value": "#274fa5"},
+                            "color": {"value": "#91b5ff" if dark else "#274fa5"},
                             "tooltip": [
                                 {"field": "Year", "type": "ordinal"},
                                 {"field": "Publications", "type": "quantitative"},
@@ -1377,16 +1752,18 @@ except (OSError, ValueError, KeyError):
     st.error("Unable to read the database exports from data/load.")
     st.stop()
 
-if not results:
-    st.caption(f"Source: {search_source}")
-    st.info("No USI researchers found for this topic.")
-    st.stop()
-
 summary, reset = st.columns([4, 1], vertical_alignment="center")
 with summary:
-    st.caption(f"{len(results)} researchers found for “{query}” · Source: {search_source}")
+    if results:
+        st.caption(f"{len(results)} researchers found for “{query}” · Source: {search_source}")
+    else:
+        st.caption(f"Source: {search_source}")
 with reset:
     st.button("Explore topics", on_click=submit_search, args=("",), width="stretch")
+if not results:
+    st.info("No USI researchers found for this topic. To look up a person by name, use Researcher Profile.")
+    st.stop()
+
 results_by_id = {
     researcher_id: (profile, articles)
     for researcher_id, profile, articles in results
@@ -1430,6 +1807,8 @@ with detail_col:
                 args=(selected_id,),
                 type="primary",
             )
+
+        render_result_flow(selected_id, articles, query=query, search_source=search_source)
 
         with st.container(key="expert_publications"):
             st.markdown(f"**Matching publications ({len(articles)})**")

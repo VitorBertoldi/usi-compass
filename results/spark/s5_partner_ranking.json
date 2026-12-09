@@ -1,0 +1,3184 @@
+{
+  "analysis": "S5 partner institution ranking (MongoDB M6)",
+  "comparison": "matches MongoDB M6 (454 rows identical)",
+  "results": [
+    {
+      "institution_id": "inst:I93860229",
+      "name": "Politecnico di Milano",
+      "country": "IT",
+      "usi_researchers": 38,
+      "articles": 76
+    },
+    {
+      "institution_id": "inst:I35440088",
+      "name": "ETH Zurich",
+      "country": "CH",
+      "usi_researchers": 28,
+      "articles": 42
+    },
+    {
+      "institution_id": "inst:I202697423",
+      "name": "University of Zurich",
+      "country": "CH",
+      "usi_researchers": 27,
+      "articles": 17
+    },
+    {
+      "institution_id": "inst:I1326498283",
+      "name": "Institut national de recherche en sciences et technologies du numérique",
+      "country": "FR",
+      "usi_researchers": 21,
+      "articles": 12
+    },
+    {
+      "institution_id": "inst:I5124864",
+      "name": "École Polytechnique Fédérale de Lausanne",
+      "country": "CH",
+      "usi_researchers": 18,
+      "articles": 52
+    },
+    {
+      "institution_id": "inst:I34352273",
+      "name": "Maastricht University",
+      "country": "NL",
+      "usi_researchers": 15,
+      "articles": 8
+    },
+    {
+      "institution_id": "inst:I2800512976",
+      "name": "Czech Academy of Sciences, Astronomical Institute",
+      "country": "CZ",
+      "usi_researchers": 15,
+      "articles": 7
+    },
+    {
+      "institution_id": "inst:I66752286",
+      "name": "University of Milano-Bicocca",
+      "country": "IT",
+      "usi_researchers": 14,
+      "articles": 30
+    },
+    {
+      "institution_id": "inst:I97018004",
+      "name": "Stanford University",
+      "country": "US",
+      "usi_researchers": 14,
+      "articles": 8
+    },
+    {
+      "institution_id": "inst:I158438070",
+      "name": "Universidad de La Laguna",
+      "country": "ES",
+      "usi_researchers": 13,
+      "articles": 15
+    },
+    {
+      "institution_id": "inst:I1294671590",
+      "name": "Centre National de la Recherche Scientifique",
+      "country": "FR",
+      "usi_researchers": 12,
+      "articles": 14
+    },
+    {
+      "institution_id": "inst:I205783295",
+      "name": "Cornell University",
+      "country": "US",
+      "usi_researchers": 11,
+      "articles": 12
+    },
+    {
+      "institution_id": "inst:I15057530",
+      "name": "Université de Bordeaux",
+      "country": "FR",
+      "usi_researchers": 11,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I4210086115",
+      "name": "Electrophysiology and Heart Modeling Institute",
+      "country": "FR",
+      "usi_researchers": 11,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I4210166017",
+      "name": "Institut de Mathématiques de Bordeaux",
+      "country": "FR",
+      "usi_researchers": 11,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I4405261008",
+      "name": "CARMEN: Modélisation et calculs pour l'électrophysiologie cardiaque",
+      "country": "FR",
+      "usi_researchers": 11,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I134820265",
+      "name": "Consejo Superior de Investigaciones Científicas",
+      "country": "ES",
+      "usi_researchers": 10,
+      "articles": 12
+    },
+    {
+      "institution_id": "inst:I20089843",
+      "name": "Princeton University",
+      "country": "US",
+      "usi_researchers": 10,
+      "articles": 7
+    },
+    {
+      "institution_id": "inst:I4210155236",
+      "name": "National Research Council",
+      "country": "IT",
+      "usi_researchers": 10,
+      "articles": 7
+    },
+    {
+      "institution_id": "inst:I47508984",
+      "name": "Imperial College London",
+      "country": "GB",
+      "usi_researchers": 10,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I131827901",
+      "name": "STMicroelectronics (Switzerland)",
+      "country": "CH",
+      "usi_researchers": 9,
+      "articles": 17
+    },
+    {
+      "institution_id": "inst:I97565354",
+      "name": "University of Lausanne",
+      "country": "CH",
+      "usi_researchers": 9,
+      "articles": 10
+    },
+    {
+      "institution_id": "inst:I21250087",
+      "name": "Charles University",
+      "country": "CZ",
+      "usi_researchers": 9,
+      "articles": 9
+    },
+    {
+      "institution_id": "inst:I98358874",
+      "name": "Delft University of Technology",
+      "country": "NL",
+      "usi_researchers": 9,
+      "articles": 9
+    },
+    {
+      "institution_id": "inst:I189158943",
+      "name": "University of Milan",
+      "country": "IT",
+      "usi_researchers": 8,
+      "articles": 18
+    },
+    {
+      "institution_id": "inst:I4210114974",
+      "name": "IMEC",
+      "country": "BE",
+      "usi_researchers": 8,
+      "articles": 13
+    },
+    {
+      "institution_id": "inst:I31512782",
+      "name": "Technische Universität Darmstadt",
+      "country": "DE",
+      "usi_researchers": 8,
+      "articles": 12
+    },
+    {
+      "institution_id": "inst:I172446870",
+      "name": "University of Cagliari",
+      "country": "IT",
+      "usi_researchers": 8,
+      "articles": 8
+    },
+    {
+      "institution_id": "inst:I181369854",
+      "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "country": "DE",
+      "usi_researchers": 8,
+      "articles": 8
+    },
+    {
+      "institution_id": "inst:I99464096",
+      "name": "KU Leuven",
+      "country": "BE",
+      "usi_researchers": 8,
+      "articles": 8
+    },
+    {
+      "institution_id": "inst:I183935753",
+      "name": "King's College London",
+      "country": "GB",
+      "usi_researchers": 8,
+      "articles": 7
+    },
+    {
+      "institution_id": "inst:I887064364",
+      "name": "University of Amsterdam",
+      "country": "NL",
+      "usi_researchers": 8,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I185261750",
+      "name": "University of Toronto",
+      "country": "CA",
+      "usi_researchers": 8,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I4210167297",
+      "name": "IBM Research - Haifa",
+      "country": "IL",
+      "usi_researchers": 8,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I87653560",
+      "name": "VTT Technical Research Centre of Finland",
+      "country": "FI",
+      "usi_researchers": 8,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I183067930",
+      "name": "Shanghai Jiao Tong University",
+      "country": "CN",
+      "usi_researchers": 8,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I95674353",
+      "name": "UCLouvain",
+      "country": "BE",
+      "usi_researchers": 7,
+      "articles": 11
+    },
+    {
+      "institution_id": "inst:I23923803",
+      "name": "University of Exeter",
+      "country": "GB",
+      "usi_researchers": 7,
+      "articles": 10
+    },
+    {
+      "institution_id": "inst:I145847075",
+      "name": "TU Wien",
+      "country": "AT",
+      "usi_researchers": 7,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I4210094062",
+      "name": "University Medical Center of the Johannes Gutenberg University Mainz",
+      "country": "DE",
+      "usi_researchers": 7,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I4405269892",
+      "name": "Ethereum Foundation",
+      "country": "CH",
+      "usi_researchers": 7,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I9617848",
+      "name": "Universitat Politècnica de Catalunya",
+      "country": "ES",
+      "usi_researchers": 7,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I1307098950",
+      "name": "Salk Institute for Biological Studies",
+      "country": "US",
+      "usi_researchers": 7,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210126328",
+      "name": "IBM Research - Zurich",
+      "country": "CH",
+      "usi_researchers": 6,
+      "articles": 16
+    },
+    {
+      "institution_id": "inst:I1850255",
+      "name": "University of Basel",
+      "country": "CH",
+      "usi_researchers": 6,
+      "articles": 13
+    },
+    {
+      "institution_id": "inst:I40120149",
+      "name": "University of Oxford",
+      "country": "GB",
+      "usi_researchers": 6,
+      "articles": 11
+    },
+    {
+      "institution_id": "inst:I1342911587",
+      "name": "Oracle (United States)",
+      "country": "US",
+      "usi_researchers": 6,
+      "articles": 7
+    },
+    {
+      "institution_id": "inst:I170726198",
+      "name": "University of Novi Sad",
+      "country": "RS",
+      "usi_researchers": 6,
+      "articles": 7
+    },
+    {
+      "institution_id": "inst:I2738703131",
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+      "country": "FR",
+      "usi_researchers": 6,
+      "articles": 6
+    },
+    {
+      "institution_id": "inst:I142444530",
+      "name": "University of Trieste",
+      "country": "IT",
+      "usi_researchers": 6,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I184942183",
+      "name": "University of Oslo",
+      "country": "NO",
+      "usi_researchers": 6,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I2972652528",
+      "name": "FHNW University of Applied Sciences and Arts Northwestern Switzerland",
+      "country": "CH",
+      "usi_researchers": 6,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I45084792",
+      "name": "University of Florence",
+      "country": "IT",
+      "usi_researchers": 6,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I153267046",
+      "name": "University of Kaiserslautern",
+      "country": "DE",
+      "usi_researchers": 6,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I197323543",
+      "name": "Johannes Gutenberg University Mainz",
+      "country": "DE",
+      "usi_researchers": 6,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I91712215",
+      "name": "Saarland University",
+      "country": "DE",
+      "usi_researchers": 6,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I74973139",
+      "name": "Carnegie Mellon University",
+      "country": "US",
+      "usi_researchers": 5,
+      "articles": 14
+    },
+    {
+      "institution_id": "inst:I904495901",
+      "name": "Ruhr University Bochum",
+      "country": "DE",
+      "usi_researchers": 5,
+      "articles": 12
+    },
+    {
+      "institution_id": "inst:I1290206253",
+      "name": "Microsoft (United States)",
+      "country": "US",
+      "usi_researchers": 5,
+      "articles": 10
+    },
+    {
+      "institution_id": "inst:I57206974",
+      "name": "New York University",
+      "country": "US",
+      "usi_researchers": 5,
+      "articles": 9
+    },
+    {
+      "institution_id": "inst:I94509681",
+      "name": "Technische Universität Braunschweig",
+      "country": "DE",
+      "usi_researchers": 5,
+      "articles": 9
+    },
+    {
+      "institution_id": "inst:I1341412227",
+      "name": "IBM (United States)",
+      "country": "US",
+      "usi_researchers": 5,
+      "articles": 7
+    },
+    {
+      "institution_id": "inst:I138689650",
+      "name": "University of Padua",
+      "country": "IT",
+      "usi_researchers": 5,
+      "articles": 7
+    },
+    {
+      "institution_id": "inst:I19820366",
+      "name": "Chinese Academy of Sciences",
+      "country": "CN",
+      "usi_researchers": 5,
+      "articles": 7
+    },
+    {
+      "institution_id": "inst:I103163165",
+      "name": "Florida State University",
+      "country": "US",
+      "usi_researchers": 5,
+      "articles": 6
+    },
+    {
+      "institution_id": "inst:I145872427",
+      "name": "Radboud University Nijmegen",
+      "country": "NL",
+      "usi_researchers": 5,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I39804081",
+      "name": "Sorbonne Université",
+      "country": "FR",
+      "usi_researchers": 5,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I4210131140",
+      "name": "Universidad Privada Boliviana",
+      "country": "BO",
+      "usi_researchers": 5,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I148283060",
+      "name": "Lawrence Berkeley National Laboratory",
+      "country": "US",
+      "usi_researchers": 5,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I39343248",
+      "name": "Humboldt-Universität zu Berlin",
+      "country": "DE",
+      "usi_researchers": 5,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I111979921",
+      "name": "Northwestern University",
+      "country": "US",
+      "usi_researchers": 5,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I114090438",
+      "name": "Goethe University Frankfurt",
+      "country": "DE",
+      "usi_researchers": 5,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I1291425158",
+      "name": "Google (United States)",
+      "country": "US",
+      "usi_researchers": 5,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I142208455",
+      "name": "VSB - Technical University of Ostrava",
+      "country": "CZ",
+      "usi_researchers": 5,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I157725225",
+      "name": "University of Illinois Urbana-Champaign",
+      "country": "US",
+      "usi_researchers": 5,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I2802659125",
+      "name": "Institut für Sonnenphysik",
+      "country": "DE",
+      "usi_researchers": 5,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I4068193",
+      "name": "University of Belgrade",
+      "country": "RS",
+      "usi_researchers": 5,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I4210116419",
+      "name": "Max Planck Institute for Solar System Research",
+      "country": "DE",
+      "usi_researchers": 5,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I4210155633",
+      "name": "Astronomical Observatory",
+      "country": "RS",
+      "usi_researchers": 5,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I1292875679",
+      "name": "Commonwealth Scientific and Industrial Research Organisation",
+      "country": "AU",
+      "usi_researchers": 5,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210114444",
+      "name": "Meta (United States)",
+      "country": "US",
+      "usi_researchers": 5,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210132444",
+      "name": "Systems, Applications & Products in Data Processing (Germany)",
+      "country": "DE",
+      "usi_researchers": 5,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I885143765",
+      "name": "ABB (Switzerland)",
+      "country": "CH",
+      "usi_researchers": 5,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210113215",
+      "name": "IRCCS Ospedale Galeazzi - Sant'Ambrogio",
+      "country": "IT",
+      "usi_researchers": 5,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210116940",
+      "name": "Don Carlo Gnocchi Foundation",
+      "country": "IT",
+      "usi_researchers": 5,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I121797337",
+      "name": "Leiden University",
+      "country": "NL",
+      "usi_researchers": 4,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I100066346",
+      "name": "University of Stuttgart",
+      "country": "DE",
+      "usi_researchers": 4,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I45643870",
+      "name": "Pontifícia Universidade Católica do Rio Grande do Sul",
+      "country": "BR",
+      "usi_researchers": 4,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I83816512",
+      "name": "University of Genoa",
+      "country": "IT",
+      "usi_researchers": 4,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I115752224",
+      "name": "University of Insubria",
+      "country": "IT",
+      "usi_researchers": 4,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I129043915",
+      "name": "University of Udine",
+      "country": "IT",
+      "usi_researchers": 4,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I135598925",
+      "name": "Kyushu University",
+      "country": "JP",
+      "usi_researchers": 4,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I149213910",
+      "name": "University of Antwerp",
+      "country": "BE",
+      "usi_researchers": 4,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I162096671",
+      "name": "Universidad de Los Andes",
+      "country": "CO",
+      "usi_researchers": 4,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I4210140930",
+      "name": "Thales (France)",
+      "country": "FR",
+      "usi_researchers": 4,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I45129253",
+      "name": "University College London",
+      "country": "GB",
+      "usi_researchers": 4,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I54157616",
+      "name": "Swiss Finance Institute",
+      "country": "CH",
+      "usi_researchers": 4,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I57825437",
+      "name": "University of Neuchâtel",
+      "country": "CH",
+      "usi_researchers": 4,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I116067653",
+      "name": "University of Rome Tor Vergata",
+      "country": "IT",
+      "usi_researchers": 4,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I118564535",
+      "name": "University of Bern",
+      "country": "CH",
+      "usi_researchers": 4,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I124055696",
+      "name": "University of Copenhagen",
+      "country": "DK",
+      "usi_researchers": 4,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I201448701",
+      "name": "University of Washington",
+      "country": "US",
+      "usi_researchers": 4,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I2250955327",
+      "name": "Huawei Technologies (China)",
+      "country": "CN",
+      "usi_researchers": 4,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210113375",
+      "name": "International Laser Center",
+      "country": "SK",
+      "usi_researchers": 4,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I62318514",
+      "name": "University of Duisburg-Essen",
+      "country": "DE",
+      "usi_researchers": 4,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I909854389",
+      "name": "London School of Economics and Political Science",
+      "country": "GB",
+      "usi_researchers": 4,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I110026055",
+      "name": "Iscte – Instituto Universitário de Lisboa",
+      "country": "PT",
+      "usi_researchers": 4,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I129627893",
+      "name": "University of Molise",
+      "country": "IT",
+      "usi_researchers": 4,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I162148367",
+      "name": "Pontificia Universidad Católica de Chile",
+      "country": "CL",
+      "usi_researchers": 4,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I2800191616",
+      "name": "Maastricht University Medical Centre",
+      "country": "NL",
+      "usi_researchers": 4,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I3018323443",
+      "name": "Centre Hospitalier Universitaire de Bordeaux",
+      "country": "FR",
+      "usi_researchers": 4,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210110652",
+      "name": "RIKEN",
+      "country": "JP",
+      "usi_researchers": 4,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4405268836",
+      "name": "Earthquake Research Institute, University of Tokyo",
+      "country": "JP",
+      "usi_researchers": 4,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I60158472",
+      "name": "Concordia University",
+      "country": "CA",
+      "usi_researchers": 4,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I74788687",
+      "name": "Comenius University Bratislava",
+      "country": "SK",
+      "usi_researchers": 4,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I74801974",
+      "name": "The University of Tokyo",
+      "country": "JP",
+      "usi_researchers": 4,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I79576946",
+      "name": "University of Pennsylvania",
+      "country": "US",
+      "usi_researchers": 4,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I135140700",
+      "name": "University of Bonn",
+      "country": "DE",
+      "usi_researchers": 3,
+      "articles": 12
+    },
+    {
+      "institution_id": "inst:I149768937",
+      "name": "University of Namur",
+      "country": "BE",
+      "usi_researchers": 3,
+      "articles": 9
+    },
+    {
+      "institution_id": "inst:I219193219",
+      "name": "Purdue University West Lafayette",
+      "country": "US",
+      "usi_researchers": 3,
+      "articles": 9
+    },
+    {
+      "institution_id": "inst:I96673099",
+      "name": "Technical University of Denmark",
+      "country": "DK",
+      "usi_researchers": 3,
+      "articles": 8
+    },
+    {
+      "institution_id": "inst:I204250578",
+      "name": "University of California, Irvine",
+      "country": "US",
+      "usi_researchers": 3,
+      "articles": 7
+    },
+    {
+      "institution_id": "inst:I4210103272",
+      "name": "Institut d'Astrophysique Spatiale",
+      "country": "FR",
+      "usi_researchers": 3,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I46247651",
+      "name": "University of Manitoba",
+      "country": "CA",
+      "usi_researchers": 3,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I71920554",
+      "name": "King Abdullah University of Science and Technology",
+      "country": "SA",
+      "usi_researchers": 3,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I1174212",
+      "name": "University of Southern California",
+      "country": "US",
+      "usi_researchers": 3,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I63966007",
+      "name": "Massachusetts Institute of Technology",
+      "country": "US",
+      "usi_researchers": 3,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I150729083",
+      "name": "Universidade de Brasília",
+      "country": "BR",
+      "usi_researchers": 3,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I171892758",
+      "name": "Forschungszentrum Jülich",
+      "country": "DE",
+      "usi_researchers": 3,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I181647926",
+      "name": "University of Strathclyde",
+      "country": "GB",
+      "usi_researchers": 3,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I277688954",
+      "name": "Université Paris-Saclay",
+      "country": "FR",
+      "usi_researchers": 3,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I36258959",
+      "name": "University of California San Diego",
+      "country": "US",
+      "usi_researchers": 3,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I40347166",
+      "name": "University of Chicago",
+      "country": "US",
+      "usi_researchers": 3,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I4092182",
+      "name": "Graz University of Technology",
+      "country": "AT",
+      "usi_researchers": 3,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I4405269544",
+      "name": "Jülich Supercomputing Centre",
+      "country": "DE",
+      "usi_researchers": 3,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I9360294",
+      "name": "University of Bologna",
+      "country": "IT",
+      "usi_researchers": 3,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I102335020",
+      "name": "Karlsruhe Institute of Technology",
+      "country": "DE",
+      "usi_researchers": 3,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I1329765538",
+      "name": "Universities Space Research Association",
+      "country": "US",
+      "usi_researchers": 3,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I136199984",
+      "name": "Harvard University",
+      "country": "US",
+      "usi_researchers": 3,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I177477856",
+      "name": "Politecnico di Torino",
+      "country": "IT",
+      "usi_researchers": 3,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I17974374",
+      "name": "Universidade de São Paulo",
+      "country": "BR",
+      "usi_researchers": 3,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I188538660",
+      "name": "University of Colorado Boulder",
+      "country": "US",
+      "usi_researchers": 3,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I204778367",
+      "name": "Norwegian University of Science and Technology",
+      "country": "NO",
+      "usi_researchers": 3,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I206945453",
+      "name": "Paderborn University",
+      "country": "DE",
+      "usi_researchers": 3,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I241749",
+      "name": "University of Cambridge",
+      "country": "GB",
+      "usi_researchers": 3,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I2801360556",
+      "name": "CEA Paris-Saclay - Etablissement de Saclay",
+      "country": "FR",
+      "usi_researchers": 3,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I32597200",
+      "name": "Ghent University",
+      "country": "BE",
+      "usi_researchers": 3,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I62916508",
+      "name": "Technical University of Munich",
+      "country": "DE",
+      "usi_researchers": 3,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I9927081",
+      "name": "Aalto University",
+      "country": "FI",
+      "usi_researchers": 3,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I119003972",
+      "name": "Roma Tre University",
+      "country": "IT",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I122346577",
+      "name": "University of Modena and Reggio Emilia",
+      "country": "IT",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I130238516",
+      "name": "University of Minnesota",
+      "country": "US",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I146655781",
+      "name": "University of Liverpool",
+      "country": "GB",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I157485424",
+      "name": "Korea Advanced Institute of Science and Technology",
+      "country": "KR",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I193223587",
+      "name": "University of Trento",
+      "country": "IT",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I20121455",
+      "name": "Bielefeld University",
+      "country": "DE",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I203339264",
+      "name": "Université de Lyon",
+      "country": "FR",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I32923980",
+      "name": "Xilinx (United States)",
+      "country": "US",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I42014448",
+      "name": "Sardar Vallabhbhai National Institute of Technology Surat",
+      "country": "IN",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210144566",
+      "name": "Laboratoire de l'Informatique du Parallélisme",
+      "country": "FR",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210149612",
+      "name": "National Cooperative for the Disposal of Radioactive Waste (Switzerland)",
+      "country": "CH",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I78037679",
+      "name": "UiT The Arctic University of Norway",
+      "country": "NO",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I80850581",
+      "name": "Universidade Federal de Uberlândia",
+      "country": "BR",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I86897205",
+      "name": "Athabasca University",
+      "country": "CA",
+      "usi_researchers": 3,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I16391192",
+      "name": "Tel Aviv University",
+      "country": "IL",
+      "usi_researchers": 2,
+      "articles": 6
+    },
+    {
+      "institution_id": "inst:I2277624104",
+      "name": "Fondazione Bruno Kessler",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 6
+    },
+    {
+      "institution_id": "inst:I50760025",
+      "name": "Hangzhou Dianzi University",
+      "country": "CN",
+      "usi_researchers": 2,
+      "articles": 6
+    },
+    {
+      "institution_id": "inst:I83467386",
+      "name": "IT University of Copenhagen",
+      "country": "DK",
+      "usi_researchers": 2,
+      "articles": 6
+    },
+    {
+      "institution_id": "inst:I119439378",
+      "name": "University of Verona",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I172675005",
+      "name": "Nanyang Technological University",
+      "country": "SG",
+      "usi_researchers": 2,
+      "articles": 5
+    },
+    {
+      "institution_id": "inst:I141596103",
+      "name": "University of Lisbon",
+      "country": "PT",
+      "usi_researchers": 2,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I36234482",
+      "name": "University of Bristol",
+      "country": "GB",
+      "usi_researchers": 2,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I121883995",
+      "name": "Johannes Kepler University of Linz",
+      "country": "AT",
+      "usi_researchers": 2,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I1294504835",
+      "name": "Marshall Space Flight Center",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I1308126019",
+      "name": "National Oceanic and Atmospheric Administration",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I199525922",
+      "name": "National Institutes of Natural Sciences",
+      "country": "JP",
+      "usi_researchers": 2,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I204730241",
+      "name": "Université Paris Cité",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I27804330",
+      "name": "Brown University",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I2800676788",
+      "name": "Korea Astronomy and Space Science Institute",
+      "country": "KR",
+      "usi_researchers": 2,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I95457486",
+      "name": "University of California, Berkeley",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I102322142",
+      "name": "Rutgers, The State University of New Jersey",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I107766831",
+      "name": "NSF National Center for Atmospheric Research",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I108290504",
+      "name": "University of Pisa",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I110200422",
+      "name": "Universidade Federal de Minas Gerais",
+      "country": "BR",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I126231945",
+      "name": "Queen's University Belfast",
+      "country": "GB",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I1287521167",
+      "name": "Lockheed Martin (United States)",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I13134134",
+      "name": "Universidad de Cantabria",
+      "country": "ES",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I1343871089",
+      "name": "Los Alamos National Laboratory",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I145311948",
+      "name": "Johns Hopkins University",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I161593684",
+      "name": "Stockholm University",
+      "country": "SE",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I161675122",
+      "name": "Cooperative Institute for Research in Environmental Sciences",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I174306211",
+      "name": "Technion – Israel Institute of Technology",
+      "country": "IL",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I180923762",
+      "name": "University of Cologne",
+      "country": "DE",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I182083151",
+      "name": "Universidad Rey Juan Carlos",
+      "country": "ES",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I19894307",
+      "name": "Université de Montpellier",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I200475212",
+      "name": "The Graduate University for Advanced Studies, SOKENDAI",
+      "country": "JP",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I206895457",
+      "name": "University of Siegen",
+      "country": "DE",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I2279609970",
+      "name": "Université de Lille",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I2746051580",
+      "name": "Université Paris Sciences et Lettres",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I2800865746",
+      "name": "Japan Aerospace Exploration Agency",
+      "country": "JP",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I29078338",
+      "name": "Istituto Nazionale di Geofisica e Vulcanologia",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I32971472",
+      "name": "Yale University",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210088762",
+      "name": "National Solar Observatory",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210135511",
+      "name": "AlbaNova",
+      "country": "SE",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210145102",
+      "name": "Institut Polytechnique de Paris",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210150763",
+      "name": "Gran Sasso Science Institute",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210164122",
+      "name": "NEC (Germany)",
+      "country": "DE",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I50702494",
+      "name": "Milwaukee School of Engineering",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I61641377",
+      "name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
+      "country": "RO",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I61893789",
+      "name": "TU Bergakademie Freiberg",
+      "country": "DE",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I8204097",
+      "name": "Ludwig-Maximilians-Universität München",
+      "country": "DE",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I83019370",
+      "name": "Eindhoven University of Technology",
+      "country": "NL",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I858936495",
+      "name": "ZHAW Zurich University of Applied Sciences",
+      "country": "CH",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I86519309",
+      "name": "The University of Texas at Austin",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I99682543",
+      "name": "University of Minho",
+      "country": "PT",
+      "usi_researchers": 2,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I114457229",
+      "name": "University of Geneva",
+      "country": "CH",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I123387679",
+      "name": "Uppsala University",
+      "country": "SE",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I123946342",
+      "name": "Binghamton University",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I12449238",
+      "name": "Université d'Orléans",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I1286498122",
+      "name": "Hoover Institution",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I1286704778",
+      "name": "Rutherford Appleton Laboratory",
+      "country": "GB",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I130828816",
+      "name": "University of Leeds",
+      "country": "GB",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I1340728805",
+      "name": "Ifo Institute for Economic Research",
+      "country": "DE",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I1341640284",
+      "name": "Centrum Wiskunde & Informatica",
+      "country": "NL",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I141584323",
+      "name": "University of Hertfordshire",
+      "country": "GB",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I149461666",
+      "name": "Ca' Foscari University of Venice",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I154387261",
+      "name": "Vita-Salute San Raffaele University",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I160993911",
+      "name": "Queensland University of Technology",
+      "country": "AU",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I16337185",
+      "name": "University of Sannio",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I166337079",
+      "name": "Queen Mary University of London",
+      "country": "GB",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I169556180",
+      "name": "GSI Helmholtz Centre for Heavy Ion Research",
+      "country": "DE",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I173212132",
+      "name": "Vilnius University",
+      "country": "LT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I180437899",
+      "name": "University of Bremen",
+      "country": "DE",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I181233156",
+      "name": "University of Oregon",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I186903577",
+      "name": "University of Luxembourg",
+      "country": "LU",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I190082696",
+      "name": "Durham University",
+      "country": "GB",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I19630809",
+      "name": "Mario Negri Institute for Pharmacological Research",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I197809005",
+      "name": "University of Campania \"Luigi Vanvitelli\"",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I202276237",
+      "name": "Medical University of Graz",
+      "country": "AT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I223822909",
+      "name": "Heidelberg University",
+      "country": "DE",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I2799337515",
+      "name": "Toronto Western Hospital",
+      "country": "CA",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I2799502024",
+      "name": "Royal Observatory of Belgium",
+      "country": "BE",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I2801049591",
+      "name": "Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul",
+      "country": "BR",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I2802229908",
+      "name": "Paul Scherrer Institute",
+      "country": "CH",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I2802236040",
+      "name": "University of Colorado System",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I32021983",
+      "name": "Christian-Albrechts-Universität zu Kiel",
+      "country": "DE",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I33849332",
+      "name": "University of Malaya",
+      "country": "MY",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I35928602",
+      "name": "Kyung Hee University",
+      "country": "KR",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I39555362",
+      "name": "University of Warwick",
+      "country": "GB",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210085861",
+      "name": "Laboratoire d'Intégration des Systèmes et des Technologies",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210086977",
+      "name": "Astrophysique, Instrumentation et Modélisation",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210089474",
+      "name": "Centro Cardiologico Monzino",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210107060",
+      "name": "DELL (Ireland)",
+      "country": "IE",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210112894",
+      "name": "Ernst & Young (United States)",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210114179",
+      "name": "Sonova (Switzerland)",
+      "country": "CH",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210117258",
+      "name": "BioTechMed-Graz",
+      "country": "AT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210123126",
+      "name": "Silicon Austria Labs (Austria)",
+      "country": "AT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210128565",
+      "name": "CEA Paris-Saclay",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210128689",
+      "name": "Laboratoire de Mécanique et d’Acoustique",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210133814",
+      "name": "Gilardoni Vittorio (Italy)",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210134795",
+      "name": "Fortiss",
+      "country": "DE",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210138034",
+      "name": "HW Communications (United Kingdom)",
+      "country": "GB",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210140035",
+      "name": "NXP (United States)",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210146414",
+      "name": "Altran (Italy)",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210158291",
+      "name": "Laboratoire Jacques-Louis Lions",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210165452",
+      "name": "Institut de Recherche en Astrophysique et Planétologie",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4387154409",
+      "name": "Laboratoire de Physique et Chimie de l’Environnement et de l’Espace",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4388891890",
+      "name": "Krembil Brain Institute",
+      "country": "CA",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4405258862",
+      "name": "Université de Toulouse",
+      "country": "FR",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4405260170",
+      "name": "Bitergia (Spain)",
+      "country": "ES",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4405268458",
+      "name": "ExtreMe Matter Institute EMMI",
+      "country": "DE",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4405392",
+      "name": "Boğaziçi University",
+      "country": "TR",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I51209816",
+      "name": "Eskişehir Osmangazi University",
+      "country": "TR",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I56590836",
+      "name": "Monash University",
+      "country": "AU",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I58918642",
+      "name": "Sofia University \"St. Kliment Ohridski\"",
+      "country": "BG",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I59433898",
+      "name": "Brunel University of London",
+      "country": "GB",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I66862912",
+      "name": "Chalmers University of Technology",
+      "country": "SE",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I67031392",
+      "name": "Carleton University",
+      "country": "CA",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I71267560",
+      "name": "University of Naples Federico II",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I75917431",
+      "name": "Nara Institute of Science and Technology",
+      "country": "JP",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I76130692",
+      "name": "Zhejiang University",
+      "country": "CN",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I76903346",
+      "name": "University of Coimbra",
+      "country": "PT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I79510175",
+      "name": "Cardiff University",
+      "country": "GB",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I86987016",
+      "name": "KTH Royal Institute of Technology",
+      "country": "SE",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I875825670",
+      "name": "National Institute for Astrophysics",
+      "country": "IT",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I921990950",
+      "name": "University of Colorado Denver",
+      "country": "US",
+      "usi_researchers": 2,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I47367911",
+      "name": "United Kingdom Atomic Energy Authority",
+      "country": "GB",
+      "usi_researchers": 1,
+      "articles": 8
+    },
+    {
+      "institution_id": "inst:I24603500",
+      "name": "University of Massachusetts Amherst",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 7
+    },
+    {
+      "institution_id": "inst:I52099693",
+      "name": "University of York",
+      "country": "GB",
+      "usi_researchers": 1,
+      "articles": 7
+    },
+    {
+      "institution_id": "inst:I118118575",
+      "name": "New Jersey Institute of Technology",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I4210139716",
+      "name": "Max Planck Institute for Plasma Physics",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I4405277998",
+      "name": "Temasek Laboratories@NTU",
+      "country": "SG",
+      "usi_researchers": 1,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I45204951",
+      "name": "University of Calabria",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 4
+    },
+    {
+      "institution_id": "inst:I118501908",
+      "name": "National Research University Higher School of Economics",
+      "country": "RU",
+      "usi_researchers": 1,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I1313323035",
+      "name": "Russian Academy of Sciences",
+      "country": "RU",
+      "usi_researchers": 1,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I131729948",
+      "name": "University of Salerno",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I168864056",
+      "name": "Bilkent University",
+      "country": "TR",
+      "usi_researchers": 1,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I2802499160",
+      "name": "IMDEA Networks",
+      "country": "ES",
+      "usi_researchers": 1,
+      "articles": 3
+    },
+    {
+      "institution_id": "inst:I103635307",
+      "name": "University of California, Riverside",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I110120368",
+      "name": "National Agency for New Technologies, Energy and Sustainable Economic Development",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I140717209",
+      "name": "Indian Institute of Astrophysics",
+      "country": "IN",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I154338468",
+      "name": "University of Fribourg",
+      "country": "CH",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I155125353",
+      "name": "Università Campus Bio-Medico",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I15766117",
+      "name": "University of Graz",
+      "country": "AT",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I187400657",
+      "name": "South China Normal University",
+      "country": "CN",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I200332995",
+      "name": "TU Dortmund University",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I212119943",
+      "name": "University of Victoria",
+      "country": "CA",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I21491767",
+      "name": "Aix-Marseille Université",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I2610724",
+      "name": "Chemnitz University of Technology",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I2799713863",
+      "name": "Leibniz Institute for Astrophysics Potsdam",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I3006985408",
+      "name": "Jožef Stefan Institute",
+      "country": "SI",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210087849",
+      "name": "University of Rwanda",
+      "country": "RW",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210109712",
+      "name": "Max Planck Institute for Informatics",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210113529",
+      "name": "Jožef Stefan International Postgraduate School",
+      "country": "SI",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210122452",
+      "name": "International Center for Relativistic Astrophysics",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210140880",
+      "name": "Cefriel",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4210143797",
+      "name": "Sony (Japan)",
+      "country": "JP",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I4405280660",
+      "name": "Agensi Angkasa Malaysia",
+      "country": "MY",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I55741626",
+      "name": "Technical University of Crete",
+      "country": "GR",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I76245029",
+      "name": "Ss. Cyril and Methodius University in Skopje",
+      "country": "MK",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I78577930",
+      "name": "Columbia University",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I887054487",
+      "name": "MathWorks (United States)",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 2
+    },
+    {
+      "institution_id": "inst:I107077323",
+      "name": "Worcester Polytechnic Institute",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I107639228",
+      "name": "University of Notre Dame",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I112859197",
+      "name": "Università di Camerino",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I114112103",
+      "name": "Leibniz University Hannover",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I115592961",
+      "name": "Jiangsu University",
+      "country": "CN",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I120156002",
+      "name": "Boise State University",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I121345201",
+      "name": "Instituto de Engenharia de Sistemas e Computadores Investigação e Desenvolvimento",
+      "country": "PT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I125989756",
+      "name": "Skolkovo Institute of Science and Technology",
+      "country": "RU",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I1280536761",
+      "name": "Ames Research Center",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I1286959531",
+      "name": "United Nations",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I1289243028",
+      "name": "Oak Ridge National Laboratory",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I129774422",
+      "name": "University of Vienna",
+      "country": "AT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I130442723",
+      "name": "Universidade Federal do Rio Grande do Sul",
+      "country": "BR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I1319660883",
+      "name": "Technological Educational Institute of Western Greece",
+      "country": "GR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I1343180700",
+      "name": "Intel (United States)",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I13469542",
+      "name": "Vrije Universiteit Brussel",
+      "country": "BE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I135428043",
+      "name": "Cisco Systems (United States)",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I138801177",
+      "name": "University of Ulster",
+      "country": "GB",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I138938424",
+      "name": "Università degli Studi della Tuscia",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I142606810",
+      "name": "Pacific Northwest National Laboratory",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I148297040",
+      "name": "Netherlands Organisation for Applied Scientific Research",
+      "country": "NL",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I154130895",
+      "name": "University of Auckland",
+      "country": "NZ",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I157696592",
+      "name": "Universiti Malaysia Terengganu",
+      "country": "MY",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I159650629",
+      "name": "University of Sassari",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I165143802",
+      "name": "The University of Queensland",
+      "country": "AU",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I165556055",
+      "name": "Loyola University Maryland",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I169045520",
+      "name": "Universidade Federal da Paraíba",
+      "country": "BR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I169046204",
+      "name": "Universidad Autónoma de Nuevo León",
+      "country": "MX",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I169381384",
+      "name": "University of Groningen",
+      "country": "NL",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I170201317",
+      "name": "University of Pittsburgh",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I170897317",
+      "name": "Duke University",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I173911158",
+      "name": "Iowa State University",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I176453806",
+      "name": "University of Potsdam",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I177969490",
+      "name": "University of Southern Denmark",
+      "country": "DK",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I181391015",
+      "name": "Universidade Estadual de Campinas (UNICAMP)",
+      "country": "BR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I182534213",
+      "name": "Universidade do Porto",
+      "country": "PT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I184558857",
+      "name": "Royal Holloway University of London",
+      "country": "GB",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I186143895",
+      "name": "Lehigh University",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I1902872",
+      "name": "EURECOM",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I190752583",
+      "name": "ParisTech",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I192455969",
+      "name": "York University",
+      "country": "CA",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I19514445",
+      "name": "Victor Chang Cardiac Research Institute",
+      "country": "AU",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I19880235",
+      "name": "Lomonosov Moscow State University",
+      "country": "RU",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I200284239",
+      "name": "Universidade de Santiago de Compostela",
+      "country": "ES",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I20231570",
+      "name": "Peking University",
+      "country": "CN",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I203238179",
+      "name": "Rhodes University",
+      "country": "ZA",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I204337017",
+      "name": "Aarhus University",
+      "country": "DK",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I25112270",
+      "name": "Universidade Federal de Pernambuco",
+      "country": "BR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I25217355",
+      "name": "University of Pavia",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I2800004676",
+      "name": "Observatoire de Paris",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I2801333002",
+      "name": "Purdue University System",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I2802782265",
+      "name": "Fondazione \"Ugo Bordoni\"",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I2803209242",
+      "name": "University of California System",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I28407311",
+      "name": "University of Manchester",
+      "country": "GB",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I2898391981",
+      "name": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I29770179",
+      "name": "Budapest University of Technology and Economics",
+      "country": "HU",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I36522303",
+      "name": "Universität Greifswald",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I41455075",
+      "name": "Universidade Federal de Campina Grande",
+      "country": "BR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210087773",
+      "name": "Luigi Sacco Hospital",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210090411",
+      "name": "Google DeepMind (United Kingdom)",
+      "country": "GB",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210091780",
+      "name": "Institut National de la Transfusion Sanguine",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210091942",
+      "name": "Institut Langevin",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210092021",
+      "name": "Weierstrass Institute for Applied Analysis and Stochastics",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210092978",
+      "name": "Laboratory of Excellence GR-Ex",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210094059",
+      "name": "Kavli Institute for Particle Astrophysics and Cosmology",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210097099",
+      "name": "Institut des Sciences de la Terre de Paris",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210101743",
+      "name": "Laboratoire d'Informatique, de Robotique et de Microélectronique de Montpellier",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210103661",
+      "name": "Max Planck Institute for Astrophysics",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210103826",
+      "name": "St. Petersburg Institute for Informatics and Automation",
+      "country": "RU",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210104335",
+      "name": "Institute for Basic Science",
+      "country": "KR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210106263",
+      "name": "Emteq (United Kingdom)",
+      "country": "GB",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210107353",
+      "name": "NEC (United States)",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210110037",
+      "name": "Laboratoire de Mécanique, Modélisation & Procédés Propres",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210114355",
+      "name": "Carnegie Robotics (United States)",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210116480",
+      "name": "Flanders Make (Belgium)",
+      "country": "BE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210120578",
+      "name": "Laboratoire d’études spatiales et d’instrumentation en astrophysique",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210123892",
+      "name": "Physikalisch-Meteorologisches Observatorium Davos",
+      "country": "CH",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210133214",
+      "name": "IRCCS Ospedale San Raffaele",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210136150",
+      "name": "L3S Research Center",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210139461",
+      "name": "Laboratoire d'Informatique de l'École Polytechnique",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210142724",
+      "name": "Centrale Méditerranée",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210143063",
+      "name": "Maxeler Technologies (United Kingdom)",
+      "country": "GB",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210143116",
+      "name": "Électricité de France (France)",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210145385",
+      "name": "Capital Region of Denmark",
+      "country": "DK",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210160382",
+      "name": "Istituto Nazionale di Fisica Nucleare, Sezione di Pisa",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210165258",
+      "name": "Laboratoire d'informatique de Nantes Atlantique",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4210166615",
+      "name": "INESC TEC",
+      "country": "PT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4387156368",
+      "name": "Centro Alti Studi per la Difesa (CASD)",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4396570546",
+      "name": "Instituto Federal de Educação Ciência e Tecnologia do Mato Grosso do Sul",
+      "country": "BR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4405277765",
+      "name": "Temasek Laboratories",
+      "country": "SG",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4405277871",
+      "name": "Temasek Laboratories @ SUTD",
+      "country": "SG",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4405280871",
+      "name": "African Regional Centre for Space Science and Technology Education in English",
+      "country": "NG",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I4405292983",
+      "name": "Autism Spectrum Australia",
+      "country": "AU",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I45711476",
+      "name": "Obafemi Awolowo University",
+      "country": "NG",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I50357001",
+      "name": "Universidad Carlos III de Madrid",
+      "country": "ES",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I51569856",
+      "name": "Sultan Zainal Abidin University",
+      "country": "MY",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I51601045",
+      "name": "University of Bath",
+      "country": "GB",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I55143463",
+      "name": "University of Turin",
+      "country": "IT",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I57664883",
+      "name": "Ajou University",
+      "country": "KR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I57930482",
+      "name": "Hiroshima City University",
+      "country": "JP",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I60668342",
+      "name": "University of Regensburg",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I63772739",
+      "name": "Florida Atlantic University",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I66217453",
+      "name": "Cadence Design Systems (United States)",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I70931966",
+      "name": "Université de Montréal",
+      "country": "CA",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I7454413",
+      "name": "Centrale Lille Institut",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I75951250",
+      "name": "Freie Universität Berlin",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I7876267",
+      "name": "Open University of the Netherlands",
+      "country": "NL",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I7882870",
+      "name": "University of Glasgow",
+      "country": "GB",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I78978612",
+      "name": "Yangzhou University",
+      "country": "CN",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I79172759",
+      "name": "Lantiq (Germany)",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I79891267",
+      "name": "Singapore Management University",
+      "country": "SG",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I80849659",
+      "name": "Instituto Nacional de Pesquisas Espaciais",
+      "country": "BR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I84218800",
+      "name": "University of California, Davis",
+      "country": "US",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I84884186",
+      "name": "Newcastle University",
+      "country": "GB",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I865915315",
+      "name": "Vrije Universiteit Amsterdam",
+      "country": "NL",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I887968799",
+      "name": "RWTH Aachen University",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I8901234",
+      "name": "Foundation for Research and Technology Hellas",
+      "country": "GR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I8961855",
+      "name": "Universidad Nacional Autónoma de México",
+      "country": "MX",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I89864525",
+      "name": "Universität Trier",
+      "country": "DE",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I90671886",
+      "name": "Epoka University",
+      "country": "AL",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I94624287",
+      "name": "University of Twente",
+      "country": "NL",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I95023434",
+      "name": "University of KwaZulu-Natal",
+      "country": "ZA",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I97188460",
+      "name": "Nantes Université",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I98259816",
+      "name": "Birkbeck, University of London",
+      "country": "GB",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I98910050",
+      "name": "ESPCI Paris",
+      "country": "FR",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I99065089",
+      "name": "Tsinghua University",
+      "country": "CN",
+      "usi_researchers": 1,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I163902620",
+      "name": "Mount Allison University",
+      "country": "CA",
+      "usi_researchers": 0,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I194019607",
+      "name": "University of Ioannina",
+      "country": "GR",
+      "usi_researchers": 0,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I27577105",
+      "name": "University College Cork",
+      "country": "IE",
+      "usi_researchers": 0,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I46597724",
+      "name": "Poznań University of Technology",
+      "country": "PL",
+      "usi_researchers": 0,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I91203450",
+      "name": "University of Haifa",
+      "country": "IL",
+      "usi_researchers": 0,
+      "articles": 1
+    },
+    {
+      "institution_id": "inst:I9736820",
+      "name": "École de Technologie Supérieure",
+      "country": "CA",
+      "usi_researchers": 0,
+      "articles": 1
+    }
+  ]
+}

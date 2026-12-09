@@ -125,6 +125,28 @@ Each query runner executes the 7 queries with example inputs.
 The Elasticsearch loader downloads the embedding model (~90 MB) on first run.
 Tests (skipped if the database is not running): `uv run pytest`.
 
+## Running the integrated Explorer and Spark checks
+
+After loading the databases above:
+
+```sh
+uv run --with streamlit streamlit run streamlit_app.py
+uv run --with pyspark==4.3.0 python scripts/spark/s2.py
+uv run --with pyspark==4.3.0 python scripts/spark/s5.py
+```
+
+Find Experts searches article text in Elasticsearch. The Explorer reads profile and
+article documents from MongoDB and uses Neo4j for co-author rankings. The
+interface labels the corresponding data source and falls back to the local exports
+when a service is unavailable. The article-to-author lookup still uses the
+authorship export. For the full-text flow alone, the Elasticsearch loader accepts
+`--full-text-only` to skip embeddings.
+
+S2 and S5 rebuild their input snapshots under `data/parquet/s2/` and
+`data/parquet/s5/`. The scripts compare every row against Neo4j N4 and MongoDB M6,
+respectively, and save verified JSON results under `results/spark/`. Run them with
+Java available and the databases loaded from the same export snapshot.
+
 ## Rebuilding the data (not needed to use it)
 
 Downloaded pages are cached in `data/raw/` (not committed), so a second run makes no network requests.

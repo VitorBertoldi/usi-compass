@@ -1,0 +1,51 @@
+{
+  "analysis": "S2 institute collaboration (Neo4j N4)",
+  "comparison": "matches Neo4j N4 (9 rows identical)",
+  "results": [
+    {
+      "institute_1": "SYS",
+      "institute_2": "CI",
+      "joint_articles": 17
+    },
+    {
+      "institute_1": "IDSIA",
+      "institute_2": "SYS",
+      "joint_articles": 8
+    },
+    {
+      "institute_1": "CCMC",
+      "institute_2": "IRSOL",
+      "joint_articles": 4
+    },
+    {
+      "institute_1": "IDSIA",
+      "institute_2": "CCMC",
+      "joint_articles": 3
+    },
+    {
+      "institute_1": "IDSIA",
+      "institute_2": "EUL",
+      "joint_articles": 2
+    },
+    {
+      "institute_1": "IDSIA",
+      "institute_2": "SI",
+      "joint_articles": 2
+    },
+    {
+      "institute_1": "CCMC",
+      "institute_2": "SI",
+      "joint_articles": 1
+    },
+    {
+      "institute_1": "CCMC",
+      "institute_2": "SYS",
+      "joint_articles": 1
+    },
+    {
+      "institute_1": "SI",
+      "institute_2": "SYS",
+      "joint_articles": 1
+    }
+  ]
+}
