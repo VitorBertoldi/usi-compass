@@ -362,7 +362,7 @@ def render_result_flow(researcher_id, articles, *, query=None, search_source=Non
                 steps = (
                     first,
                     ("Find USI authors", authorship_source or "Authorship export", "Match each publication ID to its USI authors"),
-                    ("Rank and display experts", "Explorer", "Rank by matching publications and show catalogue details"),
+                    ("Rank and display experts", "USI Compass", "Rank by matching publications and show catalogue details"),
                 )
                 if search_source == "Elasticsearch":
                     st.caption(f"Publication details use {mongo_source} where available; "
@@ -689,7 +689,7 @@ def reset_topic_view():
     submit_search("")
 
 
-st.set_page_config(page_title="USI Research Explorer", layout="wide")
+st.set_page_config(page_title="USI Compass", layout="wide")
 
 st.markdown(
     """
@@ -1464,7 +1464,7 @@ saved_query = st.session_state.get("submitted_topic", "")
 with st.container(key="site_header", horizontal=True, vertical_alignment="center"):
     st.markdown(
         '<div class="brand"><span class="brand-mark">USI</span>'
-        '<span class="brand-name">Research Explorer</span></div>',
+        '<span class="brand-name">Compass</span></div>',
         unsafe_allow_html=True,
     )
     with st.container(key="site_navigation"):

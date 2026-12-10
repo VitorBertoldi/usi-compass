@@ -1,4 +1,4 @@
-# USI Research Explorer
+# USI Compass
 
 Data Design and Modeling, USI 2026/27 · Group 3, "404 Data Not Found".
 
@@ -125,7 +125,7 @@ Each query runner executes the 7 queries with example inputs.
 The Elasticsearch loader downloads the embedding model (~90 MB) on first run.
 Tests (skipped if the database is not running): `uv run pytest`.
 
-## Running the integrated Explorer and Spark checks
+## Running the app (USI Compass) and the Spark checks
 
 After loading the databases above:
 
@@ -135,7 +135,7 @@ uv run --with pyspark==4.3.0 python scripts/spark/s2.py
 uv run --with pyspark==4.3.0 python scripts/spark/s5.py
 ```
 
-Find Experts searches article text in Elasticsearch. The Explorer reads profile and
+Find Experts searches article text in Elasticsearch. The app reads profile and
 article documents from MongoDB and uses Neo4j for co-author rankings. The
 interface labels the corresponding data source and falls back to the local exports
 when a service is unavailable. The article-to-author lookup uses Neo4j, with the authorship export as a fallback. For the full-text flow alone, the Elasticsearch loader accepts
