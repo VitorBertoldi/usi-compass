@@ -1154,6 +1154,272 @@ st.markdown(
             max-width: clamp(112rem, 78vw, 144rem);
         }
     }
+
+    /* ── Design system (ui-redesign) ─────────────────────────────────────
+       Overrides the rules above: one accent colour, one sans-serif type scale,
+       white cards on a light paper background, quiet links. */
+    [data-testid="stAppViewContainer"] {
+        --paper: #f6f7fb;
+        --surface: #ffffff;
+        --ink: #141b2d;
+        --muted: #5a6478;
+        --accent: #3347b0;
+        --accent-soft: #eef0fb;
+        --tint: #eef0fb;
+        --edge: #dde2ee;
+        --display: var(--body);
+        --shadow: 0 1px 2px rgba(20, 27, 45, .05), 0 1px 1px rgba(20, 27, 45, .03);
+        background: var(--paper);
+    }
+    [data-testid="stHeader"] { background: transparent; }
+    [data-testid="stMainBlockContainer"] {
+        max-width: 84rem;
+        padding-top: 1.25rem;
+    }
+
+    /* Top bar: wordmark on the left, page switch on the right. */
+    .st-key-site_header {
+        justify-content: space-between;
+        border-bottom: 1px solid var(--edge);
+        padding: .35rem 0 .85rem;
+        gap: 1rem;
+    }
+    .st-key-site_header .brand {
+        display: flex;
+        align-items: center;
+        gap: .6rem;
+    }
+    .brand-mark {
+        background: var(--accent);
+        color: #fff;
+        font-weight: 700;
+        font-size: .78rem;
+        letter-spacing: .08em;
+        padding: .32rem .5rem;
+        border-radius: .4rem;
+    }
+    .brand-name {
+        color: var(--ink);
+        font-weight: 650;
+        font-size: 1.05rem;
+        letter-spacing: -.01em;
+    }
+    .st-key-site_navigation {
+        width: auto;
+        flex: 0 0 auto;
+        margin: 0;
+    }
+    .st-key-site_header [data-testid="stButtonGroup"] button[aria-pressed="true"] {
+        color: var(--accent);
+        background: var(--accent-soft);
+        border-color: #c3cbef;
+    }
+
+    /* Find Experts hero: the search is the page's main action. */
+    .st-key-search_hero {
+        max-width: 44rem;
+        margin: 2.5rem auto 1.75rem;
+        text-align: center;
+        gap: .35rem;
+    }
+    .hero-eyebrow {
+        margin: 0;
+        color: var(--accent);
+        font-size: .74rem;
+        font-weight: 650;
+        letter-spacing: .09em;
+        text-transform: uppercase;
+    }
+    .st-key-search_hero .hero-title {
+        margin: 0;
+        padding: .15rem 0 0;
+        color: var(--ink);
+        font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+        font-weight: 700;
+        line-height: 1.15;
+        letter-spacing: -.028em;
+    }
+    .hero-lede {
+        max-width: 34rem;
+        margin: .3rem auto 1rem;
+        color: var(--muted);
+        font-size: 1.02rem;
+        line-height: 1.5;
+    }
+    .st-key-catalog_search {
+        background: var(--surface);
+        border: 1px solid var(--edge);
+        border-radius: .85rem;
+        padding: .45rem;
+        box-shadow: 0 4px 16px rgba(20, 27, 45, .06);
+    }
+    .st-key-catalog_search input { font-size: 1rem; }
+
+    /* One heading style everywhere (the old serif display face is gone). */
+    [data-testid="stMainBlockContainer"] .st-key-topic_preview h3,
+    .st-key-profile_dashboard .st-key-profile_panel_identity :is(h2, h3) {
+        font-family: var(--body);
+        font-weight: 700;
+        font-size: clamp(1.45rem, 2.2vw, 1.95rem);
+        letter-spacing: -.025em;
+        line-height: 1.2;
+    }
+
+    /* Cards. */
+    .st-key-topic_preview,
+    .st-key-researcher_list,
+    .st-key-recent_publications,
+    .st-key-expert_index,
+    .st-key-expert_detail,
+    .st-key-profile_dashboard [class*="st-key-profile_panel_"] {
+        background: var(--surface);
+        border: 1px solid var(--edge);
+        border-radius: .9rem;
+        box-shadow: var(--shadow);
+    }
+    .st-key-profile_dashboard .st-key-profile_panel_identity {
+        background: var(--surface);
+        border-left: 1px solid var(--edge);
+    }
+    /* The researcher picker is a control, not content: set it apart from the name. */
+    .st-key-profile_panel_identity [data-testid="stHorizontalBlock"] {
+        border-top: 1px solid var(--edge);
+        padding-top: .9rem;
+        margin-top: .35rem;
+    }
+
+    /* Links read as text until hovered. */
+    [data-testid="stMainBlockContainer"] a,
+    [data-testid="stMainBlockContainer"] a:visited,
+    [role="dialog"] a,
+    [role="dialog"] a:visited {
+        color: var(--ink);
+        text-decoration: none;
+    }
+    [data-testid="stMainBlockContainer"] a:hover,
+    [role="dialog"] a:hover {
+        color: var(--accent);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
+    /* Search results: summary line and ranked researcher list. */
+    .st-key-results_summary {
+        gap: .75rem;
+        padding: .2rem 0 .4rem;
+    }
+    .st-key-results_summary [data-testid="stElementContainer"] { width: auto; flex: 0 0 auto; }
+    .results-count {
+        margin: 0;
+        color: var(--muted);
+        font-size: 1rem;
+    }
+    .results-count strong { color: var(--ink); }
+    .source-chip {
+        display: inline-block;
+        white-space: nowrap;
+        color: var(--accent);
+        background: var(--accent-soft);
+        border-radius: 999px;
+        padding: .2rem .65rem;
+        font-size: .74rem;
+        font-weight: 650;
+    }
+    .st-key-expert_list { gap: .15rem; }
+    [class*="st-key-expert_row_"] {
+        border-radius: .55rem;
+        padding: 0 .55rem 0 .15rem;
+        gap: .35rem;
+    }
+    [class*="st-key-expert_row_"]:hover { background: var(--paper); }
+    [class*="st-key-expert_row_selected"],
+    [class*="st-key-expert_row_selected"]:hover {
+        background: var(--accent-soft);
+        box-shadow: inset 3px 0 0 var(--accent);
+    }
+    [class*="st-key-expert_row_"] button {
+        justify-content: flex-start;
+        text-align: left;
+        min-height: 0;
+        padding: .5rem .55rem;
+        color: var(--ink);
+        font-weight: 500;
+    }
+    [class*="st-key-expert_row_selected"] button {
+        color: var(--accent);
+        font-weight: 650;
+    }
+    [class*="st-key-expert_row_"] [data-testid="stElementContainer"]:has(.count-pill) {
+        width: auto;
+        flex: 0 0 auto;
+    }
+    .count-pill,
+    .profile-coauthor-count {
+        display: inline-flex;
+        justify-content: center;
+        min-width: 1.8rem;
+        padding: .12rem .5rem;
+        border-radius: 999px;
+        background: #eef1f6;
+        color: var(--muted);
+        font-size: .76rem;
+        font-weight: 650;
+        font-variant-numeric: tabular-nums;
+    }
+    [class*="st-key-expert_row_selected"] .count-pill {
+        background: var(--accent);
+        color: #fff;
+    }
+
+    /* Co-author rows: name and count on one line, count flush right. */
+    .st-key-profile_panel_coauthors [data-testid="stHorizontalBlock"] { align-items: center; }
+    .st-key-profile_panel_coauthors [data-testid="stColumn"]:has(.profile-coauthor-count) {
+        align-self: center;
+        align-items: flex-end;
+    }
+    /* Streamlit gives Markdown blocks a -1rem bottom margin; it pushes the badges down. */
+    [data-testid="stMarkdownContainer"]:has(.count-pill),
+    [data-testid="stMarkdownContainer"]:has(.profile-coauthor-count) {
+        margin-bottom: 0;
+    }
+    [data-testid="stMarkdownContainer"]:has(.count-pill) p { margin: 0; }
+    .st-key-profile_panel_coauthors [data-testid="stColumn"]:has(.profile-coauthor-count)
+        [data-testid="stElementContainer"] { width: 100%; }
+    .st-key-profile_panel_coauthors [data-testid="stMarkdownContainer"]:has(.profile-coauthor-count) {
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    /* Outside co-authors have no profile to open: same size as the links, muted. */
+    .st-key-profile_panel_coauthors [data-testid="stColumn"]:not(:has(.profile-coauthor-count))
+        [data-testid="stMarkdownContainer"] p {
+        font-size: .875rem;
+        color: var(--muted);
+        margin: 0;
+    }
+
+    /* Tabs use the accent colour like every other selected control. */
+    [data-testid="stTabs"] [role="tab"][aria-selected="true"] { color: var(--accent); }
+
+    /* Top bar: navigation pinned to the right. */
+    .st-key-site_navigation { margin-left: auto; }
+    .st-key-site_header .st-key-site_navigation [data-testid="stButtonGroup"] {
+        justify-content: flex-end;
+        margin-inline: 0;
+    }
+
+    /* Hero copy centred over the centred search box. */
+    .st-key-search_hero [data-testid="stMarkdownContainer"] { text-align: center; }
+    .st-key-search_hero [data-testid="stElementContainer"] { width: 100%; }
+
+    /* Ranked list: names left-aligned for scanning. */
+    [class*="st-key-expert_row_"] [data-testid="stButton"] { flex: 1 1 auto; min-width: 0; }
+    [class*="st-key-expert_row_"] button > div,
+    [class*="st-key-expert_row_"] button [data-testid="stMarkdownContainer"] {
+        justify-content: flex-start;
+        text-align: left;
+        width: 100%;
+    }
     </style>
     """,
     unsafe_allow_html=True,
@@ -1195,9 +1461,12 @@ if "initial_route_loaded" not in st.session_state:
         pass  # The destination view handles unavailable exports.
 
 saved_query = st.session_state.get("submitted_topic", "")
-with st.container(key="site_header"):
-    st.markdown("<h1>USI Research Explorer</h1>", unsafe_allow_html=True)
-    search_slot = st.container()
+with st.container(key="site_header", horizontal=True, vertical_alignment="center"):
+    st.markdown(
+        '<div class="brand"><span class="brand-mark">USI</span>'
+        '<span class="brand-name">Research Explorer</span></div>',
+        unsafe_allow_html=True,
+    )
     with st.container(key="site_navigation"):
         page = st.segmented_control(
             "Page",
@@ -1209,8 +1478,16 @@ with st.container(key="site_header"):
             on_change=sync_navigation,
         )
 
-    if page == "Find Experts":
-        with search_slot, st.container(key="catalog_search"), st.form("expert_search", border=False):
+if page == "Find Experts":
+    with st.container(key="search_hero"):
+        st.markdown(
+            '<p class="hero-eyebrow">USI · Faculty of Informatics</p>'
+            '<h2 class="hero-title">Who at USI works on your topic?</h2>'
+            '<p class="hero-lede">Search a research topic to find USI researchers, '
+            "their matching publications and their closest collaborators.</p>",
+            unsafe_allow_html=True,
+        )
+        with st.container(key="catalog_search"), st.form("expert_search", border=False):
             search_col, action_col = st.columns([4, 1.25], vertical_alignment="center")
             with search_col:
                 topic = st.text_input(
@@ -1222,7 +1499,7 @@ with st.container(key="site_header"):
                 )
             with action_col:
                 submitted = st.form_submit_button(
-                    "Search", icon=":material/arrow_forward:", icon_position="right", type="secondary", width="content"
+                    "Search", icon=":material/arrow_forward:", icon_position="right", type="primary", width="stretch"
                 )
 
 if page == "Researcher Profile":
@@ -1788,14 +2065,15 @@ except (OSError, ValueError, KeyError):
     st.error("Unable to read the database exports from data/load.")
     st.stop()
 
-summary, reset = st.columns([4, 1], vertical_alignment="center")
-with summary:
+with st.container(key="results_summary", horizontal=True, vertical_alignment="center"):
     if results:
-        st.caption(f"{len(results)} researchers found for “{query}” · Source: {search_source}")
-    else:
-        st.caption(f"Source: {search_source}")
-with reset:
-    st.button("Explore topics", on_click=submit_search, args=("",), width="stretch")
+        st.markdown(
+            f'<p class="results-count"><strong>{len(results)} researchers</strong> '
+            f"for “{escape(query)}”</p>",
+            unsafe_allow_html=True,
+        )
+    st.markdown(f'<span class="source-chip">Search · {escape(search_source)}</span>', unsafe_allow_html=True)
+    st.button("Clear search", icon=":material/close:", type="tertiary", on_click=submit_search, args=("",))
 if not results:
     st.info("No USI researchers found for this topic. To look up a person by name, use Researcher Profile.")
     st.stop()
@@ -1810,23 +2088,38 @@ index_col, detail_col = st.columns([1, 2])
 with index_col:
     with st.container(key="expert_index", border=True):
         st.subheader("Researchers")
-        st.caption("Ordered by matching publications")
-        labels = {
-            researcher_id: (
-                f"{(profile or {}).get('full_name') or researcher_id} · {len(articles)} matching"
-            )
-            for researcher_id, (profile, articles) in results_by_id.items()
-        }
-        # Refresh the widget when counts change even if the selected ID stays the same.
-        signature = sha256(repr((query, list(labels.items()))).encode()).hexdigest()
-        selected_id = st.selectbox(
-            "Select a researcher",
-            options=list(labels),
-            format_func=labels.__getitem__,
-            key=f"expert_result_{signature}",
-            on_change=st.session_state.pop,
-            args=("expert_publication_limit", None),
-        )
+        st.caption("Ranked by matching publications")
+        # One selection per result set: a new search starts again from the top result.
+        signature = sha256(
+            repr((query, [(rid, len(articles)) for rid, (_, articles) in results_by_id.items()])).encode()
+        ).hexdigest()
+        selection_key = f"expert_selected_{signature}"
+        if st.session_state.get(selection_key) not in results_by_id:
+            st.session_state[selection_key] = next(iter(results_by_id))
+        selected_id = st.session_state[selection_key]
+
+        def select_researcher(researcher_id):
+            st.session_state[selection_key] = researcher_id
+            st.session_state.pop("expert_publication_limit", None)
+
+        list_height = 560 if len(results_by_id) > 10 else "content"
+        with st.container(key="expert_list", height=list_height, border=False):
+            for position, (researcher_id, (profile, articles)) in enumerate(results_by_id.items()):
+                selected = researcher_id == selected_id
+                row_key = f"expert_row_selected_{position}" if selected else f"expert_row_{position}"
+                with st.container(key=row_key, horizontal=True, vertical_alignment="center", gap="small"):
+                    st.button(
+                        (profile or {}).get("full_name") or researcher_id,
+                        key=f"expert_pick_{position}",
+                        type="tertiary",
+                        width="stretch",
+                        on_click=select_researcher,
+                        args=(researcher_id,),
+                    )
+                    st.markdown(
+                        f'<span class="count-pill" title="Matching publications">{len(articles)}</span>',
+                        unsafe_allow_html=True,
+                    )
 with detail_col:
     with st.container(key="expert_detail", border=True):
         profile, articles = results_by_id[selected_id]

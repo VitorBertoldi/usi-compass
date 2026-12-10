@@ -1,0 +1,22 @@
+# Visual theme of the Streamlit app: one accent colour, sans-serif type, quiet links.
+
+[client]
+# Hide Streamlit's own "Deploy" button and developer menu from users.
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#3347b0"
+backgroundColor = "#f6f7fb"
+secondaryBackgroundColor = "#eef1f8"
+textColor = "#141b2d"
+linkColor = "#1f2b5c"
+linkUnderline = false
+borderColor = "#dde2ee"
+showWidgetBorder = true
+font = "sans-serif"
+headingFont = "sans-serif"
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+baseRadius = "0.6rem"
+buttonRadius = "0.55rem"
+chartCategoricalColors = ["#3347b0", "#2a9d8f", "#e9a23b", "#c8553d", "#7b5ea7", "#5c6b80"]
