@@ -158,6 +158,19 @@ Result: 289 rows. For example, 2023:
 | Computer Systems Institute | 2023 | Article in conference proceedings | 5 |
 | Computer Systems Institute | 2023 | Journal Article | 6 |
 
+**Spark check (S3).** `scripts/spark/s3.py` computes the same counts in Spark from the same load files and,
+when MongoDB is loaded, compares them with M3 row by row (saved to `results/spark/s3_publication_counts.json`):
+
+```sh
+uv run --with pyspark==4.3.0 python scripts/spark/s3.py
+```
+
+```text
+289 department-year-type rows
+953 of 1275 articles are linked to a department
+matches MongoDB M3 (289 rows identical)
+```
+
 ### M4: How are citations distributed by year and article type?
 
 *Statistical accumulators.* Besides sum, average, min and max, `$median` and `$percentile` (MongoDB 7) describe
