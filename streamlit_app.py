@@ -3,6 +3,7 @@
 import csv
 import json
 import os
+import re
 from collections import Counter
 from copy import copy
 from io import StringIO
@@ -125,11 +126,12 @@ def search_profile_matches(sources, query):
             catalogue = load_profile_articles()
             articles = [catalogue.get(hit["id"], hit) for hit in hits]
             ranked, authorship = rank_experts_with_authorship(sources, articles)
-            return ranked, "Elasticsearch", authorship
+            return ranked, "Elasticsearch", authorship, articles
         except (ConnectionError, ConnectionTimeout, NotFoundError):
             pass
-    ranked, authorship = rank_experts_with_authorship(sources, sources.search_articles(query, 30))
-    return ranked, "local exports", authorship
+    articles = sources.search_articles(query, 30)
+    ranked, authorship = rank_experts_with_authorship(sources, articles)
+    return ranked, "local exports", authorship, articles
 
 
 @st.cache_data
@@ -186,11 +188,11 @@ def lab_schema_fields(file):
 
 def schema_diagram_spec(positions, edges, selected, embedded=None):
     dark = st.context.theme.type == "dark"
-    active_edge, idle_edge = ("#aac9ff", "#b2c2da") if dark else ("#274fa5", "#596f90")
-    border, active_fill, idle_fill = ("#7088ad", "#324f79", "#202d41") if dark else (
-        "#a9bddb", "#c9dcfa", "#f3f6fb",
+    active_edge, idle_edge = ("#a0e6c4", "#a6c5b5") if dark else ("#146354", "#587e6b")
+    border, active_fill, idle_fill = ("#709b86", "#305c47", "#21382e") if dark else (
+        "#9bbca9", "#d7f1e4", "#f3f8f5",
     )
-    ink, muted = ("#eef4ff", "#dae4f5") if dark else ("#16263a", "#495970")
+    ink, muted = ("#edf0f5", "#bfcbd6") if dark else ("#152b25", "#53665e")
     nodes = [
         {"entity": name, "x": x, "y": y, "left": x - 65, "right": x + 65,
          "top": y - 22, "bottom": y + 22, "active": name == selected,
@@ -343,11 +345,11 @@ def render_query_details(researcher_id, example, query, search_source, coauthor_
             st.code(json.dumps({"researcher_id": researcher_id, "limit": 10}, indent=2), language="json")
 
 
-def render_result_flow(researcher_id, articles, *, query=None, search_source=None, coauthor_source=None, authorship_source=None):
+def render_result_flow(researcher_id, articles, *, query=None, search_source=None, coauthor_source=None, authorship_source=None, expanded=False):
     mongo_source = "MongoDB" if load_mongo_catalogue() is not None else "local exports"
     example = articles[0] if articles else None
 
-    with st.expander("Behind the results"):
+    with (st.container(key="technical_detail", border=True) if expanded else st.expander("Behind the results")):
         flow, models, queries, validation = st.tabs(
             ["Data flow", "Data models", "Behind the query", "Spark validation"]
         )
@@ -386,14 +388,14 @@ def render_result_flow(researcher_id, articles, *, query=None, search_source=Non
             if example:
                 st.write("**Example publication:**", example["title"])
             context_ids = []
-            if query is not None:
+            if query is not None and researcher_id is not None:
                 context_ids.append(f"Researcher ID: `{researcher_id}`")
             if example:
                 context_ids.append(f"Publication ID: `{example['id']}`")
             if context_ids:
                 st.caption(" · ".join(context_ids))
             if query is not None:
-                st.caption("Next: open the profile to see the co-author step run on this researcher.")
+                st.caption("Select a researcher in the results to explore their profile and co-authors.")
 
         with models:
             st.markdown(
@@ -432,6 +434,15 @@ def render_result_flow(researcher_id, articles, *, query=None, search_source=Non
                     pass
                 st.markdown(f"**{label}** · {status}  \n{description}")
             st.caption("Source: saved reports in results/spark/. These are not live database health checks.")
+
+
+
+@st.dialog("Behind the results", width="large")
+def show_technical_details(researcher_id, articles, *, query=None, search_source=None,
+                           authorship_source=None, coauthor_source=None):
+    render_result_flow(researcher_id, articles, query=query, search_source=search_source,
+                       authorship_source=authorship_source, coauthor_source=coauthor_source,
+                       expanded=True)
 
 
 def render_publication_table(rows, dimension, key):
@@ -522,8 +533,11 @@ def remember_researcher():
     sync_navigation()
 
 
-def render_coauthor_graph(sources, researcher, coauthors, selected_id, chart_key, on_select):
+def render_coauthor_graph(sources, researcher, coauthors, selected_id, chart_key, on_select, *, inline=False):
     """Show only observed direct collaborations, not inferred links between co-authors."""
+    dark = st.context.theme.type == "dark"
+    graph_accent = "#91c6b5" if dark else "#146354"
+    graph_ink = "#edf0f5" if dark else "#152b25"
     center_x = 0.05
     edges = []
     for index, (coauthor_id, count) in enumerate(coauthors):
@@ -534,7 +548,7 @@ def render_coauthor_graph(sources, researcher, coauthors, selected_id, chart_key
             "Shared publications": count,
             "Label": f"{profile['full_name'] if profile else coauthor_id} · {count}",
             "Selected": coauthor_id == selected_id,
-            "x": 0.63,
+            "x": 0.43 if inline else 0.63,
             "y": index,
             "center_x": center_x,
             "center_y": (len(coauthors) - 1) / 2,
@@ -568,23 +582,23 @@ def render_coauthor_graph(sources, researcher, coauthors, selected_id, chart_key
                         "size": {"field": "Shared publications", "type": "quantitative",
                                  "scale": {"zero": True, "range": [1, 6]}, "legend": None},
                         "color": {
-                            "condition": {"test": "datum.Selected", "value": "#274fa5"},
-                            "value": "#b1bfd6",
+                            "condition": {"test": "datum.Selected", "value": graph_accent},
+                            "value": "#a8c6b6",
                         },
                         "tooltip": tooltip,
                     },
                 },
                 {
-                    "mark": {"type": "circle", "size": 120, "color": "#274fa5", "opacity": 1},
+                    "mark": {"type": "circle", "size": 120, "color": graph_accent, "opacity": 1},
                     "encoding": {**position, "tooltip": tooltip},
                 },
                 {
-                    "mark": {"type": "text", "align": "left", "dx": 11, "fontSize": 14, "limit": 210, "color": "#16263a"},
+                    "mark": {"type": "text", "align": "left", "dx": 11, "fontSize": 12 if inline else 14, "limit": 210, "color": graph_ink},
                     "encoding": {**position, "text": {"field": "Label"}, "tooltip": tooltip},
                 },
                 {
                     "data": {"values": [{"x": center_x, "y": edges[0]["center_y"], "Name": researcher}]},
-                    "mark": {"type": "circle", "size": 230, "color": "#16263a", "opacity": 1},
+                    "mark": {"type": "circle", "size": 230, "color": graph_ink, "opacity": 1},
                     "encoding": {**position, "tooltip": [{"field": "Name", "type": "nominal"}]},
                 },
             ],
@@ -597,8 +611,7 @@ def render_coauthor_graph(sources, researcher, coauthors, selected_id, chart_key
     )
 
 
-@st.dialog("Collaboration explorer", width="large")
-def explore_collaborations(sources, articles_by_id, researcher_id, researcher, coauthors):
+def render_collaborations(sources, articles_by_id, researcher_id, researcher, coauthors, *, inline=False):
     st.subheader(researcher)
     st.caption(
         f"Top {len(coauthors)} direct co-authors · Click a line to see shared publications."
@@ -616,14 +629,17 @@ def explore_collaborations(sources, articles_by_id, researcher_id, researcher, c
         if coauthor_id in names:
             st.session_state[picker_key] = coauthor_id
 
-    chart, details = st.columns([3, 2], gap="medium")
+    if inline:
+        details, chart = st.container(), st.container()
+    else:
+        chart, details = st.columns([3, 2], gap="medium")
     with details:
         selected = st.selectbox(
             "Explore a collaboration", list(names), format_func=names.__getitem__, key=picker_key,
         )
     with chart:
-        render_coauthor_graph(sources, researcher, coauthors, selected, chart_key, select_from_graph)
-    with details:
+        render_coauthor_graph(sources, researcher, coauthors, selected, chart_key, select_from_graph, inline=inline)
+    with (st.container() if inline else details):
         st.markdown(f"**{names[selected]}**")
         shared = sources.articles_by_researcher.get(researcher_id, set()) & sources.articles_by_researcher.get(selected, set())
         st.caption(f"{len(shared)} shared publications in the authorship data")
@@ -648,6 +664,11 @@ def explore_collaborations(sources, articles_by_id, researcher_id, researcher, c
                     )
 
 
+@st.dialog("Collaboration explorer", width="large")
+def explore_collaborations(sources, articles_by_id, researcher_id, researcher, coauthors):
+    render_collaborations(sources, articles_by_id, researcher_id, researcher, coauthors)
+
+
 def open_profile(researcher_id):
     st.session_state["explore_page"] = "Researcher Profile"
     st.session_state["selected_researcher"] = researcher_id
@@ -655,6 +676,7 @@ def open_profile(researcher_id):
 
 
 def submit_search(topic, topic_id=None):
+    st.session_state["expert_search_revision"] = st.session_state.get("expert_search_revision", 0) + 1
     st.session_state["submitted_topic"] = topic
     st.session_state["expert_topic"] = topic
     st.session_state["submitted_topic_id"] = topic_id
@@ -689,7 +711,175 @@ def reset_topic_view():
     submit_search("")
 
 
-st.set_page_config(page_title="USI Research Explorer", layout="wide")
+def biography_paragraphs(value):
+    """Preserve source paragraphs and make long, flattened biographies readable."""
+    paragraphs = []
+    for block in re.split(r"\n\s*\n", value.strip()):
+        block = re.sub(r"\s+", " ", block).strip()
+        block = re.sub(r"\s+([,;.!?])", r"\1", block)
+        block = re.sub(r"(?<=[a-z]{3}\.)(?=[A-Z][a-z])", " ", block)
+        sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z])", block)
+        current = ""
+        for sentence in sentences:
+            if current and len(current) >= 300 and not re.search(
+                r"\b(?:[A-Z]|Prof|Dr|Mr|Ms|Mrs|Ph\.D|etc|e\.g|i\.e)\.$", current
+            ):
+                paragraphs.append(current)
+                current = ""
+            current = f"{current} {sentence}".strip()
+        if current:
+            paragraphs.append(current)
+    return paragraphs
+
+
+def biography_html(value):
+    paragraphs = []
+    for paragraph in biography_paragraphs(value):
+        parts = re.split(r"(https?://[^\s<>]+)", paragraph)
+        for i in range(1, len(parts), 2):
+            url = parts[i].rstrip(".,;!?)]")
+            suffix = parts[i][len(url):]
+            parts[i] = f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{escape(url)}</a>{escape(suffix)}'
+        paragraphs.append("<p>" + "".join(part if i % 2 else escape(part) for i, part in enumerate(parts)) + "</p>")
+    return paragraphs
+
+
+def render_researcher_about(profile):
+    """Keep a readable overview with the complete source biography available."""
+    bio = profile.get("biography") or ""
+    interests = profile.get("research_interests") or ""
+    if not bio.strip() and not interests.strip():
+        if not profile.get("has_usi_profile"):
+            message = "This author is indexed through publications; no USI profile biography is available in the catalogue."
+        else:
+            message = "No biography or research interests were provided in the source profile."
+        st.caption(message)
+        return
+
+    paragraphs = biography_html(bio) if bio.strip() else []
+    source_url = profile.get("profile_url") or ""
+    source = (f'<a class="bio-source-link" href="{escape(source_url, quote=True)}" target="_blank" rel="noopener noreferrer">Official USI profile ↗</a>'
+              if source_url.startswith("https://search.usi.ch/") else "")
+    body = ['<section class="researcher-biography"><div class="bio-sidebar">'
+            '<div class="bio-kicker">RESEARCHER PROFILE</div><h3>Biography</h3>'
+            '<p>Background and academic experience from the source profile.</p>' + source + '</div>'
+            '<div class="bio-reading">']
+    if paragraphs:
+        body.append('<div class="bio-lead">' + paragraphs[0] + '</div>')
+        if len(paragraphs) > 1:
+            body.append('<details class="bio-more"><summary>Read full biography</summary><div class="bio-full">' + "".join(paragraphs[1:]) + '</div></details>')
+    else:
+        body.append('<p class="bio-note">No biography provided in the source profile.</p>')
+    if interests.strip():
+        body.append('<div class="bio-interests"><h4>Research interests</h4>' + "".join(biography_html(interests)) + '</div>')
+    body.append("</div></section>")
+    st.markdown("".join(body), unsafe_allow_html=True)
+
+
+def render_profile_work(sources, articles_by_id, researcher_id, profile, publications):
+    with st.container(key="profile_panel_work"):
+        work_tab, related_tab = st.tabs(["Publications", "Related articles"])
+        with work_tab:
+            limit_key = f"profile_publication_limit_{researcher_id}"
+            title_key = f"profile_title_{researcher_id}"
+            year_key = f"profile_year_{researcher_id}"
+            can_reset = False
+            if publications:
+                filter_col, year_col = st.columns([3, 1])
+                with filter_col:
+                    title_filter = st.text_input(
+                        "Filter by title", placeholder="Type part of a title",
+                        key=title_key,
+                        on_change=st.session_state.pop, args=(limit_key, None),
+                    ).strip().casefold()
+                with year_col:
+                    years = sorted({article["year"] for article in publications if article.get("year")}, reverse=True)
+                    year_filter = st.selectbox(
+                        "Year", [None, *years],
+                        format_func=lambda year: "All years" if year is None else str(year),
+                        key=year_key,
+                        on_change=st.session_state.pop, args=(limit_key, None),
+                    )
+                matching = [
+                    article for article in publications
+                    if title_filter in article["title"].casefold()
+                    and (year_filter is None or article.get("year") == year_filter)
+                ]
+                limit = st.session_state.get(limit_key, 10)
+                visible = matching[:limit]
+                can_reset = bool(st.session_state[title_key]) or year_filter is not None or limit > 10
+                if matching:
+                    st.caption(f"Showing {len(visible)} of {len(matching)} · Newest first")
+                else:
+                    st.info("No publications match these filters.")
+            else:
+                matching = visible = []
+                st.info("No publications available for this researcher.")
+            for article in visible:
+                title = escape(article["title"])
+                url = article.get("url") or ""
+                if url.startswith("https://search.usi.ch/"):
+                    title = f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{title}</a>'
+                year = article.get("year")
+                date = f'<time datetime="{int(year)}">{int(year)}</time>' if year else ""
+                st.markdown(
+                    f'<div class="profile-publication"><span>{title}</span>{date}</div>',
+                    unsafe_allow_html=True,
+                )
+            remaining = len(matching) - len(visible)
+            if remaining or can_reset:
+                with st.container(key="profile_publication_actions", horizontal=True):
+                    if remaining:
+                        step = min(10, remaining)
+                        st.button(
+                            f"Show {step} more",
+                            key=f"{limit_key}_more",
+                            on_click=st.session_state.update,
+                            args=({limit_key: len(visible) + step},),
+                        )
+                        st.button(
+                            "Show all matches",
+                            key=f"{limit_key}_all",
+                            on_click=st.session_state.update,
+                            args=({limit_key: len(matching)},),
+                        )
+                    if can_reset:
+                        st.button(
+                            "Reset publications",
+                            key=f"{limit_key}_reset",
+                            type="tertiary",
+                            on_click=st.session_state.update,
+                            args=({limit_key: 10, title_key: "", year_key: None},),
+                        )
+        with related_tab:
+            publications_with_topics = [
+                article for article in publications if article.get("topics")
+            ]
+
+            if not publications_with_topics:
+                st.info("No publications with topic data are available for this researcher.")
+            else:
+                reference_id = st.selectbox(
+                    "Find articles related to",
+                    options=[article["id"] for article in publications_with_topics],
+                    format_func=lambda article_id: articles_by_id[article_id]["title"],
+                    key=f"related_article_{researcher_id}",
+                )
+                related = sources.related_articles(
+                    reference_id,
+                    exclude_ids=profile.get("article_ids") or [],
+                )
+
+                if not related:
+                    st.info("No other articles share topics with this publication.")
+
+                for article, shared_topics in related:
+                    year = article.get("year")
+                    st.text(f"{article['title']} ({year})" if year else article["title"])
+                    st.caption("Shared topics: " + ", ".join(shared_topics))
+
+
+st.set_page_config(page_title="USI Compass", layout="wide")
 
 st.markdown(
     """
@@ -699,14 +889,14 @@ st.markdown(
         padding: 3rem clamp(1rem, 3vw, 3rem) 2rem;
     }
     [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
-        background: light-dark(#f4f6fa, #101725);
+        background: light-dark(#f2f6f4, #111318);
     }
     .st-key-site_header {
-        border-bottom: 1px solid light-dark(#cad4e5, #3b4b63);
+        border-bottom: 1px solid light-dark(#d8e6df, #3d4652);
         padding: .35rem 0 .85rem;
     }
     .st-key-site_header h1 {
-        color: light-dark(#172137, #edf3ff);
+        color: light-dark(#152b25, #edf0f5);
         font-size: clamp(1.65rem, 3vw, 2.6rem);
         text-align: center;
         font-weight: 700;
@@ -727,13 +917,13 @@ st.markdown(
         max-width: 100%;
     }
     .st-key-site_header [data-testid="stButtonGroup"] button[aria-pressed="true"] {
-        color: light-dark(#253e96, #b2caff);
-        background: light-dark(#e3eafe, #293b5a);
-        border-color: light-dark(#aabce9, #61769b);
+        color: light-dark(#146354, #91c6b5);
+        background: light-dark(#e1f3eb, #303a40);
+        border-color: light-dark(#92c3aa, #546371);
     }
     .st-key-profile_dashboard [class*="st-key-profile_panel_"] {
-        background: light-dark(#fff, #192437);
-        border: 1px solid light-dark(#cad4e5, #3b4b63);
+        background: light-dark(#fff, #1c2027);
+        border: 1px solid light-dark(#d8e6df, #3d4652);
         border-radius: .75rem;
         padding: clamp(.85rem, 2vw, 1.5rem);
         gap: .65rem;
@@ -747,13 +937,13 @@ st.markdown(
         grid-template-columns: minmax(0, 1fr) auto;
         align-items: baseline;
         gap: .65rem;
-        border-top: 1px solid light-dark(#e3e9f3, #33445b);
+        border-top: 1px solid light-dark(#e1ebe5, #323b46);
         padding-top: .6rem;
     }
     .profile-coauthor-count {
         text-align: right;
         font-variant-numeric: tabular-nums;
-        color: light-dark(#34415b, #c8d7ec);
+        color: light-dark(#344a40, #c1c9d4);
     }
     .st-key-profile_panel_coauthors button {
         text-align: left;
@@ -763,10 +953,10 @@ st.markdown(
     .st-key-profile_publication_actions {
         margin-top: .8rem;
         padding-top: .8rem;
-        border-top: 1px solid light-dark(#e3e9f3, #33445b);
+        border-top: 1px solid light-dark(#e1ebe5, #323b46);
     }
     .st-key-profile_dashboard .profile-publication time {
-        color: light-dark(#4b586e, #cfdbed);
+        color: light-dark(#53665e, #c1c9d4);
         font-size: .85rem;
     }
     .topic-chart-legend {
@@ -782,7 +972,7 @@ st.markdown(
         align-items: baseline;
         gap: .5rem;
         font-size: .85rem;
-        color: light-dark(#34415b, #c8d7ec);
+        color: light-dark(#344a40, #c1c9d4);
     }
     .topic-chart-legend span:first-child {
         width: .55rem;
@@ -797,8 +987,8 @@ st.markdown(
     }
     .st-key-recent_publications {
         padding: .9rem 1rem;
-        border: 1px solid light-dark(#cad4e5, #3b4b63);
-        background: light-dark(#fff, #192437);
+        border: 1px solid light-dark(#d8e6df, #3d4652);
+        background: light-dark(#fff, #1c2027);
         border-radius: .6rem;
         gap: .5rem;
     }
@@ -808,12 +998,12 @@ st.markdown(
         align-items: baseline;
         gap: .75rem;
         padding-top: .55rem;
-        border-top: 1px solid light-dark(#e3e9f3, #33445b);
+        border-top: 1px solid light-dark(#e1ebe5, #323b46);
         font-size: .9rem;
         line-height: 1.45;
     }
     .recent-publication-row time {
-        color: light-dark(#4b586e, #cfdbed);
+        color: light-dark(#53665e, #c1c9d4);
         font-size: .8rem;
         font-variant-numeric: tabular-nums;
     }
@@ -821,23 +1011,23 @@ st.markdown(
         padding-top: 0;
     }
     .st-key-recent_publications a {
-        color: light-dark(#243956, #c5daff);
-        text-decoration-color: light-dark(#a3b5df, #7e97bf);
+        color: light-dark(#234a3c, #c4e2d8);
+        text-decoration-color: light-dark(#9ebcae, #76a995);
         text-underline-offset: .2em;
     }
     .st-key-recent_publications a:hover,
     .st-key-recent_publications a:focus-visible {
-        text-decoration-color: light-dark(#3156d4, #a3beff);
+        text-decoration-color: light-dark(#167769, #a6d1c1);
     }
     .st-key-expert_index,
     .st-key-expert_detail {
         padding: 1rem;
-        border-color: light-dark(#cad4e5, #3b4b63);
+        border-color: light-dark(#d8e6df, #3d4652);
         border-radius: .2rem;
     }
     .st-key-expert_index [data-testid="stRadio"] label:has(input:checked) {
-        background: light-dark(#dce6ff, #293b5a);
-        color: light-dark(#172137, #edf3ff);
+        background: light-dark(#e1f3eb, #303a40);
+        color: light-dark(#152b25, #edf0f5);
     }
     .st-key-expert_index [role="radiogroup"],
     .st-key-expert_index [data-testid="stRadio"] label:has(input) {
@@ -847,15 +1037,15 @@ st.markdown(
     .st-key-expert_index [data-testid="stRadio"] label:has(input) {
         margin: 0;
         padding: .55rem;
-        border-bottom: 1px solid light-dark(#cad4e5, #3b4b63);
+        border-bottom: 1px solid light-dark(#d8e6df, #3d4652);
     }
     .st-key-expert_detail h3 {
         font-size: clamp(1.8rem, 3vw, 2.45rem);
         padding: 0;
     }
     .st-key-topic_preview {
-        background: light-dark(#ffffff, #192437);
-        border: 1px solid light-dark(#cad4e5, #3b4b63);
+        background: light-dark(#ffffff, #1c2027);
+        border: 1px solid light-dark(#d8e6df, #3d4652);
         border-radius: .85rem;
         padding: clamp(1rem, 2.2vw, 2rem);
     }
@@ -872,16 +1062,16 @@ st.markdown(
     .st-key-catalog_summary p {
         font-size: .85rem;
         margin: 0;
-        color: light-dark(#4b586e, #cfdbed);
+        color: light-dark(#53665e, #c1c9d4);
         line-height: 1.5;
     }
     .catalog-summary-label {
-        color: light-dark(#253e96, #b2caff);
+        color: light-dark(#146354, #91c6b5);
         font-weight: 700;
         margin-right: .7rem;
     }
     .st-key-catalog_summary strong {
-        color: light-dark(#172137, #edf3ff);
+        color: light-dark(#152b25, #edf0f5);
         font-size: .95rem;
         font-variant-numeric: tabular-nums;
         margin-right: .28em;
@@ -897,8 +1087,8 @@ st.markdown(
         grid-template-columns: minmax(0, 1fr) auto;
         gap: .3rem;
         padding: .15rem .25rem;
-        border: 1px solid light-dark(#cad4e5, #3b4b63);
-        background: light-dark(#f4f6fa, #101725);
+        border: 1px solid light-dark(#d8e6df, #3d4652);
+        background: light-dark(#f2f6f4, #111318);
         border-radius: .5rem;
     }
     .st-key-catalog_search [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
@@ -906,7 +1096,7 @@ st.markdown(
         min-width: 0;
     }
     .st-key-catalog_search [data-testid="stHorizontalBlock"]:focus-within {
-        border-color: light-dark(#3156d4, #a3beff);
+        border-color: light-dark(#167769, #a6d1c1);
     }
     .st-key-catalog_search [data-testid="stTextInput"] [data-baseweb="input"] {
         background: transparent;
@@ -917,14 +1107,14 @@ st.markdown(
         background: transparent;
     }
     .st-key-catalog_search button {
-        color: light-dark(#253e96, #b2caff);
-        background: light-dark(#e3eafe, #293b5a);
+        color: light-dark(#146354, #91c6b5);
+        background: light-dark(#e1f3eb, #303a40);
         border-color: transparent;
     }
     .st-key-researcher_list {
-        border: 1px solid light-dark(#cad4e5, #3b4b63);
+        border: 1px solid light-dark(#d8e6df, #3d4652);
         border-radius: .6rem;
-        background: light-dark(#fff, #192437);
+        background: light-dark(#fff, #1c2027);
         padding: .8rem 1rem;
         gap: .5rem;
     }
@@ -934,11 +1124,11 @@ st.markdown(
     .st-key-researcher_list button {
         padding: .1rem 0;
         min-height: 1.85rem;
-        color: light-dark(#172137, #edf3ff);
+        color: light-dark(#152b25, #edf0f5);
     }
     .st-key-researcher_list button:hover,
     .st-key-researcher_list button:focus-visible {
-        color: light-dark(#3156d4, #a3beff);
+        color: light-dark(#167769, #a6d1c1);
     }
     .st-key-researcher_list button strong {
         font-size: clamp(1.02rem, 1.28vw, 1.32rem);
@@ -949,19 +1139,19 @@ st.markdown(
     }
     /* Shared visual system: ink for hierarchy, blue for interaction. */
     [data-testid="stAppViewContainer"] {
-        --paper: light-dark(#f3f5f7, #101725);
-        --surface: light-dark(#ffffff, #192437);
-        --ink: light-dark(#16263a, #edf3ff);
-        --muted: light-dark(#495970, #cfdbed);
-        --accent: light-dark(#274fa5, #abc6ff);
-        --tint: light-dark(#e8effb, #263853);
-        --edge: light-dark(#d7e0eb, #475970);
+        --paper: light-dark(#f2f6f4, #111318);
+        --surface: light-dark(#ffffff, #1c2027);
+        --ink: light-dark(#152b25, #edf0f5);
+        --muted: light-dark(#53665e, #c1c9d4);
+        --accent: light-dark(#146354, #91c6b5);
+        --tint: light-dark(#e1f3eb, #303a40);
+        --edge: light-dark(#d8e6df, #46515f);
         --display: Georgia, "Times New Roman", serif;
         --body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
         background: var(--paper);
         color: var(--ink);
     }
-    [data-testid="stHeader"] { background: light-dark(#f3f5f7, #101725); }
+    [data-testid="stHeader"] { background: light-dark(#f2f6f4, #111318); }
     [data-testid="stMainBlockContainer"] {
         max-width: 112rem;
         padding-top: 3.35rem;
@@ -999,7 +1189,7 @@ st.markdown(
         letter-spacing: -.047em;
     }
     .st-key-profile_dashboard .st-key-profile_panel_identity {
-        background: light-dark(#eaf0f8, #263853);
+        background: light-dark(#e1f3eb, #303a40);
         border-color: var(--edge);
         border-left: 4px solid var(--accent);
         padding: clamp(1.05rem, 2.4vw, 1.85rem);
@@ -1038,26 +1228,26 @@ st.markdown(
         border-radius: .65rem;
     }
     .st-key-catalog_search button {
-        background: light-dark(#274fa5, #a8c4ff);
+        background: light-dark(#146354, #91c6b5);
         border-color: transparent;
-        color: light-dark(#fff, #14213a);
+        color: light-dark(#fff, #17231f);
     }
     .st-key-catalog_search button:hover,
     .st-key-catalog_search button:focus-visible {
-        background: light-dark(#1e427f, #bdd3ff);
-        color: light-dark(#fff, #14213a);
+        background: light-dark(#104b40, #b3d8cb);
+        color: light-dark(#fff, #17231f);
     }
     [data-testid="stButtonGroup"] button[aria-pressed="true"],
     .st-key-site_header [data-testid="stButtonGroup"] button[aria-pressed="true"] {
         background: var(--tint);
-        border-color: light-dark(#8ea7ce, #7e97bf);
-        color: light-dark(#1e427f, #bdd3ff);
+        border-color: light-dark(#76ad95, #76a995);
+        color: light-dark(#104b40, #b3d8cb);
     }
     .catalog-summary-label,
     .st-key-profile_dashboard a,
     .st-key-recent_publications a {
         color: var(--accent);
-        text-decoration-color: light-dark(#8ea7ce, #7e97bf);
+        text-decoration-color: light-dark(#76ad95, #76a995);
     }
     .st-key-profile_dashboard [data-testid="stCaptionContainer"] p,
     .st-key-topic_preview [data-testid="stCaptionContainer"] p {
@@ -1068,7 +1258,7 @@ st.markdown(
     }
     .st-key-profile_dashboard .st-key-profile_panel_identity {
         background: var(--surface);
-        box-shadow: inset 0 3px 0 light-dark(#e8effb, #263853);
+        box-shadow: inset 0 3px 0 light-dark(#e1f3eb, #303a40);
     }
     .st-key-profile_panel_identity [data-testid="stCaptionContainer"] {
         color: var(--muted);
@@ -1107,7 +1297,7 @@ st.markdown(
     .st-key-home_publications .home-route { margin-top: .35rem; }
     .home-route {
         display: inline-block;
-        color: var(--accent, light-dark(#274fa5, #abc6ff));
+        color: var(--accent, light-dark(#146354, #91c6b5));
         text-underline-offset: .18em;
         line-height: 1.4;
     }
@@ -1117,10 +1307,10 @@ st.markdown(
     .recent-publication-row { padding-block: .45rem .25rem; }
 
     [data-testid="stMainBlockContainer"] [data-testid="stCaptionContainer"] p {
-        color: light-dark(#67758b, #b9c8de);
+        color: light-dark(#596f65, #aeb9c8);
     }
     [data-testid="stTabs"] [role="tab"][aria-selected="true"] {
-        color: light-dark(#b72034, #ff9ba6);
+        color: light-dark(#146354, #91c6b5);
     }
 
     .result-flow-steps {
@@ -1154,6 +1344,128 @@ st.markdown(
             max-width: clamp(112rem, 78vw, 144rem);
         }
     }
+
+    [data-testid="stAppViewContainer"] { --display: var(--body); }
+    .st-key-site_header { padding: .55rem 0 .9rem; background:var(--paper); }
+    [data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] > [data-testid="stElementContainer"]:has(> .st-key-site_header),
+    [data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] > [data-testid="stLayoutWrapper"]:has(> .st-key-site_header),
+    [data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] > .st-key-site_header {
+        position:sticky; top:3.75rem; z-index:20; background:var(--paper);
+    }
+    .st-key-site_navigation { margin: 0 0 0 auto; }
+    .st-key-site_header [data-testid="stButtonGroup"] { margin: 0 0 0 auto; }
+    .compass-brand { display:flex; align-items:center; gap:.6rem; color:var(--ink); font-weight:750; font-size:1.05rem; }
+    .compass-mark { display:inline-grid; place-items:center; height:2.35rem; width:2.35rem; border-radius:.65rem; background:light-dark(#146354,#91c6b5); color:light-dark(#fff,#17231f); font-size:1.35rem; }
+    .compass-label,.compass-eyebrow { font-size:.65rem; font-weight:800; letter-spacing:.13em; color:var(--accent); }
+    .compass-label { margin-left:.4rem; }
+    .st-key-search_intro { padding:1.5rem 0 1rem; text-align:center; }
+    .st-key-search_intro .compass-eyebrow, .st-key-search_intro .compass-intro { text-align:center!important; }
+    .st-key-search_intro h1 { text-align:center; color:var(--ink); font-family:var(--body); font-size:clamp(2.25rem,4vw,3.75rem); font-weight:650; letter-spacing:-.055em; line-height:1.05; margin:.35rem 0; padding:0; }
+    .compass-intro { color:var(--muted); margin:.5rem 0; font-size:1rem; }
+    .st-key-catalog_search { margin-inline:auto; max-width:43rem; align-self:center; }
+    .st-key-catalog_search [data-testid="stHorizontalBlock"] { padding:.4rem; box-shadow:0 4px 14px #152b2510; }
+    .st-key-catalog_search [data-testid="stTextInput"] [data-baseweb="input"] { background:light-dark(#f3f8f5,#282d36); border-radius:.55rem; }
+    .st-key-catalog_summary { padding:.7rem .9rem; border:1px solid var(--edge); border-radius:.8rem; background:var(--surface); }
+    .st-key-profile_dashboard .st-key-profile_panel_identity :is(h2,h3), [data-testid="stMainBlockContainer"] .st-key-topic_preview h3 { font-weight:650; letter-spacing:-.045em; }
+    .st-key-expert_detail,.st-key-expert_index,.st-key-topic_preview,.st-key-home_publications { box-shadow:0 4px 18px #152b2508; }
+    .profile-coauthor-count { background:var(--tint); border-radius:999px; padding:.22rem .6rem; width:fit-content; margin-left:auto; color:var(--accent); font-weight:700; }
+    [data-testid="stMainBlockContainer"] a { color:var(--accent); }
+    .st-key-expert_detail .st-key-profile_panel_work h3 { font-size:1.1rem; }
+    [data-testid="stMainBlockContainer"] [data-testid="stCaptionContainer"] { color:var(--muted); opacity:1; }
+    [data-testid="stMainBlockContainer"] [data-testid="stCaptionContainer"] p { color:var(--muted)!important; opacity:1; }
+    [data-testid="stMainBlockContainer"] button[kind="primary"] { color:light-dark(#fff,#17231f); }
+    .st-key-profile_panel_coauthors button p, .st-key-expert_index button p { white-space:normal; overflow-wrap:anywhere; }
+    .st-key-expert_index button { white-space:normal; text-align:left; justify-content:flex-start; font-size:.86rem; }
+    .st-key-expert_index button[kind="primary"] { background:var(--tint); border-color:var(--accent); color:var(--accent); }
+    .st-key-expert_index button[kind="primary"]:hover { background:var(--tint); color:var(--accent); }
+    @media(max-width:760px){.compass-label{display:none}.st-key-site_navigation{margin-inline:0 auto}.st-key-search_intro{padding-top:.75rem}}
+
+    .st-key-catalog_summary { padding:1.35rem 1.5rem; }
+    .catalog-overview { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr); align-items:stretch; gap:1rem; }
+    .catalog-overview-title { display:flex; flex-direction:column; justify-content:center; gap:.35rem; padding:.35rem 0; }
+    .catalog-overview-title .compass-eyebrow { display:block; line-height:1.15; margin:0; }
+    .catalog-overview-title h2 { font-size:clamp(1.2rem,2vw,1.65rem); font-weight:550; letter-spacing:-.035em; margin:0; padding:0!important; line-height:1.2; }
+    .catalog-metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(7rem,1fr)); gap:0; align-items:center; }
+    .catalog-metric { border-left:1px solid var(--edge); padding:.65rem .8rem; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:.4rem; }
+    .st-key-catalog_summary .catalog-metric strong { font-size:1.45rem; font-weight:750; line-height:1; margin:0; }
+    .catalog-metric span { font-size:.72rem; color:var(--muted); font-weight:650; }
+    .compass-eyebrow { text-transform:uppercase; }
+    .compass-eyebrow span { color:var(--muted); font-weight:650; letter-spacing:0; text-transform:none; }
+    .workspace-identity { display:flex; align-items:center; gap:.9rem; margin:.35rem 0 .7rem; }
+    .workspace-avatar { display:grid; place-items:center; width:3.1rem; min-width:3.1rem; height:3.1rem; border-radius:.65rem; background:var(--tint); color:var(--accent); font-weight:800; font-size:1.05rem; }
+    .workspace-identity h2 { margin:0; padding:0; font-size:clamp(1.3rem,2vw,1.7rem); line-height:1.15; font-weight:600; letter-spacing:-.035em; }
+    .workspace-identity p { margin:.3rem 0 0; line-height:1.35; color:var(--muted); font-size:.85rem; }
+    .st-key-expert_index h3 { font-size:1.45rem!important; font-weight:600; }
+    .st-key-expert_index [class*="st-key-expert_card_"] button { display:flex; justify-content:flex-start!important; text-align:left!important; gap:.55rem; padding:.5rem .65rem; min-height:3.35rem; border-radius:.55rem; }
+    .st-key-expert_index [class*="st-key-expert_card_"] button::before { display:grid; place-items:center; min-width:2.15rem; height:2.15rem; border-radius:.5rem; color:var(--accent); background:var(--tint); font-size:.75rem; font-weight:750; }
+    .st-key-expert_index [class*="st-key-expert_card_"] button::after { content:"↗"; margin-left:auto; font-size:.9rem; }
+    .st-key-expert_index [class*="st-key-expert_card_"] button p { text-align:left; font-size:.78rem; line-height:1.25; }
+    .st-key-expert_index [class*="st-key-expert_card_"] button strong { font-size:.88rem; color:var(--ink); }
+    .st-key-expert_index [data-testid="stVerticalBlock"] { gap:.45rem; }
+    .st-key-expert_detail .expert-publication-row a { text-decoration:none; color:var(--ink); }
+    .st-key-expert_detail .expert-publication-row a:hover { text-decoration:underline; color:var(--accent); }
+    @media(max-width:760px){ .catalog-metric { padding:.3rem .55rem; } .catalog-overview{grid-template-columns:1fr;gap:.8rem;} }
+    .st-key-workspace_navigation [role="radiogroup"] { gap:.35rem; }
+    .st-key-workspace_navigation button[data-variant="segmented_control"] { border:1px solid var(--edge); border-radius:.5rem!important; background:var(--surface); }
+    .st-key-workspace_navigation button[aria-checked="true"] { background:light-dark(#146354,#91c6b5)!important; color:light-dark(#fff,#17231f)!important; border-color:transparent!important; }
+    .st-key-workspace_navigation button[aria-checked="true"] p { color:inherit!important; }
+    .st-key-expert_index [class*="st-key-expert_card_"] button > div { flex:1; min-width:0; justify-content:flex-start; }
+    .st-key-expert_index [class*="st-key-expert_card_"] button [data-testid="stMarkdownContainer"] { width:100%; text-align:left; }
+    .st-key-workspace_actions { margin-top:1rem; }
+    .st-key-expert_detail .st-key-profile_panel_work { box-shadow:none; }
+    .st-key-profile_panel_work .profile-publication, .expert-publication-row {
+        display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:baseline;
+        gap:1rem; border-top:0; border-bottom:1px solid var(--edge); padding:.5rem 0 .65rem; line-height:1.45;
+    }
+    .st-key-profile_panel_work .profile-publication time, .expert-publication-row time { color:var(--muted); font-size:.85rem; white-space:nowrap; }
+    .st-key-profile_panel_work .profile-publication a { color:var(--ink); text-decoration:none; }
+    .st-key-profile_panel_work .profile-publication a:hover { color:var(--accent); text-decoration:underline; }
+    .researcher-biography { border:1px solid var(--edge); border-radius:.7rem; background:var(--surface); padding:clamp(1rem,2vw,1.6rem); overflow-wrap:anywhere; }
+    .st-key-site_header a.compass-brand { color:var(--ink); text-decoration:none; width:fit-content; }
+    .st-key-site_header a.compass-brand:hover strong { color:var(--accent); }
+    .researcher-biography { display:grid; grid-template-columns:minmax(12rem,1fr) minmax(0,3fr); gap:clamp(1rem,3vw,2.5rem); margin-bottom:1rem; }
+    .bio-sidebar { padding-right:1.2rem; border-right:1px solid var(--edge); }
+    .bio-sidebar h3 { margin:0 0 .4rem; padding:0!important; font-size:1.45rem!important; }
+    .bio-sidebar p { font-size:.83rem!important; color:var(--muted)!important; }
+    .bio-source-link { display:inline-block; margin-top:.7rem; font-size:.83rem; font-weight:650; }
+    .bio-reading { max-width:none; margin:0; }
+    .bio-reading .bio-lead { border-left:0; padding:0; }
+    .bio-reading .bio-full { font-size:.9rem; }
+    .st-key-home_publications > div > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] + [data-testid="stColumn"],
+    .st-key-home_publications [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] + [data-testid="stColumn"] { border-left:1px solid var(--edge); padding-left:clamp(.8rem,1.7vw,1.5rem); }
+    .st-key-home_publications a.home-author { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:.65rem; padding:.7rem .55rem; border:1px solid var(--edge); border-radius:.55rem; text-decoration:none; color:var(--ink); background:var(--surface); }
+    .st-key-home_publications a.home-author:hover { background:var(--tint); border-color:var(--accent); }
+    .home-author-avatar { display:grid; place-items:center; width:2rem; height:2rem; border-radius:.45rem; color:var(--accent); background:var(--tint); font-size:.75rem; font-weight:750; }
+    .home-author strong, .home-author small { display:block; line-height:1.3; }
+    .home-author small { color:var(--muted); font-size:.75rem; margin-top:.15rem; }
+    .home-author-arrow { color:var(--accent); }
+    @media(max-width:760px) { .researcher-biography { grid-template-columns:1fr; gap:.8rem; } .bio-sidebar { border-right:0; border-bottom:1px solid var(--edge); padding:0 0 .8rem; } .st-key-home_publications [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] + [data-testid="stColumn"] { border-left:0; padding-left:0; } }
+    .bio-reading .bio-kicker { text-align:left; }
+    .bio-source { border-top:1px solid var(--edge); margin-top:1.2rem; padding-top:.8rem; font-size:.72rem; color:var(--muted); text-align:center; }
+    .st-key-expert_detail { max-width:68rem; width:100%; margin-inline:auto; align-self:center; padding:clamp(1rem,2vw,1.75rem); }
+    .st-key-expert_publications, .st-key-expert_collaborators { border:1px solid var(--edge); border-radius:.7rem; padding:clamp(.9rem,1.7vw,1.4rem); margin-top:.9rem; }
+    .st-key-expert_detail .workspace-identity { margin:.6rem 0 1rem; }
+    .st-key-expert_detail .workspace-identity h2 { font-size:clamp(1.6rem,3vw,2.15rem); }
+    .st-key-expert_detail .workspace-actions-note { color:var(--muted); font-size:.8rem; }
+    .workspace-coauthor-row { display:flex; align-items:center; gap:.75rem; border-bottom:1px solid var(--edge); padding:.65rem 0; }
+    .workspace-coauthor-row strong { flex:1; color:var(--ink); }
+    .workspace-coauthor-row span:last-child { color:var(--accent); background:var(--tint); border-radius:999px; padding:.25rem .6rem; font-size:.8rem; }
+    .bio-kicker { color:var(--accent); font-size:.72rem; font-weight:750; letter-spacing:.12em; margin-bottom:.8rem; }
+    .researcher-biography p { font-size:.93rem!important; color:var(--ink); line-height:1.75; max-width:none; margin:0 0 1rem; text-align:left; }
+    .researcher-biography p:last-child { margin-bottom:0; }
+    .researcher-biography .bio-lead { border-left:0; padding:0; }
+    .researcher-biography .bio-lead p { color:var(--ink); font-size:.98rem!important; }
+    .bio-more { margin-top:1rem; border-top:1px solid var(--edge); padding-top:.8rem; }
+    .bio-more summary { cursor:pointer; color:var(--accent); font-size:.85rem; font-weight:650; }
+    .bio-full { padding-top:1rem; }
+    .bio-interests { margin-top:1.1rem; background:var(--tint); border-radius:.5rem; padding:.9rem 1rem; }
+    .bio-interests h4 { font-size:.9rem; color:var(--accent); padding:0; margin:0 0 .45rem; }
+    .st-key-workspace_navigation button[kind="primary"] { background:light-dark(#146354,#91c6b5)!important; border-color:transparent!important; }
+    .st-key-workspace_navigation button:disabled { opacity:.45; }
+    .st-key-expert_index [class*="st-key-expert_card_"] button { min-height:3.65rem; }
+    .workspace-matches { display:flex; align-items:center; justify-content:space-between; gap:.6rem; }
+    .workspace-matches strong { font-size:1rem; font-weight:600; }
+    .workspace-matches span { display:inline-block; padding:.3rem .65rem; background:var(--tint); color:var(--accent); border-radius:999px; font-size:.75rem; }
     </style>
     """,
     unsafe_allow_html=True,
@@ -1196,34 +1508,37 @@ if "initial_route_loaded" not in st.session_state:
 
 saved_query = st.session_state.get("submitted_topic", "")
 with st.container(key="site_header"):
-    st.markdown("<h1>USI Research Explorer</h1>", unsafe_allow_html=True)
-    search_slot = st.container()
-    with st.container(key="site_navigation"):
+    brand, navigation = st.columns([1.6, 1], vertical_alignment="center")
+    with brand:
+        st.markdown('<a class="compass-brand" href="./" target="_self" aria-label="USI Compass home"><span class="compass-mark">✧</span><strong>USI Compass</strong><span class="compass-label">RESEARCH EXPLORER</span></a>', unsafe_allow_html=True)
+    with navigation, st.container(key="site_navigation"):
         page = st.segmented_control(
-            "Page",
-            ["Find Experts", "Researcher Profile"],
-            default="Find Experts",
-            required=True,
-            label_visibility="collapsed",
-            key="explore_page",
-            on_change=sync_navigation,
+            "Page", ["Find Experts", "Researcher Profile"],
+            default="Find Experts", required=True, label_visibility="collapsed",
+            key="explore_page", on_change=sync_navigation,
         )
 
-    if page == "Find Experts":
-        with search_slot, st.container(key="catalog_search"), st.form("expert_search", border=False):
+if page == "Find Experts":
+    with st.container(key="search_intro"):
+        st.markdown(
+            '<div class="compass-eyebrow">UNIVERSITÀ DELLA SVIZZERA ITALIANA</div>'
+            '<h1>Research workspace</h1>'
+            '<p class="compass-intro">Find experts, explore publications and discover collaborators.</p>',
+            unsafe_allow_html=True,
+        )
+        with st.container(key="catalog_search"), st.form("expert_search", border=False):
             search_col, action_col = st.columns([4, 1.25], vertical_alignment="center")
             with search_col:
                 topic = st.text_input(
-                    "Research topic",
-                    value=None if "expert_topic" in st.session_state else saved_query,
+                    "Research topic", value=None if "expert_topic" in st.session_state else saved_query,
                     placeholder="Find experts by topic — e.g. machine learning",
-                    label_visibility="collapsed",
-                    key="expert_topic",
+                    label_visibility="collapsed", key="expert_topic",
                 )
             with action_col:
                 submitted = st.form_submit_button(
-                    "Search", icon=":material/arrow_forward:", icon_position="right", type="secondary", width="content"
+                    "Search", icon=":material/arrow_forward:", icon_position="right", type="primary", width="content"
                 )
+
 
 if page == "Researcher Profile":
     try:
@@ -1307,129 +1622,31 @@ if page == "Researcher Profile":
 
             coauthors, coauthor_source = profile_coauthors(sources, researcher_id)
 
-            with identity_col:
-                st.caption(f"Researcher overview · Source: {"MongoDB" if load_mongo_catalogue() is not None else "local exports"}")
-                st.subheader(profile["full_name"])
-                identity = [profile.get("role"), " · ".join(profile.get("affiliations") or [])]
-                if any(identity):
-                    st.caption(" · ".join(value for value in identity if value))
+            identity_text, identity_action = identity_col.columns([4, 1.4], vertical_alignment="center")
+            with identity_text:
+                source = "MongoDB" if load_mongo_catalogue() is not None else "local exports"
+                name = profile["full_name"]
+                initials = "".join(part[0] for part in name.split()[:2] if part).upper()
+                identity = " · ".join(value for value in (profile.get("role"), " · ".join(profile.get("affiliations") or [])) if value)
+                st.markdown(
+                    f'<div class="compass-eyebrow">Researcher overview <span>· {source}</span></div>'
+                    f'<div class="workspace-identity"><span class="workspace-avatar">{escape(initials)}</span>'
+                    f'<div><h2>{escape(name)}</h2>{f"<p>{escape(identity)}</p>" if identity else ""}</div></div>',
+                    unsafe_allow_html=True,
+                )
                 publication_count = len(publications)
                 publication_label = "publication" if publication_count == 1 else "publications"
                 st.markdown(f"**{publication_count:,}** {publication_label} in the catalogue")
 
-            if profile.get("biography") or profile.get("research_interests"):
-                with st.expander(
-                    "Biography and research interests", key=f"profile_bio_{researcher_id}"
-                ):
-                    if profile.get("biography"):
-                        st.write(profile["biography"])
-                    if profile.get("research_interests"):
-                        st.markdown("**Research interests**")
-                        st.write(profile["research_interests"])
+            with identity_action:
+                if st.button("Behind the results ↗", key=f"profile_technical_{researcher_id}_open", width="stretch"):
+                    show_technical_details(researcher_id, publications, coauthor_source=coauthor_source)
 
-        render_result_flow(researcher_id, publications, coauthor_source=coauthor_source)
+        render_researcher_about(profile)
 
         main, sidebar = st.columns([2, 1])
-        with main, st.container(key="profile_panel_work"):
-            work_tab, related_tab = st.tabs(["Publications", "Related articles"])
-            with work_tab:
-                limit_key = f"profile_publication_limit_{researcher_id}"
-                title_key = f"profile_title_{researcher_id}"
-                year_key = f"profile_year_{researcher_id}"
-                can_reset = False
-                if publications:
-                    filter_col, year_col = st.columns([3, 1])
-                    with filter_col:
-                        title_filter = st.text_input(
-                            "Filter by title", placeholder="Type part of a title",
-                            key=title_key,
-                            on_change=st.session_state.pop, args=(limit_key, None),
-                        ).strip().casefold()
-                    with year_col:
-                        years = sorted({article["year"] for article in publications if article.get("year")}, reverse=True)
-                        year_filter = st.selectbox(
-                            "Year", [None, *years],
-                            format_func=lambda year: "All years" if year is None else str(year),
-                            key=year_key,
-                            on_change=st.session_state.pop, args=(limit_key, None),
-                        )
-                    matching = [
-                        article for article in publications
-                        if title_filter in article["title"].casefold()
-                        and (year_filter is None or article.get("year") == year_filter)
-                    ]
-                    limit = st.session_state.get(limit_key, 10)
-                    visible = matching[:limit]
-                    can_reset = bool(st.session_state[title_key]) or year_filter is not None or limit > 10
-                    if matching:
-                        st.caption(f"Showing {len(visible)} of {len(matching)} · Newest first")
-                    else:
-                        st.info("No publications match these filters.")
-                else:
-                    matching = visible = []
-                    st.info("No publications available for this researcher.")
-                for article in visible:
-                    title = escape(article["title"])
-                    url = article.get("url") or ""
-                    if url.startswith("https://search.usi.ch/"):
-                        title = f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{title}</a>'
-                    year = article.get("year")
-                    date = f'<time datetime="{int(year)}">{int(year)}</time>' if year else ""
-                    st.markdown(
-                        f'<div class="profile-publication"><span>{title}</span>{date}</div>',
-                        unsafe_allow_html=True,
-                    )
-                remaining = len(matching) - len(visible)
-                if remaining or can_reset:
-                    with st.container(key="profile_publication_actions", horizontal=True):
-                        if remaining:
-                            step = min(10, remaining)
-                            st.button(
-                                f"Show {step} more",
-                                key=f"{limit_key}_more",
-                                on_click=st.session_state.update,
-                                args=({limit_key: len(visible) + step},),
-                            )
-                            st.button(
-                                "Show all matches",
-                                key=f"{limit_key}_all",
-                                on_click=st.session_state.update,
-                                args=({limit_key: len(matching)},),
-                            )
-                        if can_reset:
-                            st.button(
-                                "Reset publications",
-                                key=f"{limit_key}_reset",
-                                type="tertiary",
-                                on_click=st.session_state.update,
-                                args=({limit_key: 10, title_key: "", year_key: None},),
-                            )
-            with related_tab:
-                publications_with_topics = [
-                    article for article in publications if article.get("topics")
-                ]
-
-                if not publications_with_topics:
-                    st.info("No publications with topic data are available for this researcher.")
-                else:
-                    reference_id = st.selectbox(
-                        "Find articles related to",
-                        options=[article["id"] for article in publications_with_topics],
-                        format_func=lambda article_id: articles_by_id[article_id]["title"],
-                        key=f"related_article_{researcher_id}",
-                    )
-                    related = sources.related_articles(
-                        reference_id,
-                        exclude_ids=profile.get("article_ids") or [],
-                    )
-
-                    if not related:
-                        st.info("No other articles share topics with this publication.")
-
-                    for article, shared_topics in related:
-                        year = article.get("year")
-                        st.text(f"{article['title']} ({year})" if year else article["title"])
-                        st.caption("Shared topics: " + ", ".join(shared_topics))
+        with main:
+            render_profile_work(sources, articles_by_id, researcher_id, profile, publications)
 
         with sidebar:
             with st.container(key="profile_panel_coauthors"):
@@ -1482,6 +1699,7 @@ if page == "Researcher Profile":
 
 if submitted:
     query_text = topic.strip()
+    st.session_state["expert_search_revision"] = st.session_state.get("expert_search_revision", 0) + 1
     st.session_state["submitted_topic"] = query_text
     st.session_state.pop("submitted_topic_id", None)
     st.session_state.pop("expert_publication_limit", None)
@@ -1508,9 +1726,14 @@ if not query:
             counts.append(("USI researchers", usi_count))
         counts.append(("Indexed topics", len(topic_catalogue)))
         with st.container(key="catalog_summary"):
-            metrics = " &nbsp;·&nbsp; ".join(f"<strong>{count:,}</strong> {label}" for label, count in counts)
+            metrics = "".join(
+                f'<div class="catalog-metric"><strong>{count:,}</strong><span>{escape(label)}</span></div>'
+                for label, count in counts
+            )
             st.markdown(
-                f'<p><span class="catalog-summary-label">Catalogue overview</span>{metrics}</p>',
+                '<div class="catalog-overview"><div class="catalog-overview-title">'
+                '<span class="compass-eyebrow">Catalogue overview</span><h2>Explore USI research</h2>'
+                f'</div><div class="catalog-metrics">{metrics}</div></div>',
                 unsafe_allow_html=True,
             )
 
@@ -1521,7 +1744,7 @@ if not query:
     experts = None
     matched_articles = []
     with st.container(key="topic_preview"):
-        picker, ordering, reset_col = st.columns([5, 3, 1.6], vertical_alignment="bottom")
+        picker, ordering = st.columns([5, 3], vertical_alignment="bottom")
         with ordering:
             order = st.selectbox(
                 "Sort topics",
@@ -1596,7 +1819,7 @@ if not query:
                 st.caption("Select a slice to see its publications.")
                 type_counts = by_type.most_common()
                 palette = (
-                    "#274fa5", "#427879", "#8b659a", "#a65b29",
+                    "#146354", "#427879", "#8b659a", "#a65b29",
                     "#658039", "#b54c68", "#496b9c", "#827053",
                     "#5556a6", "#087c9b", "#825966", "#43556b",
                 )
@@ -1649,10 +1872,10 @@ if not query:
                         "config": {
                             "view": {"stroke": None},
                             "axis": {
-                                "gridColor": "#35445c" if dark else "#e2e9f2",
-                                "labelColor": "#cfdbed" if dark else "#4b586e",
-                                "domainColor": "#62738e" if dark else "#cad4e5",
-                                "tickColor": "#62738e" if dark else "#cad4e5",
+                                "gridColor": "#354e43" if dark else "#e0ebe5",
+                                "labelColor": "#c1c9d4" if dark else "#53665e",
+                                "domainColor": "#5b7869" if dark else "#d8e6df",
+                                "tickColor": "#5b7869" if dark else "#d8e6df",
                             },
                         },
                         "data": {"values": [
@@ -1675,7 +1898,7 @@ if not query:
                                 "type": "quantitative",
                                 "axis": {"title": None, "tickMinStep": 1},
                             },
-                            "color": {"value": "#91b5ff" if dark else "#274fa5"},
+                            "color": {"value": "#91c6b5" if dark else "#146354"},
                             "tooltip": [
                                 {"field": "Year", "type": "ordinal"},
                                 {"field": "Publications", "type": "quantitative"},
@@ -1715,8 +1938,7 @@ if not query:
     sync_navigation()
 
     if browse_context:
-        with reset_col:
-            st.button("Reset view", icon=":material/restart_alt:", on_click=reset_topic_view)
+        st.button("Reset view", icon=":material/restart_alt:", on_click=reset_topic_view)
 
     with st.container(key="home_publications"):
         authors_col, matching_col, latest_col = st.columns([1, 1.4, 1.4], gap="large")
@@ -1734,8 +1956,9 @@ if not query:
                         context = {"researcher": researcher_id, **browse_context}
                         href = escape("?" + urlencode(context), quote=True)
                         st.markdown(
-                            f'<a class="home-route" href="{href}" target="_self">'
-                            f'<strong>{escape(name)}</strong> · {detail} →</a>',
+                            f'<a class="home-author" href="{href}" target="_self">'
+                            f'<span class="home-author-avatar">{escape("".join(part[0] for part in name.split()[:2] if part).upper())}</span>'
+                            f'<span><strong>{escape(name)}</strong><small>{detail}</small></span><span class="home-author-arrow">↗</span></a>' ,
                             unsafe_allow_html=True,
                         )
                     else:
@@ -1780,10 +2003,11 @@ try:
     reported_topic_id = st.session_state.get("submitted_topic_id")
     if reported_topic_id:
         _, matching = load_topic_catalogue()[reported_topic_id]
-        results, authorship_source = rank_experts_with_authorship(sources, matching.values())
+        topic_articles = list(matching.values())
+        results, authorship_source = rank_experts_with_authorship(sources, topic_articles)
         search_source = "topic catalogue"
     else:
-        results, search_source, authorship_source = search_profile_matches(sources, query)
+        results, search_source, authorship_source, topic_articles = search_profile_matches(sources, query)
 except (OSError, ValueError, KeyError):
     st.error("Unable to read the database exports from data/load.")
     st.stop()
@@ -1805,87 +2029,163 @@ results_by_id = {
     for researcher_id, profile, articles in results
 }
 
-index_col, detail_col = st.columns([1, 2])
+labels = {
+    researcher_id: ((profile or {}).get("full_name") or researcher_id)
+    for researcher_id, (profile, _) in results_by_id.items()
+}
+signature = sha256(repr((query, st.session_state.get("submitted_topic_id"), st.session_state.get("expert_search_revision", 0), list(labels.items()))).encode()).hexdigest()
+selection_key = f"expert_result_{signature}"
+view_key = f"expert_workspace_{signature}"
+selected_id = st.session_state.get(selection_key)
+if selected_id not in results_by_id:
+    selected_id = None
+    st.session_state[selection_key] = None
+    st.session_state[view_key] = "01 Results"
 
-with index_col:
+view = st.session_state.get(view_key, "01 Results")
+if view != "01 Results":
+    with st.container(key="workspace_navigation", horizontal=True):
+        st.button("← Back to results", on_click=st.session_state.update,
+                  args=({view_key: "01 Results"},), key=f"{view_key}_back")
+        if view == "03 Co-authors":
+            st.button("← Back to researcher", on_click=st.session_state.update,
+                      args=({view_key: "02 Profile"},), key=f"{view_key}_back_profile")
+
+if view == "01 Results":
     with st.container(key="expert_index", border=True):
-        st.subheader("Researchers")
-        st.caption("Ordered by matching publications")
-        labels = {
-            researcher_id: (
-                f"{(profile or {}).get('full_name') or researcher_id} · {len(articles)} matching"
-            )
-            for researcher_id, (profile, articles) in results_by_id.items()
-        }
-        # Refresh the widget when counts change even if the selected ID stays the same.
-        signature = sha256(repr((query, list(labels.items()))).encode()).hexdigest()
-        selected_id = st.selectbox(
-            "Select a researcher",
-            options=list(labels),
-            format_func=labels.__getitem__,
-            key=f"expert_result_{signature}",
-            on_change=st.session_state.pop,
-            args=("expert_publication_limit", None),
+        st.markdown(
+            f'<div class="compass-eyebrow">Topic results <span>· {escape(search_source)} + '
+            f'{escape(authorship_source or "Authorship export")}</span></div>', unsafe_allow_html=True,
         )
-with detail_col:
+        heading, technical = st.columns([3, 1], vertical_alignment="center")
+        with heading:
+            st.subheader("Matching experts")
+        with technical:
+            if st.button("Behind the results ↗", key=f"topic_technical_{signature}", width="stretch"):
+                show_technical_details(None, topic_articles, query=query, search_source=search_source,
+                                       authorship_source=authorship_source)
+        st.caption(f"“{query}” · {len(results)} researchers")
+        st.caption("Select a researcher to open their profile and explore their publications.")
+        result_area = st.container()
+        with result_area:
+            columns = st.columns(2)
+            for position, (researcher_id, name) in enumerate(labels.items()):
+                count = len(results_by_id[researcher_id][1])
+                initials = "".join(part[0] for part in name.split()[:2] if part).upper()
+                card_key = f"expert_card_{sha256(researcher_id.encode()).hexdigest()[:16]}"
+                with columns[position % len(columns)], st.container(key=card_key):
+                    st.markdown(
+                        f'<style>.st-key-{card_key} button::before{{content:{json.dumps(initials)};}}</style>',
+                        unsafe_allow_html=True,
+                    )
+                    safe_name = name.replace("\\", "\\\\").replace("*", "\\*").replace("_", "\\_")
+                    st.button(
+                        f"**{safe_name}**  \n{count} matching publication{'s' if count != 1 else ''}",
+                        key=f"expert_quick_{signature}_{researcher_id}",
+                        type="secondary",
+                        width="stretch", on_click=st.session_state.update,
+                        args=({selection_key: researcher_id, view_key: "02 Profile", "expert_publication_limit": 10},),
+                    )
+
+    st.stop()
+
+with st.container():
     with st.container(key="expert_detail", border=True):
         profile, articles = results_by_id[selected_id]
-        st.subheader(profile["full_name"] if profile else selected_id)
-        if profile and profile.get("affiliations"):
-            st.caption(" · ".join(profile["affiliations"]))
-        if profile and profile.get("research_interests"):
-            st.write(profile["research_interests"])
-        if profile and profile.get("is_usi"):
-            st.button(
-                "View profile",
-                key=f"open_profile_{selected_id}",
-                on_click=open_profile,
-                args=(selected_id,),
-                type="primary",
+        name = labels[selected_id]
+        initials = "".join(part[0] for part in name.split()[:2] if part).upper()
+        affiliations = " · ".join((profile or {}).get("affiliations") or [])
+        mongo_source = "MongoDB" if load_mongo_catalogue() is not None else "local exports"
+        st.markdown(
+            f'<div class="compass-eyebrow">Researcher profile <span>· {mongo_source}</span></div>'
+            f'<div class="workspace-identity"><span class="workspace-avatar">{escape(initials)}</span>'
+            f'<div><h2>{escape(name)}</h2>{f"<p>{escape(affiliations)}</p>" if affiliations else ""}</div></div>',
+            unsafe_allow_html=True,
+        )
+        is_usi = bool(profile and profile.get("is_usi"))
+        if is_usi:
+            catalogue = load_profile_articles()
+            profile_articles = sorted(
+                (catalogue[article_id] for article_id in dict.fromkeys(profile.get("article_ids") or []) if article_id in catalogue),
+                key=lambda article: (-(article.get("year") or 0), article["title"].casefold()),
             )
+        if is_usi:
+            st.caption(f"{len(profile_articles):,} publications in the catalogue")
+            if profile.get("role"):
+                st.markdown(f"**{profile['role']}**")
+            with st.container(key="workspace_actions", horizontal=True):
+                st.button("Open full researcher profile ↗", key=f"open_profile_{selected_id}",
+                          on_click=open_profile, args=(selected_id,), type="primary")
+                if view == "02 Profile":
+                    st.button("Explore co-authors →", key=f"workspace_coauthors_{selected_id}",
+                              on_click=st.session_state.update, args=({view_key: "03 Co-authors"},))
+            st.caption("The full profile includes biography, all publications, related articles and the interactive collaboration network.")
+        else:
+            st.caption("No USI profile is available for this researcher.")
 
-        render_result_flow(selected_id, articles, query=query, search_source=search_source,
-                           authorship_source=authorship_source)
-
-        with st.container(key="expert_publications"):
-            st.markdown(f"**Matching publications ({len(articles)})**")
-            def show_matching_article(article):
-                title = escape(article["title"])
-                url = article.get("url") or ""
-                if url.startswith("https://search.usi.ch/"):
-                    title = f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{title}</a>'
-                year = article.get("year")
-                date = f'<time datetime="{int(year)}">{int(year)}</time>' if year else ""
+        if view == "03 Co-authors":
+            if is_usi:
+                coauthors, coauthor_source = profile_coauthors(sources, selected_id)
+                with st.container(key="expert_collaborators"):
+                    st.subheader("Top co-authors")
+                    st.caption(f"Ranked by shared publications · Source: {coauthor_source}")
+                    if not coauthors:
+                        st.info("No identified co-authors in the current dataset.")
+                    for coauthor_id, count in coauthors[:5]:
+                        author = sources.researcher_profile(coauthor_id) or {}
+                        coauthor_name = author.get("full_name") or coauthor_id
+                        coauthor_initials = "".join(part[0] for part in coauthor_name.split()[:2] if part).upper()
+                        st.markdown(
+                            f'<div class="workspace-coauthor-row"><span class="workspace-avatar">{escape(coauthor_initials)}</span>'
+                            f'<strong>{escape(coauthor_name)}</strong><span>{count} shared</span></div>',
+                            unsafe_allow_html=True,
+                        )
+                    if len(coauthors) > 5:
+                        st.caption("Open the full researcher profile for the complete collaboration explorer.")
+        elif view == "02 Profile":
+            with st.container(key="expert_publications"):
                 st.markdown(
-                    f'<div class="expert-publication-row"><span>{title}</span>{date}</div>',
+                    f'<div class="workspace-matches"><strong>Matching publications</strong>'
+                    f'<span>{len(articles)} match{"es" if len(articles) != 1 else ""}</span></div>',
                     unsafe_allow_html=True,
                 )
+                def show_matching_article(article):
+                    title = escape(article["title"])
+                    url = article.get("url") or ""
+                    if url.startswith("https://search.usi.ch/"):
+                        title = f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{title}</a>'
+                    year = article.get("year")
+                    date = f'<time datetime="{int(year)}">{int(year)}</time>' if year else ""
+                    st.markdown(
+                        f'<div class="expert-publication-row"><span>{title}</span>{date}</div>',
+                        unsafe_allow_html=True,
+                    )
 
-            limit_key = "expert_publication_limit"
-            limit = st.session_state.get(limit_key, 10)
-            visible = articles[:limit]
-            remaining = len(articles) - len(visible)
-            st.caption(f"Showing {len(visible)} of {len(articles)}")
-            for article in visible:
-                show_matching_article(article)
-            if remaining or limit > 10:
-                with st.container(key="expert_publication_actions", horizontal=True):
-                    if remaining:
-                        step = min(10, remaining)
-                        st.button(
-                            f"Show {step} more",
-                            on_click=st.session_state.update,
-                            args=({limit_key: len(visible) + step},),
-                        )
-                        st.button(
-                            "Show all matches",
-                            on_click=st.session_state.update,
-                            args=({limit_key: len(articles)},),
-                        )
-                    if limit > 10:
-                        st.button(
-                            "Reset publications",
-                            type="tertiary",
-                            on_click=st.session_state.pop,
-                            args=(limit_key, None),
-                        )
+                limit_key = "expert_publication_limit"
+                limit = st.session_state.get(limit_key, 10)
+                visible = articles[:limit]
+                remaining = len(articles) - len(visible)
+                st.caption(f"Showing {len(visible)} of {len(articles)}")
+                for article in visible:
+                    show_matching_article(article)
+                if remaining or limit > 10:
+                    with st.container(key="expert_publication_actions", horizontal=True):
+                        if remaining:
+                            step = min(10, remaining)
+                            st.button(
+                                f"Show {step} more",
+                                on_click=st.session_state.update,
+                                args=({limit_key: len(visible) + step},),
+                            )
+                            st.button(
+                                "Show all matches",
+                                on_click=st.session_state.update,
+                                args=({limit_key: len(articles)},),
+                            )
+                        if limit > 10:
+                            st.button(
+                                "Reset publications",
+                                type="tertiary",
+                                on_click=st.session_state.pop,
+                                args=(limit_key, None),
+                            )
